@@ -135,7 +135,7 @@
           "$ref": "#/$defs/text80"
         },
         "sets": {
-          "description": "A whole number (every set the same; then exactly one of reps, seconds, meters) or a list with one target per set (then none of reps, seconds, meters and no amrapLast; load may only hold weight).",
+          "description": "A whole number (every set the same; then exactly one of reps, seconds, meters) or a list with one target per set (then none of reps, seconds, meters and no amrapLast; load may only hold weight). At most one set carries drivesProgression.",
           "oneOf": [
             {
               "type": "integer",
@@ -148,7 +148,18 @@
               "maxItems": 20,
               "items": {
                 "$ref": "#/$defs/set"
-              }
+              },
+              "contains": {
+                "type": "object",
+                "required": ["drivesProgression"],
+                "properties": {
+                  "drivesProgression": {
+                    "const": true
+                  }
+                }
+              },
+              "minContains": 0,
+              "maxContains": 1
             }
           ]
         },
@@ -417,6 +428,28 @@
         "amrap": {
           "description": "This set as many reps as possible.",
           "type": "boolean"
+        },
+        "drivesProgression": {
+          "description": "The reps of this AMRAP set choose the progression tier (nSuns 1+ set). Needs amrap: true.",
+          "type": "boolean"
+        }
+      },
+      "if": {
+        "type": "object",
+        "required": ["drivesProgression"],
+        "properties": {
+          "drivesProgression": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "required": ["amrap"],
+        "properties": {
+          "amrap": {
+            "const": true
+          }
         }
       }
     },
@@ -512,6 +545,39 @@
         "cycleReps": {
           "description": "Reps per cycle week (cycle).",
           "$ref": "#/$defs/cycleList"
+        },
+        "tiers": {
+          "description": "Tiers of the amrap rule: from minReps reps in the open set the TM rises by step (plan's unit). Below the first tier the TM stays. Only with rule amrap.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["minReps", "step"],
+            "properties": {
+              "minReps": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "step": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000
+              }
+            }
+          }
+        }
+      },
+      "dependentSchemas": {
+        "tiers": {
+          "type": "object",
+          "properties": {
+            "rule": {
+              "const": "amrap"
+            }
+          }
         }
       }
     },
