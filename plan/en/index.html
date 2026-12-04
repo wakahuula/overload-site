@@ -49,12 +49,13 @@
 <div class="table-scroll"><table>
 <tr><th>Field</th><th>Rule</th></tr>
 <tr><td><code>exercise</code></td><td>required. A slug from the app's catalog, such as <code>bench-press</code>, or a name. Overload creates unknown names as custom exercises and marks them in the preview.</td></tr>
-<tr><td><code>sets</code></td><td>required, whole number 1 to 20</td></tr>
-<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>exactly one of them. Whole number or <code>[min, max]</code>. Reps 1 to 100, seconds 1 to 3600, meters 1 to 10000.</td></tr>
+<tr><td><code>sets</code></td><td>required. A whole number 1 to 20 or a list of 1 to 20 sets, each with its own target: <code>reps</code> (required, number or <code>[min, max]</code>), at most one of <code>percentTM</code> and <code>rpe</code>, and <code>amrap</code>. With a list, leave out <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> and <code>percentTM</code> and <code>rpe</code> under <code>load</code>. Bodyweight, time and distance exercises use the first set for all sets.</td></tr>
+<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>with <code>sets</code> as a number, exactly one of them. Whole number or <code>[min, max]</code>. Reps 1 to 100, seconds 1 to 3600, meters 1 to 10000.</td></tr>
 <tr><td><code>rest</code></td><td>rest in seconds, 0 to 900, default 120</td></tr>
 <tr><td><code>load</code></td><td>optional, exactly one of: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 to 120, percent of training max, only with <code>reps</code>), <code>rpe</code> (5 to 10 in half steps)</td></tr>
 <tr><td><code>progression</code></td><td>optional, see below</td></tr>
 <tr><td><code>amrapLast</code></td><td>optional, <code>true</code>: last set as many reps as possible</td></tr>
+<tr><td><code>tmFrom</code></td><td>optional, an exercise as in <code>exercise</code>. Percentages use this exercise's training max, such as sumo deadlift from deadlift. Only together with <code>percentTM</code>.</td></tr>
 <tr><td><code>superset</code></td><td>optional, label up to 8 characters. Same label means superset.</td></tr>
 <tr><td><code>notes</code></td><td>optional, up to 500 characters</td></tr>
 </table></div>

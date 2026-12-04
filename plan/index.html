@@ -49,12 +49,13 @@
 <div class="table-scroll"><table>
 <tr><th>Feld</th><th>Regel</th></tr>
 <tr><td><code>exercise</code></td><td>Pflicht. Slug aus dem Katalog der App, etwa <code>bench-press</code>, oder ein Name. Unbekannte Namen legt Overload als eigene Übung an und markiert sie in der Vorschau.</td></tr>
-<tr><td><code>sets</code></td><td>Pflicht, ganze Zahl 1 bis 20</td></tr>
-<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>genau eins davon. Ganze Zahl oder <code>[min, max]</code>. Wiederholungen 1 bis 100, Sekunden 1 bis 3600, Meter 1 bis 10000.</td></tr>
+<tr><td><code>sets</code></td><td>Pflicht. Ganze Zahl 1 bis 20 oder eine Liste von 1 bis 20 Sätzen, jeder mit eigener Vorgabe: <code>reps</code> (Pflicht, Zahl oder <code>[min, max]</code>), dazu höchstens eins von <code>percentTM</code> und <code>rpe</code>, und <code>amrap</code>. Mit Liste entfallen <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> sowie <code>percentTM</code> und <code>rpe</code> unter <code>load</code>. Körpergewichts-, Zeit- und Distanzübungen nehmen den ersten Satz für alle.</td></tr>
+<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>bei <code>sets</code> als Zahl genau eins davon. Ganze Zahl oder <code>[min, max]</code>. Wiederholungen 1 bis 100, Sekunden 1 bis 3600, Meter 1 bis 10000.</td></tr>
 <tr><td><code>rest</code></td><td>Pause in Sekunden, 0 bis 900, Standard 120</td></tr>
 <tr><td><code>load</code></td><td>optional, genau eins von: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 bis 120, Prozent vom Training Max, nur bei <code>reps</code>), <code>rpe</code> (5 bis 10 in halben Schritten)</td></tr>
 <tr><td><code>progression</code></td><td>optional, siehe unten</td></tr>
 <tr><td><code>amrapLast</code></td><td>optional, <code>true</code>: letzter Satz so viele Wiederholungen wie möglich</td></tr>
+<tr><td><code>tmFrom</code></td><td>optional, Übung wie bei <code>exercise</code>. Prozentangaben rechnen vom Training Max dieser Übung, etwa Sumo-Kreuzheben vom Kreuzheben. Nur zusammen mit <code>percentTM</code>.</td></tr>
 <tr><td><code>superset</code></td><td>optional, Marke bis 8 Zeichen. Gleiche Marke heißt Supersatz.</td></tr>
 <tr><td><code>notes</code></td><td>optional, bis 500 Zeichen</td></tr>
 </table></div>
