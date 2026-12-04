@@ -49,7 +49,7 @@
 <div class="table-scroll"><table>
 <tr><th>Feld</th><th>Regel</th></tr>
 <tr><td><code>exercise</code></td><td>Pflicht. Slug aus dem Katalog der App, etwa <code>bench-press</code>, oder ein Name. Unbekannte Namen legt Overload als eigene Übung an und markiert sie in der Vorschau.</td></tr>
-<tr><td><code>sets</code></td><td>Pflicht. Ganze Zahl 1 bis 20 oder eine Liste von 1 bis 20 Sätzen, jeder mit eigener Vorgabe: <code>reps</code> (Pflicht, Zahl oder <code>[min, max]</code>), dazu höchstens eins von <code>percentTM</code> und <code>rpe</code>, und <code>amrap</code>. Mit Liste entfallen <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> sowie <code>percentTM</code> und <code>rpe</code> unter <code>load</code>. Körpergewichts-, Zeit- und Distanzübungen nehmen den ersten Satz für alle.</td></tr>
+<tr><td><code>sets</code></td><td>Pflicht. Ganze Zahl 1 bis 20 oder eine Liste von 1 bis 20 Sätzen, jeder mit eigener Vorgabe: <code>reps</code> (Pflicht, Zahl oder <code>[min, max]</code>), dazu höchstens eins von <code>percentTM</code> und <code>rpe</code>, und <code>amrap</code>. Ein AMRAP-Satz kann <code>drivesProgression: true</code> tragen, höchstens einer je Übung: Seine Wiederholungen wählen dann die Stufe der Regel <code>amrap</code>. Mit Liste entfallen <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> sowie <code>percentTM</code> und <code>rpe</code> unter <code>load</code>. Körpergewichts-, Zeit- und Distanzübungen nehmen den ersten Satz für alle.</td></tr>
 <tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>bei <code>sets</code> als Zahl genau eins davon. Ganze Zahl oder <code>[min, max]</code>. Wiederholungen 1 bis 100, Sekunden 1 bis 3600, Meter 1 bis 10000.</td></tr>
 <tr><td><code>rest</code></td><td>Pause in Sekunden, 0 bis 900, Standard 120</td></tr>
 <tr><td><code>load</code></td><td>optional, genau eins von: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 bis 120, Prozent vom Training Max, nur bei <code>reps</code>), <code>rpe</code> (5 bis 10 in halben Schritten)</td></tr>
@@ -66,7 +66,7 @@
 <tr><th>Regel</th><th>Parameter</th></tr>
 <tr><td><code>linear</code></td><td><code>step</code>: mehr Gewicht nach jedem geschafften Training</td></tr>
 <tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: erst Wiederholungen bis <code>upperReps</code>, dann mehr Gewicht</td></tr>
-<tr><td><code>amrap</code></td><td><code>step</code>: Steigerung nach dem letzten Satz mit so vielen Wiederholungen wie möglich</td></tr>
+<tr><td><code>amrap</code></td><td><code>step</code>: Steigerung nach dem letzten Satz mit so vielen Wiederholungen wie möglich. Oder <code>tiers</code>, 1 bis 10 Stufen <code>{"minReps", "step"}</code>: ab <code>minReps</code> Wiederholungen im offenen Satz steigt das Training Max um <code>step</code>, darunter bleibt es (nSuns).</td></tr>
 <tr><td><code>rpe</code></td><td><code>targetRpe</code>, <code>tolerance</code></td></tr>
 <tr><td><code>rir</code></td><td><code>targetRir</code>, <code>tolerance</code></td></tr>
 <tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> oder <code>weight</code>), nur bei <code>reps</code></td></tr>

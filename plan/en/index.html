@@ -49,7 +49,7 @@
 <div class="table-scroll"><table>
 <tr><th>Field</th><th>Rule</th></tr>
 <tr><td><code>exercise</code></td><td>required. A slug from the app's catalog, such as <code>bench-press</code>, or a name. Overload creates unknown names as custom exercises and marks them in the preview.</td></tr>
-<tr><td><code>sets</code></td><td>required. A whole number 1 to 20 or a list of 1 to 20 sets, each with its own target: <code>reps</code> (required, number or <code>[min, max]</code>), at most one of <code>percentTM</code> and <code>rpe</code>, and <code>amrap</code>. With a list, leave out <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> and <code>percentTM</code> and <code>rpe</code> under <code>load</code>. Bodyweight, time and distance exercises use the first set for all sets.</td></tr>
+<tr><td><code>sets</code></td><td>required. A whole number 1 to 20 or a list of 1 to 20 sets, each with its own target: <code>reps</code> (required, number or <code>[min, max]</code>), at most one of <code>percentTM</code> and <code>rpe</code>, and <code>amrap</code>. One AMRAP set per exercise can carry <code>drivesProgression: true</code>: its reps then choose the tier of the <code>amrap</code> rule. With a list, leave out <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> and <code>percentTM</code> and <code>rpe</code> under <code>load</code>. Bodyweight, time and distance exercises use the first set for all sets.</td></tr>
 <tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>with <code>sets</code> as a number, exactly one of them. Whole number or <code>[min, max]</code>. Reps 1 to 100, seconds 1 to 3600, meters 1 to 10000.</td></tr>
 <tr><td><code>rest</code></td><td>rest in seconds, 0 to 900, default 120</td></tr>
 <tr><td><code>load</code></td><td>optional, exactly one of: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 to 120, percent of training max, only with <code>reps</code>), <code>rpe</code> (5 to 10 in half steps)</td></tr>
@@ -66,7 +66,7 @@
 <tr><th>Rule</th><th>Parameters</th></tr>
 <tr><td><code>linear</code></td><td><code>step</code>: more weight after every completed session</td></tr>
 <tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: reps first up to <code>upperReps</code>, then more weight</td></tr>
-<tr><td><code>amrap</code></td><td><code>step</code>: increase based on the last set taken to as many reps as possible</td></tr>
+<tr><td><code>amrap</code></td><td><code>step</code>: increase based on the last set taken to as many reps as possible. Or <code>tiers</code>, 1 to 10 tiers <code>{"minReps", "step"}</code>: from <code>minReps</code> reps in the open set the training max rises by <code>step</code>, below that it stays (nSuns).</td></tr>
 <tr><td><code>rpe</code></td><td><code>targetRpe</code>, <code>tolerance</code></td></tr>
 <tr><td><code>rir</code></td><td><code>targetRir</code>, <code>tolerance</code></td></tr>
 <tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> or <code>weight</code>), only with <code>reps</code></td></tr>
