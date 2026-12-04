@@ -638,6 +638,18 @@
           "type": "number",
           "minimum": 1,
           "maximum": 100
+        },
+        "startStep": {
+          "description": "Larger step (plan's unit) for the first startSessions successful sessions, then step applies. Only together with startSessions, with rule linear, not with ladder or workPercent.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "startSessions": {
+          "description": "Number of successful sessions that rise by startStep. Only together with startStep.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
         }
       },
       "dependentSchemas": {
@@ -710,6 +722,32 @@
               }
             ]
           }
+        },
+        "startStep": {
+          "type": "object",
+          "required": ["startSessions"],
+          "properties": {
+            "rule": {
+              "const": "linear"
+            }
+          },
+          "not": {
+            "type": "object",
+            "anyOf": [
+              {
+                "type": "object",
+                "required": ["ladder"]
+              },
+              {
+                "type": "object",
+                "required": ["workPercent"]
+              }
+            ]
+          }
+        },
+        "startSessions": {
+          "type": "object",
+          "required": ["startStep"]
         }
       }
     },
