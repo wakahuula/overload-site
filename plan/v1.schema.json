@@ -278,6 +278,10 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 500
+        },
+        "tier": {
+          "description": "Rank in the plan (GZCLP, nSuns): T1 main lift, T2 secondary lift, T3 accessory. Without it the app shows no badge.",
+          "enum": ["T1", "T2", "T3"]
         }
       },
       "if": {
