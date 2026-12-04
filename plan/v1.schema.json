@@ -129,26 +129,32 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["exercise", "sets"],
-      "oneOf": [
-        {
-          "required": ["reps"]
-        },
-        {
-          "required": ["seconds"]
-        },
-        {
-          "required": ["meters"]
-        }
-      ],
       "properties": {
         "exercise": {
           "description": "Catalog slug (e.g. \"bench-press\") or a name. Unknown names become custom exercises.",
           "$ref": "#/$defs/text80"
         },
         "sets": {
-          "type": "integer",
-          "minimum": 1,
-          "maximum": 20
+          "description": "A whole number (every set the same; then exactly one of reps, seconds, meters) or a list with one target per set (then none of reps, seconds, meters and no amrapLast; load may only hold weight).",
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 20,
+              "items": {
+                "$ref": "#/$defs/set"
+              }
+            }
+          ]
+        },
+        "tmFrom": {
+          "description": "Exercise (slug or name) whose training max the percentages use, e.g. sumo deadlift from the deadlift TM. Needs percentTM in load or in a set.",
+          "$ref": "#/$defs/text80"
         },
         "reps": {
           "description": "Repetitions: a whole number or [min, max], 1 to 100.",
@@ -261,6 +267,156 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 500
+        }
+      },
+      "if": {
+        "type": "object",
+        "required": ["sets"],
+        "properties": {
+          "sets": {
+            "type": "array"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "not": {
+          "type": "object",
+          "anyOf": [
+            {
+              "type": "object",
+              "required": ["reps"]
+            },
+            {
+              "type": "object",
+              "required": ["seconds"]
+            },
+            {
+              "type": "object",
+              "required": ["meters"]
+            },
+            {
+              "type": "object",
+              "required": ["amrapLast"]
+            }
+          ]
+        },
+        "properties": {
+          "load": {
+            "type": "object",
+            "not": {
+              "type": "object",
+              "anyOf": [
+                {
+                  "type": "object",
+                  "required": ["percentTM"]
+                },
+                {
+                  "type": "object",
+                  "required": ["rpe"]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "else": {
+        "oneOf": [
+          {
+            "required": ["reps"]
+          },
+          {
+            "required": ["seconds"]
+          },
+          {
+            "required": ["meters"]
+          }
+        ]
+      },
+      "dependentSchemas": {
+        "tmFrom": {
+          "type": "object",
+          "anyOf": [
+            {
+              "type": "object",
+              "required": ["load"],
+              "properties": {
+                "load": {
+                  "type": "object",
+                  "required": ["percentTM"]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "sets": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "required": ["percentTM"]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "set": {
+      "description": "Target of one set. Load as percentTM or rpe, at most one.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reps"],
+      "not": {
+        "type": "object",
+        "required": ["percentTM", "rpe"]
+      },
+      "properties": {
+        "reps": {
+          "description": "Repetitions: a whole number or [min, max], 1 to 100.",
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "[min, max], min not greater than max"
+            }
+          ]
+        },
+        "percentTM": {
+          "description": "Percent of training max.",
+          "type": "number",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "rpe": {
+          "description": "Target RPE, 5 to 10 in half steps.",
+          "type": "number",
+          "minimum": 5,
+          "maximum": 10,
+          "multipleOf": 0.5
+        },
+        "amrap": {
+          "description": "This set as many reps as possible.",
+          "type": "boolean"
         }
       }
     },
