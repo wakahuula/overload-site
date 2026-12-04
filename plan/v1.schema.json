@@ -616,7 +616,7 @@
           }
         },
         "resetPercent": {
-          "description": "Restart after the last stage at this percentage of the last weight. Only with ladder.",
+          "description": "Restart at this percentage of the last weight: after the last ladder stage, or after resetAfter misses in a row. Only with ladder or resetAfter.",
           "type": "number",
           "minimum": 1,
           "maximum": 100
@@ -626,6 +626,18 @@
           "type": "number",
           "minimum": 0,
           "maximum": 1000
+        },
+        "resetAfter": {
+          "description": "Misses in a row before the weight drops to resetPercent; before that it stays. Only with rule linear, not with ladder.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "workPercent": {
+          "description": "This slot uses this percentage of the exercise's working weight and does not raise it itself (e.g. rows on the light day). Only with rule linear, not with ladder or resetAfter.",
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100
         }
       },
       "dependentSchemas": {
@@ -647,7 +659,16 @@
         },
         "resetPercent": {
           "type": "object",
-          "required": ["ladder"],
+          "anyOf": [
+            {
+              "type": "object",
+              "required": ["ladder"]
+            },
+            {
+              "type": "object",
+              "required": ["resetAfter"]
+            }
+          ],
           "not": {
             "type": "object",
             "required": ["resetStep"]
@@ -656,6 +677,39 @@
         "resetStep": {
           "type": "object",
           "required": ["ladder"]
+        },
+        "resetAfter": {
+          "type": "object",
+          "properties": {
+            "rule": {
+              "const": "linear"
+            }
+          },
+          "not": {
+            "type": "object",
+            "required": ["ladder"]
+          }
+        },
+        "workPercent": {
+          "type": "object",
+          "properties": {
+            "rule": {
+              "const": "linear"
+            }
+          },
+          "not": {
+            "type": "object",
+            "anyOf": [
+              {
+                "type": "object",
+                "required": ["ladder"]
+              },
+              {
+                "type": "object",
+                "required": ["resetAfter"]
+              }
+            ]
+          }
         }
       }
     },
