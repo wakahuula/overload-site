@@ -372,7 +372,30 @@
             }
           ]
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": ["progression"],
+            "properties": {
+              "progression": {
+                "type": "object",
+                "required": ["ladder"]
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": ["reps"],
+            "properties": {
+              "sets": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
     },
     "set": {
       "description": "Target of one set. Load as percentTM or rpe, at most one.",
@@ -568,6 +591,41 @@
               }
             }
           }
+        },
+        "ladder": {
+          "description": "Stages of the linear rule after the exercise's own scheme. A failed session moves to the next stage at the same weight; after the last stage the exercise starts over at its own scheme. Only with rule linear, \"sets\" as a number and \"reps\".",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sets", "reps"],
+            "properties": {
+              "sets": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20
+              },
+              "reps": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              }
+            }
+          }
+        },
+        "resetPercent": {
+          "description": "Restart after the last stage at this percentage of the last weight. Only with ladder.",
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "resetStep": {
+          "description": "Restart after the last stage at the last weight of the first stage plus this step (plan's unit). Only with ladder.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
         }
       },
       "dependentSchemas": {
@@ -578,6 +636,26 @@
               "const": "amrap"
             }
           }
+        },
+        "ladder": {
+          "type": "object",
+          "properties": {
+            "rule": {
+              "const": "linear"
+            }
+          }
+        },
+        "resetPercent": {
+          "type": "object",
+          "required": ["ladder"],
+          "not": {
+            "type": "object",
+            "required": ["resetStep"]
+          }
+        },
+        "resetStep": {
+          "type": "object",
+          "required": ["ladder"]
         }
       }
     },
