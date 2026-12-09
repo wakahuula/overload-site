@@ -456,6 +456,12 @@
           "description": "This set as many reps as possible.",
           "type": "boolean"
         },
+        "rest": {
+          "description": "Rest after this set in seconds, 0 to 900. Without it the exercise rest applies.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 900
+        },
         "drivesProgression": {
           "description": "The reps of this AMRAP set choose the progression tier (nSuns 1+ set). Needs amrap: true.",
           "type": "boolean"
