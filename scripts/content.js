@@ -91,9 +91,6 @@ export const content = {
     'feat.portability.title': 'Deine Historie bleibt deine',
     'feat.portability.text':
       'Hol deine Workouts aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp. Eigene Programme teilst du als CAR-Datei, jeder Block gegen seine Prüfsumme abgesichert.',
-    'feat.bluesky.title': 'Teilen, wenn du willst',
-    'feat.bluesky.text':
-      'Verbinde optional dein Bluesky-Profil per App-Passwort. Feed, Likes und Antworten erscheinen im Profil, getrennt von deinen Trainingsdaten.',
     'feat.adapt.title': 'Dein Gerät, deine Einheiten',
     'feat.adapt.text':
       'Kilogramm oder Pfund, Meter oder Fuß: alles ist eine Anzeige-Einstellung. Hell oder dunkel, Deutsch oder Englisch, und die Schriftgröße stellst du selbst ein.',
@@ -124,7 +121,6 @@ export const content = {
     'privacy.item1': 'Kein Konto, keine E-Mail, kein Passwort.',
     'privacy.item2': 'Trainingsdaten verlassen das Gerät nicht.',
     'privacy.item3': 'Import und Export in beide Richtungen, jederzeit.',
-    'privacy.item4': 'Bluesky bleibt optional und getrennt vom Training.',
     'privacy.item5': 'Kein Tracking, keine Werbe-IDs, keine Analytics.',
 
     'balance.label': 'Drücken : Ziehen',
@@ -151,10 +147,7 @@ export const content = {
       'Ja. Du exportierst deine Historie als CSV und deine Programme als CAR-Datei. Der Import liest Strong, Hevy, JEFIT, FitNotes und Boostcamp.',
     'faq.q5': 'Funktioniert es ohne Empfang?',
     'faq.a5':
-      'Ja. Training, Analyse und Export laufen offline. Nur der optionale Bluesky-Feed braucht eine Verbindung.',
-    'faq.q6': 'Was macht die Bluesky-Verbindung?',
-    'faq.a6':
-      'Sie ist optional und zeigt deinen Bluesky-Feed im Profil. Du meldest dich mit einem App-Passwort an; deine Trainingsdaten bleiben davon getrennt.',
+      'Ja. Training, Analyse und Export laufen offline.',
 
     'download.title': 'Overload ist in Entwicklung.',
     'download.lead':
@@ -169,7 +162,6 @@ export const content = {
     'footer.planHref': 'plan/',
     'footer.privacy': 'Datenschutzerklärung',
     'footer.privacyHref': 'datenschutz/',
-    'footer.oauth': 'Die Bluesky-Anmeldung nutzt einen auf GitHub Pages registrierten OAuth-Client.',
   },
 
   en: {
@@ -256,9 +248,6 @@ export const content = {
     'feat.portability.title': 'Your history stays yours',
     'feat.portability.text':
       'Bring your workouts over from Strong, Hevy, JEFIT, FitNotes or Boostcamp. Share your own programs as a CAR file, every block checked against its hash.',
-    'feat.bluesky.title': 'Share, if you want to',
-    'feat.bluesky.text':
-      'Optionally connect your Bluesky profile with an app password. Feed, likes and replies show up in your profile, separate from your training data.',
     'feat.adapt.title': 'Your device, your units',
     'feat.adapt.text':
       'Kilograms or pounds, metres or feet: all just display settings. Light or dark, German or English, and you set the text size yourself.',
@@ -289,7 +278,6 @@ export const content = {
     'privacy.item1': 'No account, no email, no password.',
     'privacy.item2': 'Training data never leaves the device.',
     'privacy.item3': 'Import and export in both directions, any time.',
-    'privacy.item4': 'Bluesky stays optional and separate from training.',
     'privacy.item5': 'No tracking, no ad IDs, no analytics.',
 
     'balance.label': 'Push : Pull',
@@ -316,10 +304,7 @@ export const content = {
       'Yes. You export your history as CSV and your programs as a CAR file. The import reads Strong, Hevy, JEFIT, FitNotes and Boostcamp.',
     'faq.q5': 'Does it work without a signal?',
     'faq.a5':
-      'Yes. Training, analysis and export run offline. Only the optional Bluesky feed needs a connection.',
-    'faq.q6': 'What does the Bluesky connection do?',
-    'faq.a6':
-      'It is optional and shows your Bluesky feed in your profile. You sign in with an app password, and your training data stays separate from it.',
+      'Yes. Training, analysis and export run offline.',
 
     'download.title': 'Overload is in development.',
     'download.lead':
@@ -334,6 +319,5 @@ export const content = {
     'footer.planHref': 'plan/en/',
     'footer.privacy': 'Privacy policy',
     'footer.privacyHref': 'datenschutz/en/',
-    'footer.oauth': 'Bluesky sign-in uses an OAuth client registered on GitHub Pages.',
   },
 };
