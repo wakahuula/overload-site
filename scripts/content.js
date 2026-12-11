@@ -167,6 +167,8 @@ export const content = {
     'footer.repo': 'Quellcode',
     'footer.plan': 'Plan-Format',
     'footer.planHref': 'plan/',
+    'footer.privacy': 'Datenschutzerklärung',
+    'footer.privacyHref': 'datenschutz/',
     'footer.oauth': 'Die Bluesky-Anmeldung nutzt einen auf GitHub Pages registrierten OAuth-Client.',
   },
 
@@ -330,6 +332,8 @@ export const content = {
     'footer.repo': 'Source code',
     'footer.plan': 'Plan format',
     'footer.planHref': 'plan/en/',
+    'footer.privacy': 'Privacy policy',
+    'footer.privacyHref': 'datenschutz/en/',
     'footer.oauth': 'Bluesky sign-in uses an OAuth client registered on GitHub Pages.',
   },
 };
