@@ -48,7 +48,7 @@
       "description": "Each workout once, under a key. Weeks point to these keys.",
       "type": "object",
       "minProperties": 1,
-      "maxProperties": 14,
+      "maxProperties": 364,
       "propertyNames": {
         "pattern": "^[a-z0-9_-]{1,32}$"
       },
