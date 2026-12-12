@@ -25,6 +25,19 @@
     "author": {
       "$ref": "#/$defs/text80"
     },
+    "translations": {
+      "description": "Name and description per app language. The top-level values apply where a language is missing.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "de": {
+          "$ref": "#/$defs/translation"
+        },
+        "en": {
+          "$ref": "#/$defs/translation"
+        }
+      }
+    },
     "style": {
       "enum": [
         "bodybuilding",
@@ -107,6 +120,20 @@
       "minLength": 1,
       "maxLength": 80
     },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text80"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      }
+    },
     "workout": {
       "type": "object",
       "additionalProperties": false,
@@ -114,6 +141,30 @@
       "properties": {
         "name": {
           "$ref": "#/$defs/text80"
+        },
+        "translations": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "de": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "$ref": "#/$defs/text80"
+                }
+              }
+            },
+            "en": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "$ref": "#/$defs/text80"
+                }
+              }
+            }
+          }
         },
         "exercises": {
           "type": "array",
