@@ -34,7 +34,7 @@ There are no other fields. Overload rejects unknown fields.
 
 Full description and JSON Schema: https://wakahuula.github.io/overload-site/plan/en/
 
-## Exercises (939)
+## Exercises (944)
 
 One line each: value, name | muscles, the primary ones first | equipment.
 
@@ -215,7 +215,7 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `weighted-crunch` Weighted Crunch | abs | plate
 - `weighted-russian-twist` Weighted Russian Twist | abs, shoulders | dumbbell
 - `dumbbell-side-bend` Dumbbell Side Bend | abs, forearms | dumbbell
-- `elliptical` (time) Elliptical | quads | none
+- `elliptical` (distance) Elliptical | quads | none
 - `swimming` (distance) Swimming | back, shoulders | none
 - `jump-rope` (time) Jump Rope | calves, shoulders | none
 - `assault-bike` (distance) Assault Bike | quads, shoulders | none
@@ -327,6 +327,11 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `sprawl` Sprawl | quads, abs, shoulders | none
 - `seal-jack` (time) Seal Jack | chest, shoulders, quads | none
 - `power-clean` Power Clean | hamstrings, glutes, traps, quads, back, shoulders | barbell
+- `larsen-press` Larsen Press | chest, triceps, shoulders | barbell, bench
+- `incline-cable-chest-press` Incline Cable Chest Press | chest, shoulders, triceps | cable, bench
+- `dumbbell-fly-press` Dumbbell Fly Press | chest, shoulders, triceps | dumbbell, bench
+- `iso-lateral-row` Single-Arm Iso Row | back, lats, biceps | machine
+- `bayesian-curl` Bayesian Curl | biceps, forearms | cable
 - `american-swing` American Swing | glutes, hamstrings, quads, back | kettlebell
 - `archer-pull-up` Archer Pull-up | lats, biceps, forearms, shoulders, back | pullupBar
 - `assisted-chest-dip` Assisted Chest Dip | chest, shoulders, triceps, forearms | machine
