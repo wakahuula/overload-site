@@ -1,30 +1,30 @@
 @font-face {
-  font-family: 'Allo Text';
-  src: url('../fonts/AlloText-Regular.woff2') format('woff2');
+  font-family: 'Figtree';
+  src: url('../fonts/Figtree-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Allo Text';
-  src: url('../fonts/AlloText-Medium.woff2') format('woff2');
+  font-family: 'Figtree';
+  src: url('../fonts/Figtree-Medium.woff2') format('woff2');
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Allo Text';
-  src: url('../fonts/AlloText-SemiBold.woff2') format('woff2');
+  font-family: 'Figtree';
+  src: url('../fonts/Figtree-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Allo Display';
-  src: url('../fonts/AlloDisplay-Bold.woff2') format('woff2');
-  font-weight: 700;
+  font-family: 'Bricolage Grotesque';
+  src: url('../fonts/BricolageGrotesque-Bold.woff2') format('woff2');
+  font-weight: 600 800;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Allo Display';
-  src: url('../fonts/AlloDisplay-ExtraBold.woff2') format('woff2');
+  font-family: 'Overload Logo';
+  src: url('../fonts/BricolageGrotesque-Logo.woff2') format('woff2');
   font-weight: 800;
   font-display: swap;
 }
@@ -101,12 +101,13 @@
   --plate-shade: rgba(0, 0, 0, 0.35);
   --tabbar-shadow: rgba(0, 0, 0, 0.4);
 
-  /* Allo (SIL OFL, fonts/OFL.txt), feste runde Instanzen wie in der App.
-     --font-mono ist der historische Name der Begleitrolle: jetzt Allo mit
+  /* Figtree und Bricolage Grotesque (SIL OFL, fonts/OFL-*.txt) wie in der App.
+     --font-mono ist der historische Name der Begleitrolle: jetzt Figtree mit
      Tabellenziffern. Echte Festbreite nur noch für Code (--font-code). */
-  --font-display: 'Allo Display', system-ui, sans-serif;
-  --font-body: 'Allo Text', system-ui, sans-serif;
-  --font-mono: 'Allo Text', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-logo: 'Overload Logo', 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Figtree', system-ui, sans-serif;
+  --font-mono: 'Figtree', system-ui, sans-serif;
   --font-code: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
   --r-chip: 6px;
