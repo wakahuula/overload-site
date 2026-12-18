@@ -3,33 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Overload · Mehr Gewicht. Jede Woche.</title>
-    <meta
-      name="description"
-      content="Overload ist der Workout-Tracker für Kraftsport. Offline-first, ohne Konto, mit echter Progression: linear, Double Progression, AMRAP, RPE und RIR. Alle Daten bleiben auf dem Gerät."
-    />
-    <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0f0f14" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f2f2f6" media="(prefers-color-scheme: light)" />
+    <title>Overload · Trainings-Tracker für Kraftsport</title>
+    <meta name="description" content="Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://wakahuula.github.io/overload-site/" />
     <link rel="alternate" hreflang="de" href="https://wakahuula.github.io/overload-site/?lang=de" />
     <link rel="alternate" hreflang="en" href="https://wakahuula.github.io/overload-site/?lang=en" />
-    <link
-      rel="alternate"
-      hreflang="x-default"
-      href="https://wakahuula.github.io/overload-site/"
-    />
+    <link rel="alternate" hreflang="x-default" href="https://wakahuula.github.io/overload-site/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Overload · Mehr Gewicht. Jede Woche." />
-    <meta
-      property="og:description"
-      content="Workout-Tracker für Kraftsport. Offline-first, ohne Konto, mit echter Progression."
-    />
+    <meta property="og:title" content="Overload · Trainings-Tracker für Kraftsport" />
+    <meta property="og:description" content="Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto." />
     <meta property="og:url" content="https://wakahuula.github.io/overload-site/" />
+    <meta property="og:image" content="https://wakahuula.github.io/overload-site/images/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="de_DE" />
     <meta property="og:locale:alternate" content="en_US" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="favicon.png" />
@@ -37,23 +30,16 @@
     <link rel="preload" href="fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
 
     <script>
-      // Theme vor dem ersten Paint setzen, damit nichts aufblitzt.
+      // Das gewählte Farbschema vor dem ersten Bild setzen, damit nichts aufblitzt.
       (function () {
         var root = document.documentElement;
         root.classList.add('js');
-        var stored = null;
         try {
-          stored = localStorage.getItem('overload-theme');
+          var theme = localStorage.getItem('overload-theme');
+          if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
         } catch (error) {
-          stored = null;
+          /* Speicher gesperrt: es gilt das System. */
         }
-        if (stored !== 'light' && stored !== 'dark') {
-          stored = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-        }
-        root.dataset.theme = stored;
-        window.setTimeout(function () {
-          if (window.__overloadBooted !== true) root.classList.remove('js');
-        }, 2500);
       })();
     </script>
 
@@ -64,27 +50,16 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
+        "@type": "MobileApplication",
         "name": "Overload",
         "applicationCategory": "HealthApplication",
-        "operatingSystem": "Android, Web",
-        "description": "Workout-Tracker für Kraftsport. Offline-first, ohne Konto, mit echter Progression und allen Daten auf dem Gerät.",
+        "operatingSystem": "Android",
+        "description": "Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto.",
+        "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
         "inLanguage": ["de", "en"]
       }
     </script>
-    <noscript>
-      <style>
-        .principle {
-          height: auto;
-        }
-        .principle-sticky {
-          position: static;
-          min-height: auto;
-          padding: clamp(72px, 10vw, 120px) 0;
-        }
-      </style>
-    </noscript>
   </head>
 
   <body>
@@ -92,79 +67,28 @@
 
     <header class="nav" data-nav>
       <div class="wrap">
-        <a class="brand" href="#top" aria-label="Overload">
-          <span class="logo" aria-hidden="true">
-            <span class="logo-word">OVER</span>
-            <span class="logo-word">LOAD</span>
-            <span class="logo-bars"><i></i><i></i><i></i><i></i></span>
-          </span>
-        </a>
+        <a class="logo" href="#top">Overload</a>
 
-        <nav class="nav-links">
-          <a href="#principle" data-i18n="nav.principle">Prinzip</a>
-          <a href="#features" data-i18n="nav.features">Funktionen</a>
-          <a href="#analysis" data-i18n="nav.analysis">Analyse</a>
-          <a href="#privacy" data-i18n="nav.privacy">Datenschutz</a>
-          <a href="#download" data-i18n="nav.download">Download</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="#training" data-i18n="nav.training">Training</a>
+          <a href="#plans" data-i18n="nav.plans">Pläne</a>
+          <a href="#analysis" data-i18n="nav.analysis">Statistik</a>
+          <a href="#data" data-i18n="nav.data">Deine Daten</a>
+          <a href="#faq" data-i18n="nav.faq">Fragen</a>
         </nav>
 
         <div class="nav-controls">
-          <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.langLabel">
+          <div class="group" role="group" aria-label="Sprache" data-i18n-attr="aria-label:nav.langLabel">
             <button type="button" data-lang-option="de" aria-pressed="true">DE</button>
             <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
           </div>
-          <button
-            class="icon-btn"
-            type="button"
-            data-theme-toggle
-            aria-pressed="false"
-            data-i18n-attr="aria-label:nav.themeLabel"
-          >
-            <svg
-              class="theme-icon-dark"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
-            </svg>
-            <svg
-              class="theme-icon-light"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="12" cy="12" r="4" />
-              <path
-                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
-              />
-            </svg>
+          <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Dunkles Design" data-i18n-attr="aria-label:nav.themeLabel">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
           </button>
-          <button
-            class="icon-btn nav-toggle"
-            type="button"
-            data-nav-toggle
-            aria-expanded="false"
-            data-i18n-attr="aria-label:nav.menuLabel"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              aria-hidden="true"
-            >
-              <path d="M4 7h16M4 12h16M4 17h16" />
-            </svg>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="nav.install">Installieren</a>
+          <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Menü" data-i18n-attr="aria-label:nav.menuLabel">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
           </button>
         </div>
       </div>
@@ -172,455 +96,243 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <h1 class="hero-title">
-              <span class="reveal-line"><span data-i18n="hero.title1">Mehr Gewicht.</span></span>
-              <span class="reveal-line"
-                ><span><em data-i18n="hero.title2">Jede Woche.</em></span></span
-              >
+        <div class="wrap">
+          <div>
+            <h1>
+              <span data-i18n="hero.title1">Mehr Gewicht.</span>
+              <span data-i18n="hero.title2">Jede Woche.</span>
             </h1>
-            <p class="lead" data-i18n="hero.lead">
-              Overload ist der Tracker für Kraftsport, der die Last nach Regeln steigert. Du loggst
-              den Satz, Overload rechnet die nächste Woche. Kein Konto, keine Cloud.
-            </p>
-            <div class="hero-cta">
-              <a class="btn btn-primary" href="#principle" data-i18n="hero.ctaPrimary"
-                >So funktioniert es</a
-              >
-              <a
-                class="btn btn-ghost"
-                href="https://github.com/wakahuula/overload-site"
-                target="_blank"
-                rel="noopener"
-                data-i18n="hero.ctaSecondary"
-                >Projekt auf GitHub</a
-              >
-            </div>
+            <p class="lead" data-i18n="hero.lead">Overload ist ein Trainings-Tracker für Kraftsport. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
+            <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Bei Google Play installieren</a>
+            <p class="note" data-i18n="hero.note">Kostenlos für Android, ohne Konto und ohne Werbung.</p>
           </div>
 
-          <div class="hero-stage" data-hero-bar aria-hidden="true">
-            <div class="bar">
-              <span class="bar-sleeve"></span>
-              <span class="bar-collar"></span>
-              <span class="bar-stack left"></span>
-              <span class="bar-shaft"></span>
-              <span class="bar-stack right"></span>
-              <span class="bar-collar"></span>
-              <span class="bar-sleeve"></span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      <section class="principle" id="principle" data-principle>
-        <div class="pr-flash" aria-hidden="true"></div>
-        <div class="principle-sticky">
-          <div class="wrap principle-inner">
-            <div class="principle-head">
-              <h2 class="section-title" data-i18n="principle.title">Scrollen lädt die Stange.</h2>
-              <p class="lead" data-i18n="principle.lead" style="margin-inline: auto">
-                Progressive Overload heißt: ein bisschen mehr als letzte Woche. Overload macht
-                daraus eine Regel und rechnet das Arbeitsgewicht für jede
-                Einheit aus.
-              </p>
-            </div>
-
-            <div class="bar" role="img" data-i18n-attr="aria-label:principle.barLabel">
-              <span class="bar-sleeve"></span>
-              <span class="bar-collar"></span>
-              <span class="bar-stack left"></span>
-              <span class="bar-shaft"></span>
-              <span class="bar-stack right"></span>
-              <span class="bar-collar"></span>
-              <span class="bar-sleeve"></span>
-            </div>
-
-            <div class="load-weight">
-              <span data-load-weight>20</span><small data-i18n="principle.unit">kg</small>
-            </div>
-            <div class="load-caption" data-load-caption data-i18n="principle.msg0">
-              Leere Stange · 20 kg
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="demo">
-        <div class="wrap demo-grid">
-          <div class="demo-copy" data-reveal>
-            <h2 class="section-title" data-i18n="demo.title">Rechne deine Stange aus.</h2>
-            <p class="lead" data-i18n="demo.lead">
-              Stell das Gewicht ein, Overload verteilt es auf die Scheiben. Die Farben folgen
-              dem IPF-Code der App.
-            </p>
-          </div>
-
-          <div class="demo-phone" data-plate-demo data-reveal data-delay="1">
+          <div class="hero-stage">
+            <svg class="hero-blob" viewBox="0 0 300 300" aria-hidden="true"><path d="M288.9 150.0L286.0 161.9L282.2 173.3L277.8 184.2L272.7 194.6L267.1 204.6L261.1 214.1L254.6 223.2L247.7 232.0L240.3 240.3L232.4 248.2L223.9 255.5L214.8 262.2L205.1 268.2L194.9 273.3L184.1 277.4L173.0 280.5L161.6 282.5L150.0 283.3L138.4 282.9L126.8 281.5L115.5 278.9L104.4 275.4L93.6 270.9L83.2 265.7L73.2 259.6L63.7 252.9L54.5 245.5L45.9 237.4L37.8 228.6L30.2 219.1L23.4 209.0L17.5 198.2L12.5 186.8L8.7 174.9L6.2 162.6L5.1 150.0L5.5 137.4L7.5 124.9L11.0 112.8L16.1 101.2L22.4 90.5L30.0 80.7L38.5 71.9L47.8 64.2L57.6 57.6L67.7 51.9L78.0 47.1L88.2 43.0L98.5 39.6L108.7 36.5L118.9 33.8L129.1 31.3L139.4 29.0L150.0 27.1L160.9 25.5L172.1 24.4L183.8 24.0L195.7 24.6L207.7 26.2L219.8 29.1L231.7 33.4L243.0 39.1L253.7 46.3L263.3 54.9L271.7 64.8L278.7 75.7L284.2 87.4L288.1 99.7L290.4 112.4L291.2 125.1L290.7 137.7Z" /></svg>
             <div class="phone">
-              <div class="phone-screen">
-                <div class="notch" aria-hidden="true"></div>
-                <div class="statusbar"><span data-demo-clock>20:24</span><span>Overload</span></div>
-                <div class="demo-body">
-                  <div class="demo-head">
-<span class="demo-title" data-i18n="demo.screenLabel">Hantel laden</span>
-                  </div>
+              <img src="images/today-de-light.webp" width="780" height="1688" data-shot="today" alt="Startseite der App: nächstes Training Unterkörper Volumen, Woche 5 von 12, mit sechs Übungen" data-i18n-attr="alt:hero.shotAlt" />
+            </div>
+            <img class="hero-plates" src="images/stack.webp" width="1120" height="1120" alt="" />
+          </div>
+        </div>
+      </section>
 
-                  <div class="weight-card">
-                    <div class="wnum">
-                      <span data-demo-value>100</span><small data-demo-unit>kg</small>
-                    </div>
-                    <div class="stepper">
-                      <button
-                        type="button"
-                        data-demo-minus
-                        data-i18n-attr="aria-label:demo.minus"
-                      >
-                        −
-                      </button>
-                      <button type="button" data-demo-plus data-i18n-attr="aria-label:demo.plus">
-                        +
-                      </button>
-                    </div>
-                  </div>
+      <section class="principle" data-principle>
+        <div class="principle-sticky">
+          <div class="wrap">
+            <h2 data-i18n="principle.title">Jedes Mal ein bisschen mehr</h2>
+            <p class="lead" data-i18n="principle.lead">Das heißt Progressive Overload. Die App macht daraus eine Regel und gibt dir für jede Einheit das Gewicht vor.</p>
+          </div>
+          <div class="bar-frames" aria-hidden="true">
+            <img src="images/bar-0.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="images/bar-1.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="images/bar-2.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="images/bar-3.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="images/bar-4.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="images/bar-5.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img class="is-on" src="images/bar-6.webp" width="1400" height="613" alt="" data-bar-frame />
+          </div>
+          <div aria-hidden="true">
+            <div class="load-weight" data-load-weight>220 kg</div>
+            <div class="load-caption" data-load-caption></div>
+          </div>
+        </div>
+      </section>
 
-                  <input
-                    class="range"
-                    type="range"
-                    data-demo-range
-                    min="20"
-                    max="220"
-                    step="2.5"
-                    value="100"
-                    data-i18n-attr="aria-label:demo.weightLabel"
-                  />
-                  <div class="range-scale">
-                    <span data-demo-scale-min>20</span>
-                    <span data-demo-scale-mid>120</span>
-                    <span data-demo-scale-max>220</span>
-                  </div>
+      <section class="section" id="training">
+        <div class="wrap split">
+          <div>
+            <h2 data-i18n="training.title">Dein nächster Satz steht schon da</h2>
+            <p class="lead" data-i18n="training.lead">Gewicht und Wiederholungen sind ausgefüllt. Ein Tipp bestätigt den Satz, dann läuft die Pause.</p>
+            <ul class="list">
+              <li data-i18n="training.item1">Die letzte Einheit steht direkt bei der Übung.</li>
+              <li data-i18n="training.item2">Der Pausentimer meldet sich auch, wenn die App im Hintergrund ist.</li>
+              <li data-i18n="training.item3">Im Supersatz wechselt die App von selbst zwischen den Übungen.</li>
+              <li data-i18n="training.item4">Einen Rekord erkennt sie, sobald du den Satz bestätigst.</li>
+            </ul>
+          </div>
+          <div class="phone">
+            <img src="images/logger-de-light.webp" width="780" height="1688" loading="lazy" data-shot="logger" alt="Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer" data-i18n-attr="alt:training.shotAlt" />
+          </div>
+        </div>
 
-                  <div class="unit-toggle" role="group" data-i18n-attr="aria-label:demo.unitLabel">
-                    <button type="button" data-unit="kg" aria-pressed="true" data-i18n="demo.unitKg">
-                      kg
-                    </button>
-                    <button type="button" data-unit="lb" aria-pressed="false" data-i18n="demo.unitLb">
-                      lbs
-                    </button>
-                  </div>
-
-                  <div class="bar-card">
-                    <div class="bar" aria-hidden="true">
-                      <span class="bar-sleeve"></span>
-                      <span class="bar-collar"></span>
-                      <span class="bar-stack left" data-demo-stack="left">
-                        <i class="plate is-on" style="background: var(--plate-25); width: 19px; height: 71px"></i>
-                        <i class="plate is-on" style="background: var(--plate-15); width: 13px; height: 49px"></i>
-                      </span>
-                      <span class="bar-shaft"></span>
-                      <span class="bar-stack right" data-demo-stack="right">
-                        <i class="plate is-on" style="background: var(--plate-25); width: 19px; height: 71px"></i>
-                        <i class="plate is-on" style="background: var(--plate-15); width: 13px; height: 49px"></i>
-                      </span>
-                      <span class="bar-collar"></span>
-                      <span class="bar-sleeve"></span>
-                    </div>
-                    <div class="side-note" data-demo-note>Pro Seite 40 kg · Scheiben: 2</div>
-                  </div>
+        <div class="wrap demos">
+          <div class="panel demo" data-plate-demo>
+            <h2 data-i18n="demo.title">Welche Scheiben müssen drauf?</h2>
+            <p class="lead" data-i18n="demo.lead">Beim Training zeigt dir die App die Scheiben pro Seite, in den Farben des IPF-Codes. Probier es aus.</p>
+            <div class="demo-body">
+              <div class="demo-row">
+                <span class="big-num" data-demo-value>100 kg</span>
+                <div class="group" role="group" aria-label="Einheit" data-i18n-attr="aria-label:demo.unitLabel">
+                  <button type="button" data-unit="kg" aria-pressed="true">kg</button>
+                  <button type="button" data-unit="lb" aria-pressed="false">lbs</button>
                 </div>
               </div>
+              <div class="demo-bar" data-demo-bar></div>
+              <p class="demo-status" data-demo-plates></p>
+              <div class="range-row">
+                <button class="icon-btn" type="button" data-demo-minus aria-label="Gewicht verringern" data-i18n-attr="aria-label:demo.minus">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg>
+                </button>
+                <input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Gewicht auf der Stange" data-i18n-attr="aria-label:demo.weightLabel" />
+                <button class="icon-btn" type="button" data-demo-plus aria-label="Gewicht erhöhen" data-i18n-attr="aria-label:demo.plus">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel demo" data-prog-demo>
+            <h2 data-i18n="prog.title">Und wenn es mal nicht klappt?</h2>
+            <p class="lead" data-i18n="prog.lead">Dann greift die Regel deines Plans. Hier siehst du die Hauptübung von GZCLP am Beispiel Bankdrücken.</p>
+            <div class="demo-body">
+              <div class="demo-row">
+                <span class="big-num" data-prog-weight>80 kg</span>
+                <span class="note"><span data-i18n="prog.exercise">Bankdrücken</span> · <span data-prog-session></span></span>
+              </div>
+              <ol class="ladder" data-prog-ladder aria-label="Stufen: Sätze mal Wiederholungen" data-i18n-attr="aria-label:prog.ladder">
+                <li>5×3+</li>
+                <li>6×2+</li>
+                <li>10×1+</li>
+              </ol>
+              <p class="demo-status" data-prog-event role="status"></p>
+              <div class="demo-buttons">
+                <button class="btn btn-primary" type="button" data-prog="success" data-i18n="prog.success">Geschafft</button>
+                <button class="btn" type="button" data-prog="fail" data-i18n="prog.fail">Nicht geschafft</button>
+                <button class="btn" type="button" data-prog="reset" data-i18n="prog.reset">Von vorn</button>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="progression">
-        <div class="wrap demo-grid demo-grid--reverse">
-          <div class="demo-copy" data-reveal>
-            <h2 class="section-title" data-i18n="prog.title">Was nächste Woche passiert.</h2>
-            <p class="lead" data-i18n="prog.lead">
-              Ein erfülltes Soll hebt den Training Max. Ein Fehlschlag steigt die Schema-Leiter
-              hinauf, und wer auch die letzte Stufe verfehlt, setzt den Training Max zurück.
-            </p>
-            <p class="caption" data-i18n="prog.caption">
-              Vereinfachte GZCL-Progression, dieselbe Logik wie in der App.
-            </p>
+      <section class="section plans" id="plans">
+        <div class="wrap split">
+          <div class="phone">
+            <img src="images/plans-de-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Planliste der App mit dem aktiven Plan Overload Aufbau" data-i18n-attr="alt:plans.shotAlt" />
           </div>
-
-          <div class="prog-card" data-prog-demo data-reveal data-delay="1">
-            <div class="prog-stats">
-              <div class="prog-stat">
-                <b data-prog-week>1</b><span data-i18n="prog.week">Woche</span>
-              </div>
-              <div class="prog-stat">
-                <b data-prog-tm>100 kg</b><span data-i18n="prog.tm">Training Max</span>
-              </div>
-              <div class="prog-stat">
-                <b data-prog-scheme>5×3</b><span data-i18n="prog.scheme">Schema</span>
-              </div>
-              <div class="prog-stat">
-                <b data-prog-work>85 kg</b><span data-i18n="prog.work">Arbeitsgewicht</span>
-              </div>
-            </div>
-
-            <div class="scheme-ladder" data-prog-ladder aria-hidden="true">
-              <span>5×3</span><span>6×2</span><span>10×1</span>
-            </div>
-
-            <div class="prog-event" data-prog-event data-event="start">
-              Start bei Training Max 100 kg.
-            </div>
-
-            <div class="prog-controls">
-              <button class="btn btn-sm btn-success" type="button" data-prog="success" data-i18n="prog.success">
-                Ziel erreicht
-              </button>
-              <button class="btn btn-sm btn-quiet" type="button" data-prog="fail" data-i18n="prog.fail">
-                Ziel verfehlt
-              </button>
-              <button class="btn btn-sm btn-quiet" type="button" data-prog="reset" data-i18n="prog.reset">
-                Zurücksetzen
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="features">
-        <div class="wrap">
-          <h2 class="section-title" data-reveal data-i18n="features.title">Was Overload kann.</h2>
-
-          <div class="grid">
-            <article class="card" data-reveal>
-              <h3 data-i18n="feat.programs.title">Bewährte Pläne, eigener Builder</h3>
-              <p data-i18n="feat.programs.text">
-                GZCLP, nSuns und PPL liegen fertig bereit. Oder du baust deinen eigenen Plan:
-                Übungs-Slots, Supersätze, Deload-Wochen und ein Cover für die Bibliothek.
-              </p>
-            </article>
-
-            <article class="card" data-reveal data-delay="1">
-              <h3 data-i18n="feat.progression.title">Die Last steigt nach Regeln</h3>
-              <p data-i18n="feat.progression.text">
-                Linear, Double Progression, AMRAP, RPE, RIR, Prozent oder Cycle. Du legst die Regel
-                fest, Overload rechnet das nächste Arbeitsgewicht und hält eine Fail-Policy samt
-                Training-Max-Reset bereit.
-              </p>
-            </article>
-
-            <article class="card" data-reveal data-delay="2">
-              <h3 data-i18n="feat.logger.title">Zielwerte stehen schon da</h3>
-              <p data-i18n="feat.logger.text">
-                Vorausgefüllte Sätze, ein Tap bestätigt. Supersätze bleiben gruppiert, der
-                Rest-Timer zählt die Pause und meldet sich auch, wenn die App im Hintergrund liegt.
-                Der letzte T1-Satz ist AMRAP.
-              </p>
-            </article>
-
-            <article class="card" data-reveal data-delay="3">
-              <h3 data-i18n="feat.records.title">Der PR-Moment passiert im Satz</h3>
-              <p data-i18n="feat.records.text">
-                Overload erkennt einen Rekord beim Bestätigen des Satzes, mit Haptik und einem
-                kurzen Flash. Die erste geloggte Leistung ist eine Basislinie und wird nicht
-                gefeiert.
-              </p>
-            </article>
-
-            <article class="card" data-reveal>
-              <h3 data-i18n="feat.analysis.title">Volumen, Balance, Verlauf</h3>
-              <p data-i18n="feat.analysis.text">
-                Volumen pro Muskel, wöchentliche Drücken:Ziehen-Balance und ein Balance-Trend über
-                mehrere Wochen. Dazu ein Wochenreport, der seinen Vorschlag direkt in den Plan
-                einträgt.
-              </p>
-            </article>
-
-            <article class="card" data-reveal data-delay="1">
-              <h3 data-i18n="feat.portability.title">Deine Historie bleibt deine</h3>
-              <p data-i18n="feat.portability.text">
-                Hol deine Workouts aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp. Eigene Programme
-                teilst du als CAR-Datei, jeder Block gegen seine Prüfsumme abgesichert.
-              </p>
-            </article>
-
-            <article class="card" data-reveal data-delay="2">
-              <h3 data-i18n="feat.adapt.title">Dein Gerät, deine Einheiten</h3>
-              <p data-i18n="feat.adapt.text">
-                Kilogramm oder Pfund, Meter oder Fuß: alles ist eine Anzeige-Einstellung. Hell oder
-                dunkel, Deutsch oder Englisch, und die Schriftgröße stellst du selbst ein.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="plates">
-        <div class="wrap">
-          <h2 class="section-title" data-reveal data-i18n="plates.title">
-            Farbcode wie auf der Plattform.
-          </h2>
-          <p class="lead" data-reveal data-i18n="plates.lead">
-            Jedes Gewicht hat seine Farbe, von der 25er bis zur kleinen 2,5er. In der App markiert
-            der Code Buttons, Balken und Bestleistungen.
-          </p>
-
-          <div class="legend">
-            <div class="chip" data-reveal>
-              <i style="background: var(--plate-25)"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p25">25 kg</div>
-                <div class="lb" data-i18n="plates.p25sub">55 lb · Rot</div>
-              </div>
-            </div>
-            <div class="chip" data-reveal data-delay="1">
-              <i style="background: var(--plate-20)"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p20">20 kg</div>
-                <div class="lb" data-i18n="plates.p20sub">45 lb · Blau</div>
-              </div>
-            </div>
-            <div class="chip" data-reveal data-delay="2">
-              <i style="background: var(--plate-15)"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p15">15 kg</div>
-                <div class="lb" data-i18n="plates.p15sub">35 lb · Gelb</div>
-              </div>
-            </div>
-            <div class="chip" data-reveal data-delay="1">
-              <i style="background: var(--plate-10)"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p10">10 kg</div>
-                <div class="lb" data-i18n="plates.p10sub">25 lb · Grün</div>
-              </div>
-            </div>
-            <div class="chip" data-reveal data-delay="2">
-              <i style="background: var(--plate-5)"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p5">5 kg</div>
-                <div class="lb" data-i18n="plates.p5sub">10 lb · Weiß</div>
-              </div>
-            </div>
-            <div class="chip" data-plate="2" data-reveal data-delay="3">
-              <i style="background: #0b0d0f"></i>
-              <div>
-                <div class="kg" data-i18n="plates.p2">2,5 kg</div>
-                <div class="lb" data-i18n="plates.p2sub">5 lb · Schwarz</div>
-              </div>
+          <div>
+            <h2 data-i18n="plans.title">Nimm einen fertigen Plan oder bau deinen eigenen</h2>
+            <p class="lead" data-i18n="plans.lead">Sechs Pläne sind von Overload, dazu kommen bekannte Programme. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
+            <ul class="list plan-list">
+              <li>
+                <strong data-i18n="plans.name1">Overload Fundament</strong>
+                <span class="note" data-i18n="plans.days3">3 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name2">Overload Aufbau</strong>
+                <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name3">Overload Gezeiten</strong>
+                <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name4">Overload Gipfel</strong>
+                <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name5">Overload Schichtwerk</strong>
+                <span class="note" data-i18n="plans.days5">5 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name6">Overload Sechsertakt</strong>
+                <span class="note" data-i18n="plans.days6">6 Tage pro Woche</span>
+              </li>
+            </ul>
+            <p class="note plans-more" data-i18n="plans.more">Auch dabei: GZCLP, nSuns, Ice Cream Fitness und zwei PPL-Pläne.</p>
+            <div class="ai">
+              <h3 data-i18n="plans.aiTitle">Plan von deiner KI</h3>
+              <p data-i18n="plans.aiText">Overload schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.</p>
+              <a class="link" href="plan/" data-i18n="plans.aiLink" data-i18n-attr="href:footer.planHref">Plan-Format ansehen</a>
             </div>
           </div>
         </div>
       </section>
 
       <section class="section" id="analysis">
-        <div class="wrap analysis-grid">
-          <div data-reveal>
-            <h2 class="section-title" data-i18n="analysis.title">Volumen, Balance und Verlauf.</h2>
-            <p class="lead" data-i18n="analysis.lead">
-              Overload zählt nach jeder Session Abschluss-Punkte pro Muskel, vergleicht Drücken und
-              Ziehen und führt den Trend über Wochen. Der Wochenreport schreibt seinen Vorschlag
-              direkt in den Plan.
-            </p>
-          </div>
-
-          <div data-reveal data-delay="1">
-            <div class="prog-card">
-              <div class="balance">
-                <div class="balance-head">
-<span class="chart-title" data-i18n="balance.label">Drücken : Ziehen</span>
-<span class="chart-note" data-i18n="balance.example">Beispieldaten</span>
-                </div>
-
-                <div class="balance-row">
-                  <span data-i18n="balance.push">Drücken</span>
-                  <span class="balance-track"
-                    ><span class="balance-fill push" data-balance="54" style="--w: 54%"></span
-                  ></span>
-                  <span class="val">54 %</span>
-                </div>
-                <div class="balance-row">
-                  <span data-i18n="balance.pull">Ziehen</span>
-                  <span class="balance-track"
-                    ><span class="balance-fill pull" data-balance="46" style="--w: 46%"></span
-                  ></span>
-                  <span class="val">46 %</span>
-                </div>
+        <div class="wrap">
+          <div class="analysis-panel">
+            <div class="analysis-copy">
+              <h2 data-i18n="analysis.title">Sieh, was sich tut</h2>
+              <p class="lead" data-i18n="analysis.lead">Für jede Übung siehst du dein geschätztes Maximum über die Zeit. Dazu kommen deine Rekorde, ein Kalender und der Wochenreport.</p>
+              <p class="lead" data-i18n="analysis.muscles">Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.</p>
+              <p class="note" data-i18n="analysis.note">Alle App-Bilder zeigen Beispieldaten.</p>
+            </div>
+            <div class="analysis-phones">
+              <div class="phone">
+                <img src="images/stats-de-light.webp" width="780" height="1688" loading="lazy" data-shot="stats" alt="Statistik zur Kniebeuge: geschätztes Maximum als Verlauf über drei Monate" data-i18n-attr="alt:analysis.statsAlt" />
+              </div>
+              <div class="phone">
+                <img src="images/muscles-de-light.webp" width="780" height="1688" loading="lazy" data-shot="muscles" alt="Sätze pro Muskelgruppe in dieser Woche und das Verhältnis Drücken zu Ziehen" data-i18n-attr="alt:analysis.musclesAlt" />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="privacy">
-        <div class="wrap">
-          <div class="privacy-grid">
-            <div data-reveal>
-              <h2 class="section-title" data-i18n="privacy.title">
-                Dein Studio hat kein WLAN. Egal.
-              </h2>
-              <p class="lead" data-i18n="privacy.lead">
-                Overload läuft vollständig auf dem Gerät. Keine Anmeldung, keine Sync-Warteschleife,
-                kein Server, der mitliest.
-              </p>
-            </div>
-
-            <ul class="check-list" style="margin-top: 56px" data-reveal data-delay="1">
-              <li data-i18n="privacy.item1">Kein Konto, keine E-Mail, kein Passwort.</li>
-              <li data-i18n="privacy.item2">Trainingsdaten verlassen das Gerät nicht.</li>
-              <li data-i18n="privacy.item3">Import und Export in beide Richtungen, jederzeit.</li>
-              <li data-i18n="privacy.item5">Kein Tracking, keine Werbe-IDs, keine Analytics.</li>
-            </ul>
+      <section class="section data" id="data">
+        <div class="wrap split">
+          <div>
+            <h2 data-i18n="data.title">Dein Training bleibt bei dir</h2>
+            <p class="lead" data-i18n="data.lead">Overload speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
+            <a class="link" href="datenschutz/" data-i18n="data.privacyLink" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung lesen</a>
           </div>
-
-          <div class="nogo" data-reveal>
-            <h3 data-i18n="nogo.title">Kein Abo für die Basics.</h3>
-            <p class="lead" data-i18n="nogo.lead">
-              Andere Tracker sperren den Kern hinter einem Abo. Overload hält Logging, Programme und
-              Datenexport offen.
-            </p>
-          </div>
+          <ul class="list data-list">
+            <li>
+              <h3 data-i18n="data.importTitle">Umziehen</h3>
+              <p data-i18n="data.importText">Deinen Verlauf aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp importierst du als Datei.</p>
+            </li>
+            <li>
+              <h3 data-i18n="data.exportTitle">Mitnehmen</h3>
+              <p data-i18n="data.exportText">Du exportierst deine Trainings als CSV oder alles zusammen als JSON-Backup.</p>
+            </li>
+            <li>
+              <h3 data-i18n="data.backupTitle">Sichern</h3>
+              <p data-i18n="data.backupText">Ist die Android-Sicherung eingeschaltet, liegt eine Kopie in deinem Google-Konto. Wir sehen sie nicht.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section class="section" id="faq">
-        <div class="wrap">
-          <h2 class="section-title" data-reveal data-i18n="faq.title">Kurz beantwortet.</h2>
-
-          <div class="faq">
-            <details data-reveal>
-              <summary data-i18n="faq.q1">Ist Overload kostenlos?</summary>
-              <p data-i18n="faq.a1">
-                Ja. Logging, Programme und Export sind kostenlos gedacht. Ein Preis käme erst für
-                Netz- und Zusatzfunktionen wie Sync, adaptive Steuerung oder erweiterte Analyse in
-                Frage, nicht für die Basics.
-              </p>
+      <section class="section faq" id="faq">
+        <div class="wrap split">
+          <h2 data-i18n="faq.title">Häufige Fragen</h2>
+          <div class="list">
+            <details>
+              <summary>
+                <span data-i18n="faq.q1">Ist Overload kostenlos?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a1">Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.</p>
             </details>
-            <details data-reveal>
-              <summary data-i18n="faq.q2">Wohin gehen meine Daten?</summary>
-              <p data-i18n="faq.a2">
-                Nirgendwohin. Overload speichert alles lokal in einer Datenbank auf dem Gerät. Für
-                das Training macht die App keine Netzwerkanfrage.
-              </p>
+            <details>
+              <summary>
+                <span data-i18n="faq.q2">Gibt es Overload für das iPhone?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a2">Zurzeit nicht. Overload gibt es für Android.</p>
             </details>
-            <details data-reveal>
-              <summary data-i18n="faq.q3">Gibt es Overload für iOS?</summary>
-              <p data-i18n="faq.a3">
-                Android und Web laufen. Die iOS-Fassung ist gebaut, aber noch nicht auf einem
-                Apple-Gerät geprüft. Deshalb nennen wir keinen Termin.
-              </p>
+            <details>
+              <summary>
+                <span data-i18n="faq.q3">Brauche ich im Studio Internet?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a3">Nein. Training, Statistik und Export laufen offline.</p>
             </details>
-            <details data-reveal>
-              <summary data-i18n="faq.q4">Kann ich meine Daten mitnehmen?</summary>
-              <p data-i18n="faq.a4">
-                Ja. Du exportierst deine Historie als CSV und deine Programme als CAR-Datei. Der
-                Import liest Strong, Hevy, JEFIT, FitNotes und Boostcamp.
-              </p>
+            <details>
+              <summary>
+                <span data-i18n="faq.q4">Kann ich in Pfund trainieren?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a4">Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.</p>
             </details>
-            <details data-reveal>
-              <summary data-i18n="faq.q5">Funktioniert es ohne Empfang?</summary>
-              <p data-i18n="faq.a5">
-                Ja. Training, Analyse und Export laufen offline.
-              </p>
+            <details>
+              <summary>
+                <span data-i18n="faq.q5">Welche Sprachen gibt es?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a5">Deutsch und Englisch.</p>
             </details>
           </div>
         </div>
@@ -628,30 +340,13 @@
 
       <section class="section" id="download">
         <div class="wrap">
-          <div class="cta-box" data-reveal>
-            <span class="cta-logo logo" aria-hidden="true">
-              <span class="logo-word">OVER</span>
-              <span class="logo-word">LOAD</span>
-              <span class="logo-bars"><i></i><i></i><i></i><i></i></span>
-            </span>
-            <h2 class="section-title" data-i18n="download.title">Overload ist in Entwicklung.</h2>
-            <p class="lead" data-i18n="download.lead">
-              Android und die Web-Version laufen, die iOS-Fassung ist gebaut und ungeprüft.
-              Store-Releases gibt es noch nicht. Den Entwicklungsstand findest du auf GitHub.
-            </p>
-            <div class="hero-cta">
-              <a
-                class="btn btn-primary"
-                href="https://github.com/wakahuula/overload-site"
-                target="_blank"
-                rel="noopener"
-                data-i18n="download.cta"
-                >Auf GitHub ansehen</a
-              >
+          <div class="download-panel">
+            <img src="images/stack.webp" width="1120" height="1120" loading="lazy" alt="" />
+            <div>
+              <h2 data-i18n="download.title">Bereit für die nächste Einheit?</h2>
+              <p class="lead" data-i18n="download.lead">Installiere Overload, wähl einen Plan und leg los.</p>
+              <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Bei Google Play installieren</a>
             </div>
-            <p class="cta-note" data-i18n="download.note">
-              Diese Seite setzt keine Cookies und lädt kein Tracking.
-            </p>
           </div>
         </div>
       </section>
@@ -659,37 +354,15 @@
 
     <footer class="footer">
       <div class="wrap">
+        <a class="logo" href="#top">Overload</a>
+        <nav>
+          <a href="datenschutz/" data-i18n="footer.privacy" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung</a>
+          <a href="plan/" data-i18n="footer.plan" data-i18n-attr="href:footer.planHref">Plan-Format</a>
+          <a href="https://github.com/wakahuula/overload-site" data-i18n="footer.repo">Quellcode der Website</a>
+        </nav>
         <p>
-          © <span data-year>2026</span> Overload ·
-          <span data-i18n="footer.tag">Kraftsport-Tracker</span>
-        </p>
-        <p>
-          <a
-            href="https://github.com/wakahuula/overload-site"
-            target="_blank"
-            rel="noopener"
-            data-i18n="footer.repo"
-            >Quellcode</a
-          >
-          ·
-          <a
-            href="https://github.com/wakahuula/overload-site/blob/main/LICENSE"
-            target="_blank"
-            rel="noopener"
-            data-i18n="footer.license"
-            >MIT-Lizenz</a
-          >
-          ·
-          <a href="plan/" data-i18n-attr="href:footer.planHref" data-i18n="footer.plan"
-            >Plan-Format</a
-          >
-          ·
-          <a
-            href="datenschutz/"
-            data-i18n-attr="href:footer.privacyHref"
-            data-i18n="footer.privacy"
-            >Datenschutzerklärung</a
-          >
+          <span data-i18n="footer.note">Diese Seite setzt keine Cookies und lädt kein Tracking.</span>
+          <span data-i18n="footer.trademark">Google Play ist eine Marke von Google LLC.</span>
         </p>
       </div>
     </footer>

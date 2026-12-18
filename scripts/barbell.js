@@ -1,121 +1,57 @@
 /**
- * Die Hantel: im Hero montiert sie sich einmal, im Prinzip-Abschnitt belädt
- * sie sich beim Scrollen. Reine Darstellung, die Last kommt aus den echten
- * Scheibenschritten.
+ * Die Hantel, die sich beim Scrollen belädt. Die Bilder kommen aus der 3D-Szene
+ * des Scheibenrechners der App, ein Bild je Scheibenpaar.
  */
 
 import { getLang, t } from './i18n.js';
+import { formatWeight } from './plate-math.js';
 
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-const HERO_PLATES = [25, 20, 15, 10, 5];
-const PRINCIPLE_PLATES = [25, 25, 20, 15, 10, 5];
-const STEP_MESSAGES = [
-  'principle.msg0',
-  'principle.msg1',
-  'principle.msg2',
-  'principle.msg3',
-  'principle.msg4',
-  'principle.msg5',
-  'principle.msg6',
-];
 const BAR_KG = 20;
+const PLATES = [25, 25, 20, 15, 10, 5];
 
-function plateClass(kg) {
-  if (kg >= 25) return 'p25';
-  if (kg >= 20) return 'p20';
-  if (kg >= 15) return 'p15';
-  if (kg >= 10) return 'p10';
-  return 'p5';
-}
-
-function formatter() {
-  return new Intl.NumberFormat(getLang() === 'en' ? 'en-US' : 'de-DE', {
-    maximumFractionDigits: 1,
-  });
-}
-
-function makePlate(kg) {
-  const plate = document.createElement('i');
-  plate.className = `plate ${plateClass(kg)}`;
-  plate.setAttribute('aria-hidden', 'true');
-  return plate;
-}
-
-function initHero() {
-  const hero = document.querySelector('[data-hero-bar]');
-  if (!hero) return;
-  for (const stack of hero.querySelectorAll('.bar-stack')) {
-    stack.replaceChildren();
-    HERO_PLATES.forEach((kg, index) => {
-      const plate = makePlate(kg);
-      stack.appendChild(plate);
-      if (reduceMotion) plate.classList.add('is-on');
-      else setTimeout(() => plate.classList.add('is-on'), 220 + index * 90);
-    });
-  }
-}
-
-function initPrinciple() {
+export function initBarbell() {
   const section = document.querySelector('[data-principle]');
   if (!section) return;
 
-  const stacks = section.querySelectorAll('.bar-stack');
+  const frames = section.querySelectorAll('[data-bar-frame]');
   const weightEl = section.querySelector('[data-load-weight]');
   const captionEl = section.querySelector('[data-load-caption]');
+  let shown = -1;
 
-  for (const stack of stacks) {
-    stack.replaceChildren();
-    for (const kg of PRINCIPLE_PLATES) stack.appendChild(makePlate(kg));
-  }
-  const plates = section.querySelectorAll('.bar-stack .plate');
-
-  function paint(progress) {
-    const p = Math.min(Math.max(progress, 0), 1);
-    const full = Math.floor(p * 6);
-    const fraction = p * 6 - full;
-    const loaded = Math.min(full + (fraction > 0.4 ? 1 : 0), 6);
-
-    plates.forEach((plate, index) => {
-      plate.classList.toggle('is-on', index % 6 < loaded);
-    });
-
-    if (weightEl) {
-      const added = PRINCIPLE_PLATES.slice(0, loaded).reduce((sum, kg) => sum + kg, 0);
-      weightEl.textContent = formatter().format(BAR_KG + 2 * added);
-    }
-
-    if (captionEl) {
-      captionEl.textContent = t(STEP_MESSAGES[loaded]);
-    }
-
-    section.classList.toggle('is-maxed', loaded >= 6);
+  function paint(loaded) {
+    shown = loaded;
+    frames.forEach((frame, index) => frame.classList.toggle('is-on', index === loaded));
+    const perSide = PLATES.slice(0, loaded).reduce((sum, kg) => sum + kg, 0);
+    weightEl.textContent = formatWeight(BAR_KG + 2 * perSide, 'kg', getLang());
+    captionEl.textContent =
+      loaded === 0
+        ? t('principle.empty')
+        : t('principle.loaded', { plate: formatWeight(PLATES[loaded - 1], 'kg', getLang()) });
   }
 
-  if (reduceMotion) {
-    paint(1);
-    document.addEventListener('overload:lang', () => paint(1));
+  // Ohne Bewegung ist der Abschnitt nicht verlängert: gleich die volle Stange.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    paint(PLATES.length);
+    document.addEventListener('overload:lang', () => paint(shown));
     return;
   }
 
-  let frame = 0;
+  let request = 0;
   const update = () => {
-    frame = 0;
+    request = 0;
     const rect = section.getBoundingClientRect();
-    const total = rect.height - window.innerHeight;
-    paint(total > 0 ? -rect.top / total : 0);
+    const travel = rect.height - window.innerHeight;
+    const progress = travel > 0 ? Math.min(Math.max(-rect.top / travel, 0), 1) : 0;
+    // Das letzte Zehntel des Wegs bleibt die volle Stange stehen.
+    const loaded = Math.min(Math.round((progress / 0.9) * PLATES.length), PLATES.length);
+    if (loaded !== shown) paint(loaded);
   };
   const schedule = () => {
-    if (!frame) frame = requestAnimationFrame(update);
+    if (!request) request = requestAnimationFrame(update);
   };
 
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule);
-  document.addEventListener('overload:lang', update);
+  document.addEventListener('overload:lang', () => paint(shown));
   update();
-}
-
-export function initBarbell() {
-  initHero();
-  initPrinciple();
 }
