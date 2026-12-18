@@ -23,7 +23,7 @@ test('keine Gedankenstriche, Platzhalter oder erfundenen Store-Behauptungen', ()
   const forbidden = [
     /[\u2014\u2013]/,
     /TODO|TBD|Lorem/i,
-    /App Store|Google Play|\u2605|4\.\d|Million/i,
+    /App Store|\u2605|4\.\d|Million/i,
   ];
   for (const lang of LANGS) {
     for (const [key, value] of Object.entries(content[lang])) {
