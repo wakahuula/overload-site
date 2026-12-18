@@ -18,12 +18,12 @@ If every set has its own target, "sets" is a list (1–20) instead of a number. 
 
 "progression" has "rule" and that rule's parameters:
 - "linear": "step" (more weight after every completed session), optional "ladder" (list of {"sets", "reps"}: stages after the exercise's scheme; a failed session moves to the next stage at the same weight, after the last one the exercise returns to its scheme with "resetPercent" (percentage of the last weight) or "resetStep" (last weight of the first stage plus a step); only with "sets" as a number and "reps"). Without "ladder", optional "resetAfter" (misses in a row, then the weight drops to "resetPercent"; before that it stays) or "workPercent" (this slot uses that percentage of the exercise's working weight and does not raise it itself, e.g. 90 on the light day). Without "ladder" and "workPercent", optional "startStep" with "startSessions" (the first that many completed sessions rise by "startStep", then by "step")
-- "double": "upperReps", "step" (reps first up to "upperReps", then more weight)
-- "amrap": "step" (increase based on the last set taken to as many reps as possible) or "tiers" (list of {"minReps", "step"}: from "minReps" reps in the open set the TM rises by "step", below that it stays)
-- "rpe": "targetRpe", "tolerance"
-- "rir": "targetRir", "tolerance"
+- "double": only "step" (more reps first, up to the top of the range set on the exercise, then more weight)
+- "amrap": with "amrapLast" or an "amrap" set. "step" and "upperReps" (more weight from "upperReps" reps in the last set; 12 if left out) or "tiers" (list of {"minReps", "step"}: from "minReps" reps in the open set the TM rises by "step", below that it stays)
+- "rpe": "targetRpe", "tolerance", "step"
+- "rir": "targetRir", "tolerance", "step" (both only with "weight" or "percentTM")
 - "percentage": "stepPercent", "percentBase" ("tm" or "weight"), only with "reps"
-- "cycle": "cycleSteps" and "cycleReps" (one value per cycle week, same length)
+- "cycle": "cycleSteps" (step after each training week, can be 0 or negative) and "cycleReps" (reps per week), same length, then it starts over; only with "weight" or "percentTM"
 - "time": "stepSeconds", "maxSeconds"
 - "distance": "stepDistance", "maxDistance"
 - "none": no increase
