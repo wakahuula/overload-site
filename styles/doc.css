@@ -16,7 +16,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--tint-action);
+  outline: 2px solid var(--primary);
   outline-offset: 3px;
   border-radius: var(--r-badge);
 }
@@ -31,13 +31,13 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: var(--sp-l);
-  margin-bottom: var(--sp-xxl);
+  gap: 16px;
+  margin-bottom: 32px;
   font-size: 14px;
   color: var(--mut);
 }
 
-.doc-top a {
+.doc-top a:not(.logo) {
   color: var(--mut);
 }
 
@@ -47,7 +47,7 @@ a {
   font-size: clamp(32px, 6vw, 48px);
   line-height: 1.05;
   letter-spacing: -0.015em;
-  margin: 0 0 var(--sp-l);
+  margin: 0 0 16px;
   text-wrap: balance;
 }
 
@@ -56,12 +56,12 @@ a {
   font-weight: 700;
   font-size: 24px;
   letter-spacing: -0.01em;
-  margin: 48px 0 var(--sp-m);
+  margin: 48px 0 12px;
 }
 
 .doc h3 {
   font-size: 18px;
-  margin: 28px 0 var(--sp-s);
+  margin: 28px 0 8px;
 }
 
 .doc p,
@@ -73,17 +73,17 @@ a {
 .doc code {
   font-family: var(--font-code);
   font-size: 0.9em;
-  background: var(--code-bg);
-  color: var(--code-ink);
+  background: var(--surface);
+  color: var(--text);
   padding: 1px 5px;
   border-radius: var(--r-badge);
 }
 
 .doc pre {
-  background: var(--code-bg);
-  color: var(--code-ink);
+  background: var(--surface);
+  color: var(--text);
   border-radius: var(--r-row);
-  padding: var(--sp-l);
+  padding: 16px;
   overflow-x: auto;
   font-size: 13px;
   line-height: 1.5;

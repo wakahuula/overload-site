@@ -1,323 +1,275 @@
 /**
  * Zweisprachiger Inhalt der Website. `de` ist die Referenz, `en` muss dieselbe
- * Schlüsselmenge tragen (tests/content.test.js erzwingt das). Alle Aussagen
- * stammen aus README.md und STATUS.md der App; nichts ist erfunden.
+ * Schlüsselmenge tragen (tests/content.test.js erzwingt das). Aussagen nur, wenn
+ * die veröffentlichte App sie erfüllt: Quelle sind der Eintrag bei Google Play
+ * und das README der App.
  */
 
 export const LANGS = ['de', 'en'];
 
 export const content = {
   de: {
-    'meta.title': 'Overload · Mehr Gewicht. Jede Woche.',
+    'meta.title': 'Overload · Trainings-Tracker für Kraftsport',
     'meta.description':
-      'Overload ist der Workout-Tracker für Kraftsport. Offline-first, ohne Konto, mit echter Progression: linear, Double Progression, AMRAP, RPE und RIR. Alle Daten bleiben auf dem Gerät.',
+      'Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto.',
     skip: 'Zum Inhalt springen',
 
-    'nav.principle': 'Prinzip',
-    'nav.features': 'Funktionen',
-    'nav.analysis': 'Analyse',
-    'nav.privacy': 'Datenschutz',
-    'nav.download': 'Download',
-    'nav.menuLabel': 'Menü öffnen',
-    'nav.themeLabel': 'Erscheinungsbild wechseln',
-    'nav.langLabel': 'Sprache wechseln',
+    'nav.training': 'Training',
+    'nav.plans': 'Pläne',
+    'nav.analysis': 'Statistik',
+    'nav.data': 'Deine Daten',
+    'nav.faq': 'Fragen',
+    'nav.install': 'Installieren',
+    'nav.menuLabel': 'Menü',
+    'nav.themeLabel': 'Dunkles Design',
+    'nav.langLabel': 'Sprache',
 
     'hero.title1': 'Mehr Gewicht.',
     'hero.title2': 'Jede Woche.',
     'hero.lead':
-      'Overload ist der Tracker für Kraftsport, der die Last nach Regeln steigert. Du loggst den Satz, Overload rechnet die nächste Woche. Kein Konto, keine Cloud.',
-    'hero.ctaPrimary': 'So funktioniert es',
-    'hero.ctaSecondary': 'Projekt auf GitHub',
+      'Overload ist ein Trainings-Tracker für Kraftsport. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
+    'hero.cta': 'Bei Google Play installieren',
+    'hero.note': 'Kostenlos für Android, ohne Konto und ohne Werbung.',
+    'hero.shotAlt':
+      'Startseite der App: nächstes Training Unterkörper Volumen, Woche 5 von 12, mit sechs Übungen',
 
-    'principle.title': 'Scrollen lädt die Stange.',
+    'principle.title': 'Jedes Mal ein bisschen mehr',
     'principle.lead':
-      'Progressive Overload heißt: ein bisschen mehr als letzte Woche. Overload macht daraus eine Regel und rechnet das Arbeitsgewicht für jede Einheit aus.',
-    'principle.barLabel': 'Hantel, die sich beim Scrollen belädt',
-    'principle.unit': 'kg',
-    'principle.msg0': 'Leere Stange · 20 kg',
-    'principle.msg1': 'Zwei 25er drauf',
-    'principle.msg2': 'Noch zwei 25er',
-    'principle.msg3': 'Zwei 20er folgen',
-    'principle.msg4': 'Zwei 15er drauf',
-    'principle.msg5': 'Zwei 10er drauf',
-    'principle.msg6': 'Vollbeladen · neue Bestleistung',
+      'Das heißt Progressive Overload. Die App macht daraus eine Regel und gibt dir für jede Einheit das Gewicht vor.',
+    'principle.empty': 'Leere Stange',
+    'principle.loaded': '{plate} mehr pro Seite',
 
-    'demo.title': 'Rechne deine Stange aus.',
+    'training.title': 'Dein nächster Satz steht schon da',
+    'training.lead':
+      'Gewicht und Wiederholungen sind ausgefüllt. Ein Tipp bestätigt den Satz, dann läuft die Pause.',
+    'training.item1': 'Die letzte Einheit steht direkt bei der Übung.',
+    'training.item2': 'Der Pausentimer meldet sich auch, wenn die App im Hintergrund ist.',
+    'training.item3': 'Im Supersatz wechselt die App von selbst zwischen den Übungen.',
+    'training.item4': 'Einen Rekord erkennt sie, sobald du den Satz bestätigst.',
+    'training.shotAlt':
+      'Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer',
+
+    'demo.title': 'Welche Scheiben müssen drauf?',
     'demo.lead':
-      'Stell das Gewicht ein, Overload verteilt es auf die Scheiben. Die Farben folgen dem IPF-Code der App.',
-    'demo.screenLabel': 'Hantel laden',
-    'demo.unitKg': 'kg',
-    'demo.unitLb': 'lbs',
-    'demo.unitLabel': 'Einheit wechseln',
+      'Beim Training zeigt dir die App die Scheiben pro Seite, in den Farben des IPF-Codes. Probier es aus.',
+    'demo.unitLabel': 'Einheit',
     'demo.minus': 'Gewicht verringern',
     'demo.plus': 'Gewicht erhöhen',
-    'demo.weightLabel': 'Gewicht in Kilogramm oder Pfund',
-    'demo.note': 'Pro Seite {perSide} · Scheiben: {count}',
-    'demo.noteRest': 'Nicht ladbar: {rest} pro Seite',
+    'demo.weightLabel': 'Gewicht auf der Stange',
+    'demo.perSide': 'Pro Seite: {plates}',
+    'demo.barOnly': 'Nur die Stange',
 
-    'prog.title': 'Was nächste Woche passiert.',
+    'prog.title': 'Und wenn es mal nicht klappt?',
     'prog.lead':
-      'Ein erfülltes Soll hebt den Training Max. Ein Fehlschlag steigt die Schema-Leiter hinauf, und wer auch die letzte Stufe verfehlt, setzt den Training Max zurück.',
-    'prog.week': 'Woche',
-    'prog.tm': 'Training Max',
-    'prog.scheme': 'Schema',
-    'prog.work': 'Arbeitsgewicht',
-    'prog.success': 'Ziel erreicht',
-    'prog.fail': 'Ziel verfehlt',
-    'prog.reset': 'Zurücksetzen',
-    'prog.eventIncrease': 'Ziel erfüllt. Training Max plus {inc}.',
-    'prog.eventStep': 'Ziel verfehlt. Nächstes Schema: {label}.',
-    'prog.eventReset': 'Letzte Stufe verfehlt. Training Max minus 10 %, zurück auf 5×3.',
-    'prog.eventStart': 'Start bei Training Max {tm}.',
-    'prog.caption': 'Vereinfachte GZCL-Progression, dieselbe Logik wie in der App.',
+      'Dann greift die Regel deines Plans. Hier siehst du die Hauptübung von GZCLP am Beispiel Bankdrücken.',
+    'prog.exercise': 'Bankdrücken',
+    'prog.session': 'Einheit {n}',
+    'prog.ladder': 'Stufen: Sätze mal Wiederholungen',
+    'prog.success': 'Geschafft',
+    'prog.fail': 'Nicht geschafft',
+    'prog.reset': 'Von vorn',
+    'prog.event.start': 'Du startest mit {weight} und {scheme}.',
+    'prog.event.increase': 'Geschafft, {step} mehr. Nächstes Mal {weight}.',
+    'prog.event.step': 'Das Gewicht bleibt bei {weight}. Weiter mit {scheme}.',
+    'prog.event.reset': 'Rund zehn Prozent runter auf {weight} und zurück zu {scheme}.',
 
-    'features.title': 'Was Overload kann.',
+    'plans.title': 'Nimm einen fertigen Plan oder bau deinen eigenen',
+    'plans.lead':
+      'Sechs Pläne sind von Overload, dazu kommen bekannte Programme. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.',
+    'plans.name1': 'Overload Fundament',
+    'plans.name2': 'Overload Aufbau',
+    'plans.name3': 'Overload Gezeiten',
+    'plans.name4': 'Overload Gipfel',
+    'plans.name5': 'Overload Schichtwerk',
+    'plans.name6': 'Overload Sechsertakt',
+    'plans.days3': '3 Tage pro Woche',
+    'plans.days4': '4 Tage pro Woche',
+    'plans.days5': '5 Tage pro Woche',
+    'plans.days6': '6 Tage pro Woche',
+    'plans.more': 'Auch dabei: GZCLP, nSuns, Ice Cream Fitness und zwei PPL-Pläne.',
+    'plans.aiTitle': 'Plan von deiner KI',
+    'plans.aiText':
+      'Overload schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.',
+    'plans.aiLink': 'Plan-Format ansehen',
+    'plans.shotAlt': 'Planliste der App mit dem aktiven Plan Overload Aufbau',
 
-    'feat.programs.title': 'Bewährte Pläne, eigener Builder',
-    'feat.programs.text':
-      'GZCLP, nSuns und PPL liegen fertig bereit. Oder du baust deinen eigenen Plan: Übungs-Slots, Supersätze, Deload-Wochen und ein Cover für die Bibliothek.',
-    'feat.progression.title': 'Die Last steigt nach Regeln',
-    'feat.progression.text':
-      'Linear, Double Progression, AMRAP, RPE, RIR, Prozent oder Cycle. Du legst die Regel fest, Overload rechnet das nächste Arbeitsgewicht und hält eine Fail-Policy samt Training-Max-Reset bereit.',
-    'feat.logger.title': 'Zielwerte stehen schon da',
-    'feat.logger.text':
-      'Vorausgefüllte Sätze, ein Tap bestätigt. Supersätze bleiben gruppiert, der Rest-Timer zählt die Pause und meldet sich auch, wenn die App im Hintergrund liegt. Der letzte T1-Satz ist AMRAP.',
-    'feat.records.title': 'Der PR-Moment passiert im Satz',
-    'feat.records.text':
-      'Overload erkennt einen Rekord beim Bestätigen des Satzes, mit Haptik und einem kurzen Flash. Die erste geloggte Leistung ist eine Basislinie und wird nicht gefeiert.',
-    'feat.analysis.title': 'Volumen, Balance, Verlauf',
-    'feat.analysis.text':
-      'Volumen pro Muskel, wöchentliche Drücken:Ziehen-Balance und ein Balance-Trend über mehrere Wochen. Dazu ein Wochenreport, der seinen Vorschlag direkt in den Plan einträgt.',
-    'feat.portability.title': 'Deine Historie bleibt deine',
-    'feat.portability.text':
-      'Hol deine Workouts aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp. Eigene Programme teilst du als CAR-Datei, jeder Block gegen seine Prüfsumme abgesichert.',
-    'feat.adapt.title': 'Dein Gerät, deine Einheiten',
-    'feat.adapt.text':
-      'Kilogramm oder Pfund, Meter oder Fuß: alles ist eine Anzeige-Einstellung. Hell oder dunkel, Deutsch oder Englisch, und die Schriftgröße stellst du selbst ein.',
-
-    'plates.title': 'Farbcode wie auf der Plattform.',
-    'plates.lead':
-      'Jedes Gewicht hat seine Farbe, von der 25er bis zur kleinen 2,5er. In der App markiert der Code Buttons, Balken und Bestleistungen.',
-    'plates.p25': '25 kg',
-    'plates.p25sub': '55 lb · Rot',
-    'plates.p20': '20 kg',
-    'plates.p20sub': '45 lb · Blau',
-    'plates.p15': '15 kg',
-    'plates.p15sub': '35 lb · Gelb',
-    'plates.p10': '10 kg',
-    'plates.p10sub': '25 lb · Grün',
-    'plates.p5': '5 kg',
-    'plates.p5sub': '10 lb · Weiß',
-    'plates.p2': '2,5 kg',
-    'plates.p2sub': '5 lb · Schwarz',
-
-    'analysis.title': 'Volumen, Balance und Verlauf.',
+    'analysis.title': 'Sieh, was sich tut',
     'analysis.lead':
-      'Overload zählt nach jeder Session Abschluss-Punkte pro Muskel, vergleicht Drücken und Ziehen und führt den Trend über Wochen. Der Wochenreport schreibt seinen Vorschlag direkt in den Plan.',
+      'Für jede Übung siehst du dein geschätztes Maximum über die Zeit. Dazu kommen deine Rekorde, ein Kalender und der Wochenreport.',
+    'analysis.muscles':
+      'Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.',
+    'analysis.statsAlt': 'Statistik zur Kniebeuge: geschätztes Maximum als Verlauf über drei Monate',
+    'analysis.musclesAlt': 'Sätze pro Muskelgruppe in dieser Woche und das Verhältnis Drücken zu Ziehen',
+    'analysis.note': 'Alle App-Bilder zeigen Beispieldaten.',
 
-    'privacy.title': 'Dein Studio hat kein WLAN. Egal.',
-    'privacy.lead':
-      'Overload läuft vollständig auf dem Gerät. Keine Anmeldung, keine Sync-Warteschleife, kein Server, der mitliest.',
-    'privacy.item1': 'Kein Konto, keine E-Mail, kein Passwort.',
-    'privacy.item2': 'Trainingsdaten verlassen das Gerät nicht.',
-    'privacy.item3': 'Import und Export in beide Richtungen, jederzeit.',
-    'privacy.item5': 'Kein Tracking, keine Werbe-IDs, keine Analytics.',
+    'data.title': 'Dein Training bleibt bei dir',
+    'data.lead':
+      'Overload speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.',
+    'data.importTitle': 'Umziehen',
+    'data.importText':
+      'Deinen Verlauf aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp importierst du als Datei.',
+    'data.exportTitle': 'Mitnehmen',
+    'data.exportText': 'Du exportierst deine Trainings als CSV oder alles zusammen als JSON-Backup.',
+    'data.backupTitle': 'Sichern',
+    'data.backupText':
+      'Ist die Android-Sicherung eingeschaltet, liegt eine Kopie in deinem Google-Konto. Wir sehen sie nicht.',
+    'data.privacyLink': 'Datenschutzerklärung lesen',
 
-    'balance.label': 'Drücken : Ziehen',
-    'balance.push': 'Drücken',
-    'balance.pull': 'Ziehen',
-    'balance.example': 'Beispieldaten',
-
-    'nogo.title': 'Kein Abo für die Basics.',
-    'nogo.lead':
-      'Andere Tracker sperren den Kern hinter einem Abo. Overload hält Logging, Programme und Datenexport offen.',
-
-    'faq.title': 'Kurz beantwortet.',
+    'faq.title': 'Häufige Fragen',
     'faq.q1': 'Ist Overload kostenlos?',
     'faq.a1':
-      'Ja. Logging, Programme und Export sind kostenlos gedacht. Ein Preis käme erst für Netz- und Zusatzfunktionen wie Sync, adaptive Steuerung oder erweiterte Analyse in Frage, nicht für die Basics.',
-    'faq.q2': 'Wohin gehen meine Daten?',
-    'faq.a2':
-      'Nirgendwohin. Overload speichert alles lokal in einer Datenbank auf dem Gerät. Für das Training macht die App keine Netzwerkanfrage.',
-    'faq.q3': 'Gibt es Overload für iOS?',
-    'faq.a3':
-      'Android und Web laufen. Die iOS-Fassung ist gebaut, aber noch nicht auf einem Apple-Gerät geprüft. Deshalb nennen wir keinen Termin.',
-    'faq.q4': 'Kann ich meine Daten mitnehmen?',
+      'Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.',
+    'faq.q2': 'Gibt es Overload für das iPhone?',
+    'faq.a2': 'Zurzeit nicht. Overload gibt es für Android.',
+    'faq.q3': 'Brauche ich im Studio Internet?',
+    'faq.a3': 'Nein. Training, Statistik und Export laufen offline.',
+    'faq.q4': 'Kann ich in Pfund trainieren?',
     'faq.a4':
-      'Ja. Du exportierst deine Historie als CSV und deine Programme als CAR-Datei. Der Import liest Strong, Hevy, JEFIT, FitNotes und Boostcamp.',
-    'faq.q5': 'Funktioniert es ohne Empfang?',
-    'faq.a5':
-      'Ja. Training, Analyse und Export laufen offline.',
+      'Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.',
+    'faq.q5': 'Welche Sprachen gibt es?',
+    'faq.a5': 'Deutsch und Englisch.',
 
-    'download.title': 'Overload ist in Entwicklung.',
-    'download.lead':
-      'Android und die Web-Version laufen, die iOS-Fassung ist gebaut und ungeprüft. Store-Releases gibt es noch nicht. Den Entwicklungsstand findest du auf GitHub.',
-    'download.cta': 'Auf GitHub ansehen',
-    'download.note': 'Diese Seite setzt keine Cookies und lädt kein Tracking.',
+    'download.title': 'Bereit für die nächste Einheit?',
+    'download.lead': 'Installiere Overload, wähl einen Plan und leg los.',
 
-    'footer.tag': 'Kraftsport-Tracker',
-    'footer.license': 'MIT-Lizenz',
-    'footer.repo': 'Quellcode',
-    'footer.plan': 'Plan-Format',
-    'footer.planHref': 'plan/',
     'footer.privacy': 'Datenschutzerklärung',
     'footer.privacyHref': 'datenschutz/',
+    'footer.plan': 'Plan-Format',
+    'footer.planHref': 'plan/',
+    'footer.repo': 'Quellcode der Website',
+    'footer.note': 'Diese Seite setzt keine Cookies und lädt kein Tracking.',
+    'footer.trademark': 'Google Play ist eine Marke von Google LLC.',
   },
 
   en: {
-    'meta.title': 'Overload · More weight. Every week.',
+    'meta.title': 'Overload · Strength training tracker',
     'meta.description':
-      'Overload is the workout tracker for strength training. Offline-first, no account, with real progression: linear, double progression, AMRAP, RPE and RIR. All data stays on your device.',
+      'Overload plans your progression, guides you through your strength training and shows what changes over the weeks. For Android, offline and without an account.',
     skip: 'Skip to content',
 
-    'nav.principle': 'Principle',
-    'nav.features': 'Features',
-    'nav.analysis': 'Analysis',
-    'nav.privacy': 'Privacy',
-    'nav.download': 'Download',
-    'nav.menuLabel': 'Open menu',
-    'nav.themeLabel': 'Toggle appearance',
-    'nav.langLabel': 'Switch language',
+    'nav.training': 'Training',
+    'nav.plans': 'Plans',
+    'nav.analysis': 'Statistics',
+    'nav.data': 'Your data',
+    'nav.faq': 'Questions',
+    'nav.install': 'Install',
+    'nav.menuLabel': 'Menu',
+    'nav.themeLabel': 'Dark theme',
+    'nav.langLabel': 'Language',
 
     'hero.title1': 'More weight.',
     'hero.title2': 'Every week.',
     'hero.lead':
-      'Overload is the strength tracker that raises the load by rule. You log the set, Overload works out next week. No account, no cloud.',
-    'hero.ctaPrimary': 'How it works',
-    'hero.ctaSecondary': 'Project on GitHub',
+      'Overload is a tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
+    'hero.cta': 'Get it on Google Play',
+    'hero.note': 'Free for Android, with no account and no ads.',
+    'hero.shotAlt':
+      'Home screen of the app: the next lower body workout, week 5 of 12, with six exercises',
 
-    'principle.title': 'Scrolling loads the bar.',
+    'principle.title': 'A little more each time',
     'principle.lead':
-      'Progressive overload means a little more than last week. Overload turns that into a rule and works out the load for every session.',
-    'principle.barLabel': 'Barbell that loads as you scroll',
-    'principle.unit': 'kg',
-    'principle.msg0': 'Empty bar · 20 kg',
-    'principle.msg1': 'Two 25s go on',
-    'principle.msg2': 'Two more 25s',
-    'principle.msg3': 'Two 20s follow',
-    'principle.msg4': 'Two 15s go on',
-    'principle.msg5': 'Two 10s go on',
-    'principle.msg6': 'Fully loaded · new best',
+      'That is progressive overload. The app turns it into a rule and gives you the weight for every session.',
+    'principle.empty': 'Empty bar',
+    'principle.loaded': '{plate} more per side',
 
-    'demo.title': 'Work out your bar.',
+    'training.title': 'Your next set is already filled in',
+    'training.lead': 'Weight and reps are in place. One tap confirms the set, then your rest starts.',
+    'training.item1': 'Your last session is shown right at the exercise.',
+    'training.item2': 'The rest timer notifies you even when the app is in the background.',
+    'training.item3': 'In a superset, the app switches between the exercises for you.',
+    'training.item4': 'It spots a record as soon as you confirm the set.',
+    'training.shotAlt':
+      'Workout in progress: bench press with four sets, two of them done, and the rest timer below',
+
+    'demo.title': 'Which plates do you need?',
     'demo.lead':
-      'Set the weight and Overload spreads it across the plates. The colours follow the app’s IPF code.',
-    'demo.screenLabel': 'Load barbell',
-    'demo.unitKg': 'kg',
-    'demo.unitLb': 'lbs',
-    'demo.unitLabel': 'Switch unit',
+      'During training the app shows the plates per side, in the colours of the IPF code. Try it.',
+    'demo.unitLabel': 'Unit',
     'demo.minus': 'Decrease weight',
     'demo.plus': 'Increase weight',
-    'demo.weightLabel': 'Weight in kilograms or pounds',
-    'demo.note': 'Per side {perSide} · plates: {count}',
-    'demo.noteRest': 'Not loadable: {rest} per side',
+    'demo.weightLabel': 'Weight on the bar',
+    'demo.perSide': 'Per side: {plates}',
+    'demo.barOnly': 'Just the bar',
 
-    'prog.title': 'What happens next week.',
+    'prog.title': 'And when you miss a lift?',
     'prog.lead':
-      'A met target raises the training max. A miss climbs the scheme ladder, and miss the last scheme and the training max resets.',
-    'prog.week': 'Week',
-    'prog.tm': 'Training max',
-    'prog.scheme': 'Scheme',
-    'prog.work': 'Working weight',
-    'prog.success': 'Goal met',
-    'prog.fail': 'Goal missed',
-    'prog.reset': 'Reset',
-    'prog.eventIncrease': 'Target met. Training max plus {inc}.',
-    'prog.eventStep': 'Target missed. Next scheme: {label}.',
-    'prog.eventReset': 'Last scheme missed. Training max down 10%, back to 5×3.',
-    'prog.eventStart': 'Starting at a training max of {tm}.',
-    'prog.caption': 'Simplified GZCL progression, the same logic the app uses.',
+      'Then the rule of your plan applies. This is the main lift of GZCLP, with the bench press as the example.',
+    'prog.exercise': 'Bench press',
+    'prog.session': 'Session {n}',
+    'prog.ladder': 'Stages: sets times reps',
+    'prog.success': 'Made it',
+    'prog.fail': 'Missed it',
+    'prog.reset': 'Start over',
+    'prog.event.start': 'You start with {weight} and {scheme}.',
+    'prog.event.increase': 'Done, {step} more. Next time {weight}.',
+    'prog.event.step': 'The weight stays at {weight}. Continue with {scheme}.',
+    'prog.event.reset': 'About ten percent off, down to {weight} and back to {scheme}.',
 
-    'features.title': 'What Overload does.',
+    'plans.title': 'Pick a ready-made plan or build your own',
+    'plans.lead':
+      'Six plans are by Overload, and well-known programs come on top. In the builder you set exercises, supersets and deload weeks yourself.',
+    'plans.name1': 'Overload Foundation',
+    'plans.name2': 'Overload Build',
+    'plans.name3': 'Overload Tides',
+    'plans.name4': 'Overload Summit',
+    'plans.name5': 'Overload Layers',
+    'plans.name6': 'Overload Six-Beat',
+    'plans.days3': '3 days a week',
+    'plans.days4': '4 days a week',
+    'plans.days5': '5 days a week',
+    'plans.days6': '6 days a week',
+    'plans.more': 'Also included: GZCLP, nSuns, Ice Cream Fitness and two PPL plans.',
+    'plans.aiTitle': 'A plan from your AI',
+    'plans.aiText':
+      'Overload writes a prompt for an AI assistant. You paste the answer back into the app.',
+    'plans.aiLink': 'See the plan format',
+    'plans.shotAlt': 'Plan list of the app with Overload Build as the active plan',
 
-    'feat.programs.title': 'Proven plans, your own builder',
-    'feat.programs.text':
-      'GZCLP, nSuns and PPL come ready to go. Or build your own: exercise slots, supersets, deload weeks and a cover for your library.',
-    'feat.progression.title': 'The load rises by rule',
-    'feat.progression.text':
-      'Linear, double progression, AMRAP, RPE, RIR, percentage or cycle. You set the rule, Overload works out the next working weight and keeps a fail policy with training-max reset.',
-    'feat.logger.title': 'Targets are already there',
-    'feat.logger.text':
-      'Pre-filled sets, one tap confirms. Supersets stay grouped, the rest timer counts your break and notifies you even when the app is in the background. The last T1 set is AMRAP.',
-    'feat.records.title': 'The PR moment happens in the set',
-    'feat.records.text':
-      'Overload spots a record the moment you confirm the set, with haptics and a short flash. Your first logged result is a baseline and is not celebrated.',
-    'feat.analysis.title': 'Volume, balance, trend',
-    'feat.analysis.text':
-      'Volume per muscle, a weekly push:pull balance and a balance trend across weeks. Plus a weekly report that writes its suggestion straight into your plan.',
-    'feat.portability.title': 'Your history stays yours',
-    'feat.portability.text':
-      'Bring your workouts over from Strong, Hevy, JEFIT, FitNotes or Boostcamp. Share your own programs as a CAR file, every block checked against its hash.',
-    'feat.adapt.title': 'Your device, your units',
-    'feat.adapt.text':
-      'Kilograms or pounds, metres or feet: all just display settings. Light or dark, German or English, and you set the text size yourself.',
-
-    'plates.title': 'Colour code like on the platform.',
-    'plates.lead':
-      'Every weight has its colour, from the 25 down to the small 2.5. In the app the code marks buttons, bars and best lifts.',
-    'plates.p25': '25 kg',
-    'plates.p25sub': '55 lb · Red',
-    'plates.p20': '20 kg',
-    'plates.p20sub': '45 lb · Blue',
-    'plates.p15': '15 kg',
-    'plates.p15sub': '35 lb · Yellow',
-    'plates.p10': '10 kg',
-    'plates.p10sub': '25 lb · Green',
-    'plates.p5': '5 kg',
-    'plates.p5sub': '10 lb · White',
-    'plates.p2': '2.5 kg',
-    'plates.p2sub': '5 lb · Black',
-
-    'analysis.title': 'Volume, balance and trend.',
+    'analysis.title': 'See what changes',
     'analysis.lead':
-      'After every session Overload counts completion points per muscle, compares push and pull and follows the trend across weeks. The weekly report writes its suggestion straight into your plan.',
+      'For every exercise you see your estimated max over time. You also get your records, a calendar and a weekly report.',
+    'analysis.muscles':
+      'The app counts your sets per muscle and compares how much you push and pull.',
+    'analysis.statsAlt': 'Statistics for the squat: estimated max as a three-month chart',
+    'analysis.musclesAlt': 'Sets per muscle group this week and the ratio of push to pull',
+    'analysis.note': 'All app images show sample data.',
 
-    'privacy.title': 'Your gym has no signal. Fine.',
-    'privacy.lead':
-      'Overload runs entirely on the device. No sign-in, no sync queue, no server reading along.',
-    'privacy.item1': 'No account, no email, no password.',
-    'privacy.item2': 'Training data never leaves the device.',
-    'privacy.item3': 'Import and export in both directions, any time.',
-    'privacy.item5': 'No tracking, no ad IDs, no analytics.',
+    'data.title': 'Your training stays with you',
+    'data.lead':
+      'Overload stores everything on your device and runs without internet. There is no account, no advertising and no tracking.',
+    'data.importTitle': 'Move in',
+    'data.importText':
+      'You import your history from Strong, Hevy, JEFIT, FitNotes or Boostcamp as a file.',
+    'data.exportTitle': 'Take it with you',
+    'data.exportText': 'You export your workouts as CSV or everything together as a JSON backup.',
+    'data.backupTitle': 'Back it up',
+    'data.backupText':
+      'If Android backup is on, a copy is kept in your Google account. We cannot see it.',
+    'data.privacyLink': 'Read the privacy policy',
 
-    'balance.label': 'Push : Pull',
-    'balance.push': 'Push',
-    'balance.pull': 'Pull',
-    'balance.example': 'Sample data',
-
-    'nogo.title': 'No paywall on the basics.',
-    'nogo.lead':
-      'Other trackers lock the core behind a subscription. Overload keeps logging, programs and export open.',
-
-    'faq.title': 'Short answers.',
+    'faq.title': 'Common questions',
     'faq.q1': 'Is Overload free?',
     'faq.a1':
-      'Yes. Logging, programs and export are meant to be free. A price would only come for network and extra features such as sync, adaptive control or advanced analysis, not for the basics.',
-    'faq.q2': 'Where does my data go?',
-    'faq.a2':
-      'Nowhere. Overload stores everything locally in a database on your device. For training, the app makes no network request.',
-    'faq.q3': 'Is Overload available for iOS?',
-    'faq.a3':
-      'Android and the web version run. The iOS build exists but has not been checked on an Apple device, so we name no date.',
-    'faq.q4': 'Can I take my data with me?',
+      'Yes. Training, plans and export are free. Only extras such as sync or advanced analysis might cost money later.',
+    'faq.q2': 'Is there an iPhone version?',
+    'faq.a2': 'Not at the moment. Overload is available for Android.',
+    'faq.q3': 'Do I need internet at the gym?',
+    'faq.a3': 'No. Training, statistics and export run offline.',
+    'faq.q4': 'Can I train in pounds?',
     'faq.a4':
-      'Yes. You export your history as CSV and your programs as a CAR file. The import reads Strong, Hevy, JEFIT, FitNotes and Boostcamp.',
-    'faq.q5': 'Does it work without a signal?',
-    'faq.a5':
-      'Yes. Training, analysis and export run offline.',
+      'Yes. Switch to pounds and the app also works with pound plates. It shows distances in metres or feet.',
+    'faq.q5': 'Which languages are there?',
+    'faq.a5': 'German and English.',
 
-    'download.title': 'Overload is in development.',
-    'download.lead':
-      'Android and the web version run, the iOS build exists and is unchecked. There are no store releases yet. You can follow the state of things on GitHub.',
-    'download.cta': 'View on GitHub',
-    'download.note': 'This page sets no cookies and loads no tracking.',
+    'download.title': 'Ready for your next session?',
+    'download.lead': 'Install Overload, pick a plan and start.',
 
-    'footer.tag': 'Strength tracker',
-    'footer.license': 'MIT License',
-    'footer.repo': 'Source code',
-    'footer.plan': 'Plan format',
-    'footer.planHref': 'plan/en/',
     'footer.privacy': 'Privacy policy',
     'footer.privacyHref': 'datenschutz/en/',
+    'footer.plan': 'Plan format',
+    'footer.planHref': 'plan/en/',
+    'footer.repo': 'Website source code',
+    'footer.note': 'This page sets no cookies and loads no tracking.',
+    'footer.trademark': 'Google Play is a trademark of Google LLC.',
   },
 };
