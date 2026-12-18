@@ -227,7 +227,6 @@ h3 {
 .logo-bars i {
   flex: 1;
   height: 3px;
-  border-radius: var(--r-round);
 }
 
 .logo-bars i:nth-child(1) { background: var(--plate-25); }
@@ -1167,7 +1166,6 @@ h3 {
 
 .cta-logo .logo-bars i {
   height: 8px;
-  border-radius: 2px;
 }
 
 .cta-box .section-title {
