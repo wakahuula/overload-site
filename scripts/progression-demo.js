@@ -1,71 +1,46 @@
-/**
- * Progressions-Simulator. Zeigt Woche für Woche, wie die echte Engine aus
- * `progression.js` den Training Max und das Arbeitsgewicht fortschreibt.
- */
+/** Simulator: zeigt Einheit für Einheit, was `progression.js` vorgibt. */
 
-import { SCHEMES, applyWeek, prescription } from './progression.js';
+import { SCHEMES, STEP_KG, nextSession } from './progression.js';
 import { formatWeight } from './plate-math.js';
 import { getLang, t } from './i18n.js';
 
-const START = { week: 1, tm: 100, schemeIndex: 0, increment: 2.5 };
+const START = { session: 1, weight: 80, stage: 0, event: 'start' };
 
 export function initProgressionDemo() {
   const root = document.querySelector('[data-prog-demo]');
   if (!root) return;
 
-  const weekEl = root.querySelector('[data-prog-week]');
-  const tmEl = root.querySelector('[data-prog-tm]');
-  const schemeEl = root.querySelector('[data-prog-scheme]');
-  const workEl = root.querySelector('[data-prog-work]');
+  const sessionEl = root.querySelector('[data-prog-session]');
+  const weightEl = root.querySelector('[data-prog-weight]');
   const eventEl = root.querySelector('[data-prog-event]');
-  const ladder = root.querySelectorAll('[data-prog-ladder] span');
+  const ladder = root.querySelectorAll('[data-prog-ladder] li');
 
-  let state = { ...START };
-  let eventKind = 'start';
+  let state = START;
 
   function render() {
-    const rx = prescription(state);
-
-    if (weekEl) weekEl.textContent = String(state.week);
-    if (tmEl) tmEl.textContent = formatWeight(state.tm, 'kg', getLang());
-    if (schemeEl) schemeEl.textContent = SCHEMES[state.schemeIndex].label;
-    if (workEl) workEl.textContent = formatWeight(rx.weight, 'kg', getLang());
-
+    const weight = formatWeight(state.weight, 'kg', getLang());
+    sessionEl.textContent = t('prog.session', { n: state.session });
+    weightEl.textContent = weight;
     ladder.forEach((node, index) => {
-      node.classList.toggle('is-active', index === state.schemeIndex);
+      if (index === state.stage) node.setAttribute('aria-current', 'step');
+      else node.removeAttribute('aria-current');
     });
-
-    if (eventEl) {
-      let text;
-      if (eventKind === 'increase') {
-        text = t('prog.eventIncrease', { inc: formatWeight(state.increment, 'kg', getLang()) });
-      } else if (eventKind === 'step') {
-        text = t('prog.eventStep', { label: SCHEMES[state.schemeIndex].label });
-      } else if (eventKind === 'reset') {
-        text = t('prog.eventReset');
-      } else {
-        text = t('prog.eventStart', { tm: formatWeight(state.tm, 'kg', getLang()) });
-      }
-      eventEl.textContent = text;
-      eventEl.dataset.event = eventKind;
-    }
+    eventEl.textContent = t(`prog.event.${state.event}`, {
+      weight,
+      step: formatWeight(STEP_KG, 'kg', getLang()),
+      scheme: SCHEMES[state.stage],
+    });
   }
 
   function advance(success) {
-    const next = applyWeek(state, success);
-    state = { ...state, week: state.week + 1, ...next };
-    eventKind = next.event;
+    state = { session: state.session + 1, ...nextSession(state, success) };
     render();
-    root.classList.remove('is-bump');
-    void root.offsetWidth;
-    root.classList.add('is-bump');
   }
 
-  root.querySelector('[data-prog="success"]')?.addEventListener('click', () => advance(true));
-  root.querySelector('[data-prog="fail"]')?.addEventListener('click', () => advance(false));
-  root.querySelector('[data-prog="reset"]')?.addEventListener('click', () => {
-    state = { ...START };
-    eventKind = 'start';
+  root.querySelector('[data-prog="success"]').addEventListener('click', () => advance(true));
+  root.querySelector('[data-prog="fail"]').addEventListener('click', () => advance(false));
+  root.querySelector('[data-prog="reset"]').addEventListener('click', () => {
+    state = START;
     render();
   });
 
