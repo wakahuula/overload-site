@@ -53,19 +53,19 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `cable-row` Seated Cable Row | back, lats, biceps, forearms | cable
 - `dip` Dip | triceps, chest, shoulders | dipBar
 - `face-pull` Face Pull | shoulders, traps, back | cable
-- `dumbbell-row` Dumbbell Bent Over Row | back, lats, biceps | dumbbell, bench
+- `dumbbell-row` Dumbbell Bent Over Row | back, lats, biceps | dumbbell
 - `plank` (time) Plank | abs, glutes | bodyweight
 - `dead-hang` (time) Dead Hang | forearms, lats, shoulders | pullupBar
 - `farmer-carry` (time) Farmer Carry | forearms, traps, abs | dumbbell
-- `incline-bench-press` Incline Bench Press | chest, shoulders, triceps | barbell
-- `dumbbell-bench-press` Dumbbell Bench Press | chest, triceps, shoulders | dumbbell
-- `decline-bench-press` Decline Bench Press | chest, triceps, shoulders | barbell
+- `incline-bench-press` Incline Bench Press | chest, shoulders, triceps | barbell, inclineBench, rack
+- `dumbbell-bench-press` Dumbbell Bench Press | chest, triceps, shoulders | dumbbell, bench
+- `decline-bench-press` Decline Bench Press | chest, triceps, shoulders | barbell, bench, rack
 - `machine-chest-press` Machine Chest Press | chest, triceps, shoulders | machine
 - `pec-deck` Pec Deck | chest, shoulders | machine
 - `cable-fly` Cable Fly | chest, shoulders | cable
 - `push-up` Push-up | chest, triceps, abs | none
 - `weighted-push-up` Weighted Push-up | chest, triceps, abs | none
-- `seated-dumbbell-press` Dumbbell Seated Shoulder Press | shoulders, triceps | dumbbell
+- `seated-dumbbell-press` Dumbbell Seated Shoulder Press | shoulders, triceps | dumbbell, bench
 - `arnold-press` Arnold Press | shoulders, triceps | dumbbell
 - `cable-lateral-raise` Cable Lateral Raise | shoulders, traps | cable
 - `front-raise` Front Raise | shoulders, chest | dumbbell
@@ -80,18 +80,18 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `close-grip-lat-pulldown` Close-Grip Lat Pulldown | lats, biceps | cable
 - `straight-arm-pulldown` Straight-Arm Pulldown | lats, abs | cable
 - `assisted-pull-up` Assisted Pull-up | lats, biceps | machine
-- `weighted-pull-up` Weighted Pull-up | lats, biceps | none
-- `chin-up` Chin-up | biceps, lats | none
+- `weighted-pull-up` Weighted Pull-up | lats, biceps | pullupBar
+- `chin-up` Chin-up | biceps, lats | pullupBar
 - `shrug` Barbell Shrug | traps, forearms | barbell
 - `front-squat` Front Squat | quads, abs, glutes | barbell
 - `hack-squat` Hack Squat | quads, glutes | machine
-- `bulgarian-split-squat` Bulgarian Split Squat | quads, glutes, abs | dumbbell
+- `bulgarian-split-squat` Bulgarian Split Squat | quads, glutes, abs | dumbbell, bench
 - `walking-lunge` Walking Lunge | quads, glutes, hamstrings | dumbbell
 - `step-up` Step-Up | quads, glutes | dumbbell
 - `leg-extension` Leg Extension | quads | machine
 - `leg-curl` Leg Curl | hamstrings, calves | machine
 - `seated-leg-curl` Seated Leg Curl | hamstrings, calves | machine
-- `hip-thrust` Hip Thrust | glutes, hamstrings | barbell
+- `hip-thrust` Hip Thrust | glutes, hamstrings | barbell, bench
 - `glute-bridge` Glute Bridge | glutes, hamstrings | none
 - `good-morning` Good Morning | hamstrings, glutes, back | barbell
 - `standing-calf-raise` Standing Calf Raise | calves | machine
@@ -103,10 +103,10 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `wrist-curl` Wrist Curl | forearms | barbell
 - `overhead-tricep-extension` Overhead Tricep Extension | triceps, shoulders | cable
 - `skull-crusher` Skull Crusher | triceps, shoulders | barbell
-- `close-grip-bench-press` Close-Grip Bench Press | triceps, chest, shoulders | barbell
+- `close-grip-bench-press` Close-Grip Bench Press | triceps, chest, shoulders | barbell, bench, rack
 - `assisted-dip` Assisted Dip | triceps, chest | machine
 - `side-plank` (time) Side Plank | abs, shoulders | none
-- `hanging-leg-raise` Hanging Leg Raise | abs, forearms | none
+- `hanging-leg-raise` Hanging Leg Raise | abs, forearms | pullupBar
 - `cable-crunch` Cable Crunch | abs | cable
 - `ab-wheel` Ab Wheel Rollout | abs, shoulders | none
 - `running` (distance) Running | quads | none
@@ -114,13 +114,13 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `cycling` (distance) Cycling | quads | none
 - `rowing` (distance) Rowing | back, quads | none
 - `stair-climber` (time) Stair Climber | quads | none
-- `dumbbell-fly` Dumbbell Fly | chest, shoulders | dumbbell
+- `dumbbell-fly` Dumbbell Fly | chest, shoulders | dumbbell, bench
 - `incline-cable-fly` Incline Cable Fly | chest, shoulders | cable
-- `decline-dumbbell-press` Decline Dumbbell Press | chest, triceps, shoulders | dumbbell
+- `decline-dumbbell-press` Decline Dumbbell Press | chest, triceps, shoulders | dumbbell, bench
 - `smith-machine-bench-press` Smith Machine Bench Press | chest, triceps, shoulders | machine
 - `landmine-press` Landmine Press | shoulders, chest, triceps | barbell
-- `chest-dip` Chest Dip | chest, triceps, shoulders | none
-- `weighted-dip` Weighted Dip | triceps, chest, shoulders | none
+- `chest-dip` Chest Dip | chest, triceps, shoulders | dipBar
+- `weighted-dip` Weighted Dip | triceps, chest, shoulders | dipBar
 - `machine-shoulder-press` Machine Shoulder Press | shoulders, triceps | machine
 - `standing-dumbbell-press` Standing Dumbbell Press | shoulders, triceps, abs | dumbbell
 - `push-press` Push Press | shoulders, triceps, quads | barbell
@@ -134,9 +134,9 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `meadows-row` Meadows Row | back, biceps, shoulders | barbell
 - `single-arm-cable-row` Single-Arm Cable Row | back, biceps, shoulders | cable
 - `wide-grip-lat-pulldown` Wide-Grip Lat Pulldown | lats, biceps | cable
-- `neutral-grip-pull-up` Neutral-Grip Pull-up | lats, biceps, abs | none
+- `neutral-grip-pull-up` Neutral-Grip Pull-up | lats, biceps, abs | pullupBar
 - `assisted-chin-up` Assisted Chin-up | biceps, lats | machine
-- `weighted-chin-up` Weighted Chin-up | biceps, lats | none
+- `weighted-chin-up` Weighted Chin-up | biceps, lats | pullupBar
 - `rack-pull` Rack Pull | back, glutes, hamstrings | barbell
 - `back-extension` Back Extension | back, glutes, hamstrings | none
 - `dumbbell-shrug` Dumbbell Shrug | traps, forearms | dumbbell
@@ -155,7 +155,7 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `single-leg-glute-bridge` Single-Leg Glute Bridge | glutes, hamstrings | none
 - `barbell-glute-bridge` Barbell Glute Bridge | glutes, hamstrings, abs | barbell
 - `dumbbell-glute-bridge` Dumbbell Glute Bridge | glutes, hamstrings, abs | dumbbell
-- `dumbbell-hip-thrust` Dumbbell Hip Thrust | glutes, hamstrings | dumbbell
+- `dumbbell-hip-thrust` Dumbbell Hip Thrust | glutes, hamstrings | dumbbell, bench
 - `smith-machine-hip-thrust` Smith Machine Hip Thrust | glutes, hamstrings, abs | machine
 - `smith-machine-romanian-deadlift` Smith Machine Romanian Deadlift | hamstrings, glutes, back | machine
 - `dumbbell-romanian-deadlift` Dumbbell Romanian Deadlift | hamstrings, glutes, back | dumbbell
@@ -184,10 +184,10 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `leg-press-calf-raise` Leg Press Calf Raise | calves | machine
 - `wall-sit` (time) Wall Sit | quads, glutes, abs | none
 - `jump-squat` Jump Squat | quads, glutes, calves | none
-- `incline-dumbbell-curl` Incline Dumbbell Curl | biceps, forearms | dumbbell
+- `incline-dumbbell-curl` Incline Dumbbell Curl | biceps, forearms | dumbbell, inclineBench
 - `concentration-curl` Concentration Curl | biceps, forearms | dumbbell
 - `ez-bar-curl` EZ-Bar Curl | biceps, forearms | barbell
-- `spider-curl` Spider Curl | biceps, forearms | dumbbell
+- `spider-curl` Spider Curl | biceps, forearms | dumbbell, inclineBench
 - `rope-hammer-curl` Rope Hammer Curl | biceps, forearms | cable
 - `drag-curl` Drag Curl | biceps, forearms | barbell
 - `rope-tricep-pushdown` Rope Tricep Pushdown | triceps, shoulders | cable
@@ -195,7 +195,7 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `single-dumbbell-skullcrusher` Single Dumbbell Skullcrusher | triceps, shoulders | dumbbell
 - `dumbbell-overhead-tricep-extension` Dumbbell Overhead Tricep Extension | triceps, shoulders | dumbbell
 - `single-arm-dumbbell-tricep-extension` Single Arm Dumbbell Tricep Extension | triceps, shoulders | dumbbell
-- `bench-dip` Bench Dip | triceps, chest, shoulders | none
+- `bench-dip` Bench Dip | triceps, chest, shoulders | bench
 - `tricep-kickback` Tricep Kickback | triceps, shoulders | dumbbell
 - `wrist-extension` Wrist Extension | forearms | dumbbell
 - `crunch` Crunch | abs | none
