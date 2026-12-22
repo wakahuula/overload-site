@@ -34,7 +34,7 @@ There are no other fields. Overload rejects unknown fields.
 
 Full description and JSON Schema: https://wakahuula.github.io/overload-site/plan/en/
 
-## Exercises (944)
+## Exercises (945)
 
 One line each: value, name | muscles, the primary ones first | equipment.
 
@@ -776,6 +776,7 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `low-cable-fly` Low Cable Fly | chest, shoulders, biceps, forearms | cable
 - `lying-double-crunch-machine` Lying Double Crunch Machine | abs | machine
 - `lying-double-crunch-machine-sideways` Lying Double Crunch Machine Sideways | abs | machine
+- `lying-dumbbell-curl` Lying Dumbbell Curl | biceps, forearms | dumbbell, bench
 - `machine-back-extension` Machine Back Extension | back, glutes, hamstrings | machine
 - `machine-bent-over-shrug` Machine Bent-Over Shrug | traps, forearms, back, abs | machine
 - `machine-bicep-curl` Machine Bicep Curl | biceps | machine
