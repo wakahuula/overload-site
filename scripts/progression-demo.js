@@ -44,6 +44,5 @@ export function initProgressionDemo() {
     render();
   });
 
-  document.addEventListener('overload:lang', render);
   render();
 }

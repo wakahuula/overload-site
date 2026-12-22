@@ -3,19 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Overload · Trainings-Tracker für Kraftsport</title>
-    <meta name="description" content="Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto." />
+    <title>Overload: Krafttraining-App und Trainingstagebuch für Android</title>
+    <meta name="description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://wakahuula.github.io/overload-site/" />
-    <link rel="alternate" hreflang="de" href="https://wakahuula.github.io/overload-site/?lang=de" />
-    <link rel="alternate" hreflang="en" href="https://wakahuula.github.io/overload-site/?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="https://wakahuula.github.io/overload-site/" />
+    <link rel="alternate" hreflang="de" href="https://wakahuula.github.io/overload-site/" />
+    <link rel="alternate" hreflang="en" href="https://wakahuula.github.io/overload-site/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://wakahuula.github.io/overload-site/en/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Overload · Trainings-Tracker für Kraftsport" />
-    <meta property="og:description" content="Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto." />
+    <meta property="og:title" content="Overload: Krafttraining-App und Trainingstagebuch für Android" />
+    <meta property="og:description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
     <meta property="og:url" content="https://wakahuula.github.io/overload-site/" />
     <meta property="og:image" content="https://wakahuula.github.io/overload-site/images/og.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -28,6 +28,21 @@
     <link rel="apple-touch-icon" href="favicon.png" />
     <link rel="preload" href="fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- nur-de -->
+    <script>
+      // Alte Links mit ?lang=en und die gespeicherte Wahl führen zur englischen Seite.
+      (function () {
+        var lang = new URLSearchParams(location.search).get('lang');
+        try {
+          lang = lang || localStorage.getItem('overload-lang');
+        } catch (error) {
+          /* Speicher gesperrt: es gilt die Adresse. */
+        }
+        if (lang === 'en') location.replace('en/' + location.hash);
+      })();
+    </script>
+    <!-- /nur-de -->
 
     <script>
       // Das gewählte Farbschema vor dem ersten Bild setzen, damit nichts aufblitzt.
@@ -53,8 +68,10 @@
         "@type": "MobileApplication",
         "name": "Overload",
         "applicationCategory": "HealthApplication",
-        "operatingSystem": "Android",
-        "description": "Overload plant deine Progression, führt dich durch das Krafttraining und zeigt, was sich über die Wochen tut. Für Android, offline und ohne Konto.",
+        "operatingSystem": "Android 7.0",
+        "url": "https://wakahuula.github.io/overload-site/",
+        "image": "https://wakahuula.github.io/overload-site/images/og.jpg",
+        "description": "Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung.",
         "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
         "inLanguage": ["de", "en"]
@@ -64,6 +81,10 @@
 
   <body>
     <a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+    <!-- nur-de -->
+    <a class="lang-hint" href="en/" lang="en" hreflang="en" data-lang-option="en" data-lang-hint hidden>This page is also available in English</a>
+    <!-- /nur-de -->
 
     <header class="nav" data-nav>
       <div class="wrap">
@@ -75,12 +96,13 @@
           <a href="#analysis" data-i18n="nav.analysis">Statistik</a>
           <a href="#data" data-i18n="nav.data">Deine Daten</a>
           <a href="#faq" data-i18n="nav.faq">Fragen</a>
+          <a href="hilfe/" data-i18n="nav.help" data-i18n-attr="href:nav.helpHref">Hilfe</a>
         </nav>
 
         <div class="nav-controls">
           <div class="group" role="group" aria-label="Sprache" data-i18n-attr="aria-label:nav.langLabel">
-            <button type="button" data-lang-option="de" aria-pressed="true">DE</button>
-            <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
+            <a href="./" hreflang="de" lang="de" data-lang-option="de" aria-current="true">DE</a>
+            <a href="en/" hreflang="en" lang="en" data-lang-option="en">EN</a>
           </div>
           <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Dunkles Design" data-i18n-attr="aria-label:nav.themeLabel">
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></svg>
@@ -102,7 +124,7 @@
               <span data-i18n="hero.title1">Mehr Gewicht.</span>
               <span data-i18n="hero.title2">Jede Woche.</span>
             </h1>
-            <p class="lead" data-i18n="hero.lead">Overload ist ein Trainings-Tracker für Kraftsport. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
+            <p class="lead" data-i18n="hero.lead">Overload ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
             <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Bei Google Play installieren</a>
             <p class="note" data-i18n="hero.note">Kostenlos für Android, ohne Konto und ohne Werbung.</p>
           </div>
@@ -150,6 +172,7 @@
               <li data-i18n="training.item3">Im Supersatz wechselt die App von selbst zwischen den Übungen.</li>
               <li data-i18n="training.item4">Einen Rekord erkennt sie, sobald du den Satz bestätigst.</li>
             </ul>
+            <a class="link" href="hilfe/training/" data-i18n="training.link" data-i18n-attr="href:training.linkHref">So läuft ein Training ab</a>
           </div>
           <div class="phone">
             <img src="images/logger-de-light.webp" width="780" height="1688" loading="lazy" data-shot="logger" alt="Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer" data-i18n-attr="alt:training.shotAlt" />
@@ -179,6 +202,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
                 </button>
               </div>
+              <a class="link" href="hilfe/scheibenrechner/" data-i18n="demo.link" data-i18n-attr="href:demo.linkHref">Eigene Scheiben einstellen</a>
             </div>
           </div>
 
@@ -201,6 +225,7 @@
                 <button class="btn" type="button" data-prog="fail" data-i18n="prog.fail">Nicht geschafft</button>
                 <button class="btn" type="button" data-prog="reset" data-i18n="prog.reset">Von vorn</button>
               </div>
+              <a class="link" href="hilfe/progression/" data-i18n="prog.link" data-i18n-attr="href:prog.linkHref">Alle Steigerungsregeln erklärt</a>
             </div>
           </div>
         </div>
@@ -213,7 +238,7 @@
           </div>
           <div>
             <h2 data-i18n="plans.title">Nimm einen fertigen Plan oder bau deinen eigenen</h2>
-            <p class="lead" data-i18n="plans.lead">Sechs Pläne sind von Overload, dazu kommen bekannte Programme. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
+            <p class="lead" data-i18n="plans.lead">Neun Pläne sind von Overload, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
             <ul class="list plan-list">
               <li>
                 <strong data-i18n="plans.name1">Overload Fundament</strong>
@@ -239,8 +264,21 @@
                 <strong data-i18n="plans.name6">Overload Sechsertakt</strong>
                 <span class="note" data-i18n="plans.days6">6 Tage pro Woche</span>
               </li>
+              <li>
+                <strong data-i18n="plans.name7">Overload Heimspiel</strong>
+                <span class="note" data-i18n="plans.home7">Ohne Geräte, 3 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name8">Overload Hantelpaar</strong>
+                <span class="note" data-i18n="plans.home8">Kurzhanteln und Bank, 3 Tage</span>
+              </li>
+              <li>
+                <strong data-i18n="plans.name9">Overload Zwischenstopp</strong>
+                <span class="note" data-i18n="plans.home9">Kleines Hotelgym, 2 Tage</span>
+              </li>
             </ul>
-            <p class="note plans-more" data-i18n="plans.more">Auch dabei: GZCLP, nSuns, Ice Cream Fitness und zwei PPL-Pläne.</p>
+            <p class="note plans-more" data-i18n="plans.more">Auch dabei: GZCLP, nSuns, Ice Cream Fitness, zwei PPL-Pläne und der Dumbbell Stopgap.</p>
+            <a class="link" href="hilfe/plaene/" data-i18n="plans.link" data-i18n-attr="href:plans.linkHref">Alle Pläne im Vergleich</a>
             <div class="ai">
               <h3 data-i18n="plans.aiTitle">Plan von deiner KI</h3>
               <p data-i18n="plans.aiText">Overload schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.</p>
@@ -257,6 +295,7 @@
               <h2 data-i18n="analysis.title">Sieh, was sich tut</h2>
               <p class="lead" data-i18n="analysis.lead">Für jede Übung siehst du dein geschätztes Maximum über die Zeit. Dazu kommen deine Rekorde, ein Kalender und der Wochenreport.</p>
               <p class="lead" data-i18n="analysis.muscles">Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.</p>
+              <a class="link" href="hilfe/statistik/" data-i18n="analysis.link" data-i18n-attr="href:analysis.linkHref">So liest du die Statistik</a>
               <p class="note" data-i18n="analysis.note">Alle App-Bilder zeigen Beispieldaten.</p>
             </div>
             <div class="analysis-phones">
@@ -271,11 +310,38 @@
         </div>
       </section>
 
+      <section class="section extras" id="extras">
+        <div class="wrap">
+          <h2 data-i18n="extras.title">Weitere Funktionen</h2>
+          <ul class="list extras-list">
+            <li>
+              <h3 data-i18n="extras.freeTitle">Freies Training ohne Plan</h3>
+            </li>
+            <li>
+              <h3 data-i18n="extras.warmupTitle">Aufwärmsätze aus dem Arbeitsgewicht</h3>
+            </li>
+            <li>
+              <h3 data-i18n="extras.cardioTitle">Ausdauer mit Zeit, Strecke und Tempo</h3>
+            </li>
+            <li>
+              <h3 data-i18n="extras.figureTitle">Bewegte 3D-Figur für 272 Übungen</h3>
+            </li>
+            <li>
+              <h3 data-i18n="extras.widgetTitle">Fünf Widgets für den Startbildschirm</h3>
+            </li>
+            <li>
+              <h3 data-i18n="extras.medalTitle">Medaillen in vier Stufen</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <section class="section data" id="data">
         <div class="wrap split">
           <div>
             <h2 data-i18n="data.title">Dein Training bleibt bei dir</h2>
             <p class="lead" data-i18n="data.lead">Overload speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
+            <a class="link" href="hilfe/import-export/" data-i18n="data.moveLink" data-i18n-attr="href:data.moveHref">Trainings aus einer anderen App übernehmen</a>
             <a class="link" href="datenschutz/" data-i18n="data.privacyLink" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung lesen</a>
           </div>
           <ul class="list data-list">
@@ -334,6 +400,20 @@
               </summary>
               <p data-i18n="faq.a5">Deutsch und Englisch.</p>
             </details>
+            <details>
+              <summary>
+                <span data-i18n="faq.q6">Kann ich meine Trainings aus Hevy oder Strong mitnehmen?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a6">Ja. Du exportierst sie dort als Datei und öffnest die Datei in Overload. Das geht auch mit JEFIT, FitNotes und Boostcamp.</p>
+            </details>
+            <details>
+              <summary>
+                <span data-i18n="faq.q7">Was heißt Progressive Overload?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p data-i18n="faq.a7">Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. Overload rechnet diese Schritte nach der Regel deines Plans aus.</p>
+            </details>
           </div>
         </div>
       </section>
@@ -356,6 +436,7 @@
       <div class="wrap">
         <a class="logo" href="#top">Overload</a>
         <nav>
+          <a href="hilfe/" data-i18n="footer.help" data-i18n-attr="href:nav.helpHref">Hilfe</a>
           <a href="datenschutz/" data-i18n="footer.privacy" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung</a>
           <a href="plan/" data-i18n="footer.plan" data-i18n-attr="href:footer.planHref">Plan-Format</a>
           <a href="https://github.com/wakahuula/overload-site" data-i18n="footer.repo">Quellcode der Website</a>

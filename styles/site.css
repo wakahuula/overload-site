@@ -169,6 +169,20 @@ h3 {
   font-size: 18px;
 }
 
+/* Hinweis auf die englische Seite, nur bei nicht deutschem Browser. */
+.lang-hint {
+  display: block;
+  padding: 12px;
+  background: var(--container);
+  color: var(--on-container);
+  font-weight: 600;
+  text-align: center;
+}
+
+.lang-hint[hidden] {
+  display: none;
+}
+
 /* ---------------------------------------------------------------- Nav */
 
 .nav {
@@ -221,7 +235,7 @@ h3 {
   gap: 2px;
 }
 
-.group button {
+.group :is(button, a) {
   min-width: 44px;
   min-height: 44px;
   padding: 0 12px;
@@ -229,20 +243,24 @@ h3 {
   border-radius: var(--r-badge);
   background: var(--raised);
   color: var(--text);
+  display: inline-grid;
+  place-items: center;
   font: 500 15px/1 var(--font-body);
+  text-decoration: none;
   cursor: pointer;
   transition: border-radius var(--dur-base) var(--ease-out);
 }
 
-.group button:first-child {
+.group :is(button, a):first-child {
   border-radius: var(--r-hero) var(--r-badge) var(--r-badge) var(--r-hero);
 }
 
-.group button:last-child {
+.group :is(button, a):last-child {
   border-radius: var(--r-badge) var(--r-hero) var(--r-hero) var(--r-badge);
 }
 
-.group button[aria-pressed='true'] {
+.group [aria-pressed='true'],
+.group [aria-current='true'] {
   border-radius: var(--r-hero);
   background: var(--primary);
   color: var(--on-primary);
@@ -467,7 +485,7 @@ h3 {
 
 /* ------------------------------------------------------------- Demos */
 
-/* Ohne JavaScript hätten Demos, Sprach- und Farbschalter keine Wirkung. */
+/* Ohne JavaScript hätten Demos und Farbschalter keine Wirkung. */
 html:not(.js) :is(.demos, .nav-controls button) {
   display: none;
 }
@@ -682,6 +700,21 @@ html:not(.js) :is(.demos, .nav-controls button) {
   margin-top: 56px;
 }
 
+/* ------------------------------------------------- Weitere Funktionen */
+
+.extras {
+  padding-bottom: 0;
+}
+
+.extras-list {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 32px;
+}
+
+.extras-list > li {
+  padding: 22px 24px;
+}
+
 /* --------------------------------------------------------- Daten, FAQ */
 
 .data-list > li {
@@ -693,9 +726,16 @@ html:not(.js) :is(.demos, .nav-controls button) {
   color: var(--text-dim);
 }
 
-.data .link {
-  display: inline-block;
+/* Weiterführende Links unter einem Textblock. */
+.split > div > .link,
+.analysis-copy > .link {
+  display: block;
+  width: fit-content;
   margin-top: 24px;
+}
+
+.split > div > .link + .link {
+  margin-top: 12px;
 }
 
 .data .split,
@@ -864,6 +904,10 @@ html:not(.js) :is(.demos, .nav-controls button) {
 }
 
 @media (max-width: 860px) {
+  .extras-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .hero .wrap,
   .split,
   .demos,
@@ -973,7 +1017,7 @@ html:not(.js) :is(.demos, .nav-controls button) {
     gap: 4px;
   }
 
-  .nav-controls button {
+  .nav-controls :is(button, .group a) {
     min-width: 0;
     width: 40px;
     padding: 0;
