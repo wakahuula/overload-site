@@ -95,6 +95,5 @@ export function initPlateDemo() {
     });
   }
 
-  document.addEventListener('overload:lang', render);
   render();
 }

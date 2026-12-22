@@ -1,6 +1,6 @@
 /** Einstieg der Website: Theme, Navigation, App-Bilder und die Demos. */
 
-import { getLang, initI18n } from './i18n.js';
+import { initLangLinks } from './i18n.js';
 import { initBarbell } from './barbell.js';
 import { initPlateDemo } from './plate-demo.js';
 import { initProgressionDemo } from './progression-demo.js';
@@ -11,11 +11,12 @@ const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
 const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches);
 
-/** Die App-Bilder gibt es je Sprache und Farbschema. */
+/** Die App-Bilder gibt es je Farbschema, die Sprache steht schon im HTML. */
 function updateShots() {
   for (const img of document.querySelectorAll('[data-shot]')) {
-    const src = `images/${img.dataset.shot}-${getLang()}-${isDark() ? 'dark' : 'light'}.webp`;
-    if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+    const src = img.getAttribute('src');
+    const next = src.replace(/-(light|dark)\.webp$/, `-${isDark() ? 'dark' : 'light'}.webp`);
+    if (src !== next) img.setAttribute('src', next);
   }
 }
 
@@ -35,7 +36,6 @@ function initTheme() {
     applyTheme();
   });
   systemDark.addEventListener('change', applyTheme);
-  document.addEventListener('overload:lang', updateShots);
   applyTheme();
 }
 
@@ -57,7 +57,7 @@ function initNav() {
   }
 }
 
-initI18n();
+initLangLinks();
 initTheme();
 initNav();
 initBarbell();

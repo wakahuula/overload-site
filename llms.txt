@@ -1,0 +1,38 @@
+# Overload
+
+> Overload is a free Android app for logging strength training. It works out the next weight for every exercise from the progression rule of the training plan.
+
+- Runs on Android 7.0 and later. There is no iPhone version.
+- Works offline, without an account, ads or tracking. Training data stays on the device and, if Android backup is on, in the user's Google account.
+- App languages: English and German. Units: kg and lbs.
+- Imports workout history from Strong, Hevy, JEFIT, FitNotes and Boostcamp. Exports CSV and JSON.
+- Includes nine Overload plans as well as GZCLP, nSuns LP, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.
+- Contains no AI. Users can paste a plan written by an AI assistant in the overload-plan JSON format.
+
+## App
+
+- [Home page](https://wakahuula.github.io/overload-site/en/)
+- [Google Play](https://play.google.com/store/apps/details?id=de.stoupas.overload)
+- [Privacy policy](https://wakahuula.github.io/overload-site/datenschutz/en/)
+
+## Help
+
+- [Overview](https://wakahuula.github.io/overload-site/en/help/)
+- [Getting started](https://wakahuula.github.io/overload-site/en/help/getting-started/)
+- [Logging a workout](https://wakahuula.github.io/overload-site/en/help/workouts/)
+- [Adding weight with progressive overload](https://wakahuula.github.io/overload-site/en/help/progression/)
+- [Training plans](https://wakahuula.github.io/overload-site/en/help/plans/)
+- [Plate calculator](https://wakahuula.github.io/overload-site/en/help/plate-calculator/)
+- [Statistics and records](https://wakahuula.github.io/overload-site/en/help/statistics/)
+- [Import, export and backup](https://wakahuula.github.io/overload-site/en/help/import-export/)
+
+## Writing a plan for Overload
+
+- [Plan format overload-plan v1](https://wakahuula.github.io/overload-site/plan/en/)
+- [JSON schema](https://wakahuula.github.io/overload-site/plan/v1.schema.json)
+- [Exercise list](https://wakahuula.github.io/overload-site/plan/exercises.txt)
+
+## Optional
+
+- [German home page](https://wakahuula.github.io/overload-site/)
+- [German help](https://wakahuula.github.io/overload-site/hilfe/)

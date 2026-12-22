@@ -32,7 +32,6 @@ export function initBarbell() {
   // Ohne Bewegung ist der Abschnitt nicht verlängert: gleich die volle Stange.
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     paint(PLATES.length);
-    document.addEventListener('overload:lang', () => paint(shown));
     return;
   }
 
@@ -52,6 +51,5 @@ export function initBarbell() {
 
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule);
-  document.addEventListener('overload:lang', () => paint(shown));
   update();
 }
