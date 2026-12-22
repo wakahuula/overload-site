@@ -94,7 +94,7 @@
 }
 
 /* Die Wortmarke aus `BrandMark.tsx`: Die Leiste ist so breit wie das Wort,
-   ihre fünf Segmente haben gerade Enden. */
+   darunter liegen die fünf Scheiben auf der Kante. */
 .logo {
   --gap: max(3px, 0.09em);
   --seg: calc((100% - 4 * var(--gap)) / 5) 100%;
@@ -111,7 +111,20 @@
   display: block;
   height: max(6px, 0.19em);
   margin-top: max(4px, 0.15em);
+  /* Die liegenden 3D-Scheiben aus dem Splash der App, dieselben Verläufe wie dort in LyingPlates:
+     Licht oben, Schatten unten, links heller, rechts dunkler. Die Maske hält die Lücken frei. */
+  --tile: calc((100% + var(--gap)) / 5) 100%;
+  mask: linear-gradient(90deg, #000 calc(100% - var(--gap)), transparent 0) 0 0 / var(--tile);
   background:
+    linear-gradient(rgb(255 255 255 / 0.5), rgb(255 255 255 / 0) 13%, rgb(0 0 0 / 0) 87%, rgb(0 0 0 / 0.67)),
+    linear-gradient(
+        90deg,
+        rgb(255 255 255 / 0.13),
+        rgb(255 255 255 / 0) calc(50% - var(--gap) / 2),
+        rgb(0 0 0 / 0) calc(50% - var(--gap) / 2),
+        rgb(0 0 0 / 0.21) calc(100% - var(--gap))
+      )
+      0 0 / var(--tile),
     linear-gradient(var(--plate-25) 0 0) 0 0 / var(--seg) no-repeat,
     linear-gradient(var(--plate-20) 0 0) 25% 0 / var(--seg) no-repeat,
     linear-gradient(var(--plate-15) 0 0) 50% 0 / var(--seg) no-repeat,
