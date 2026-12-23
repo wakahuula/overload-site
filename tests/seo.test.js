@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 import { renderEn } from '../tools/build-en.mjs';
 
-const SITE = 'https://wakahuula.github.io/overload-site/';
+const SITE = 'https://kalydon.app/';
 const root = new URL('../', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), 'utf8').replaceAll('\r\n', '\n');
 

@@ -11,28 +11,28 @@
 
 ## App
 
-- [Home page](https://wakahuula.github.io/overload-site/en/)
+- [Home page](https://kalydon.app/en/)
 - [Google Play](https://play.google.com/store/apps/details?id=de.stoupas.overload)
-- [Privacy policy](https://wakahuula.github.io/overload-site/datenschutz/en/)
+- [Privacy policy](https://kalydon.app/datenschutz/en/)
 
 ## Help
 
-- [Overview](https://wakahuula.github.io/overload-site/en/help/)
-- [Getting started](https://wakahuula.github.io/overload-site/en/help/getting-started/)
-- [Logging a workout](https://wakahuula.github.io/overload-site/en/help/workouts/)
-- [Adding weight with progressive overload](https://wakahuula.github.io/overload-site/en/help/progression/)
-- [Training plans](https://wakahuula.github.io/overload-site/en/help/plans/)
-- [Plate calculator](https://wakahuula.github.io/overload-site/en/help/plate-calculator/)
-- [Statistics and records](https://wakahuula.github.io/overload-site/en/help/statistics/)
-- [Import, export and backup](https://wakahuula.github.io/overload-site/en/help/import-export/)
+- [Overview](https://kalydon.app/en/help/)
+- [Getting started](https://kalydon.app/en/help/getting-started/)
+- [Logging a workout](https://kalydon.app/en/help/workouts/)
+- [Adding weight with progressive overload](https://kalydon.app/en/help/progression/)
+- [Training plans](https://kalydon.app/en/help/plans/)
+- [Plate calculator](https://kalydon.app/en/help/plate-calculator/)
+- [Statistics and records](https://kalydon.app/en/help/statistics/)
+- [Import, export and backup](https://kalydon.app/en/help/import-export/)
 
 ## Writing a plan for KALYDON
 
-- [Plan format kalydon-plan v1](https://wakahuula.github.io/overload-site/plan/en/)
-- [JSON schema](https://wakahuula.github.io/overload-site/plan/v1.schema.json)
-- [Exercise list](https://wakahuula.github.io/overload-site/plan/exercises.txt)
+- [Plan format kalydon-plan v1](https://kalydon.app/plan/en/)
+- [JSON schema](https://kalydon.app/plan/v1.schema.json)
+- [Exercise list](https://kalydon.app/plan/exercises.txt)
 
 ## Optional
 
-- [German home page](https://wakahuula.github.io/overload-site/)
-- [German help](https://wakahuula.github.io/overload-site/hilfe/)
+- [German home page](https://kalydon.app/)
+- [German help](https://kalydon.app/hilfe/)

@@ -22,7 +22,7 @@ function example(html) {
 }
 
 test('das Schema traegt die Adresse, unter der die Seite es ausliefert', () => {
-  assert.equal(schema.$id, 'https://wakahuula.github.io/overload-site/plan/v1.schema.json');
+  assert.equal(schema.$id, 'https://kalydon.app/plan/v1.schema.json');
   assert.equal(schema.properties.format.const, 'kalydon-plan');
   assert.equal(schema.properties.version.const, 1);
 });
