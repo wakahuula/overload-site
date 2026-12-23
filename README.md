@@ -1,6 +1,6 @@
-# Overload-Website
+# KALYDON-Website
 
-Die Website zur Android-App Overload: https://wakahuula.github.io/overload-site/
+Die Website zur Android-App KALYDON: https://wakahuula.github.io/overload-site/
 
 GitHub Pages liefert die Dateien direkt aus dem Repo aus. Es gibt keine Abhängigkeiten. Erzeugt wird nur `en/index.html`, die Datei liegt fertig im Repo.
 
@@ -21,7 +21,7 @@ npm test
 - `sitemap.xml` nennt alle Seiten für Suchmaschinen. Sie wird in der Google Search Console eingereicht. Eine `robots.txt` hätte in diesem Unterordner von `github.io` keine Wirkung.
 - `llms.txt` fasst die App für KI-Assistenten zusammen und verlinkt die englischen Seiten und das Plan-Format.
 - `styles/tokens.css` enthält Farben, Schriften, Radien und das Logo. Die Werte stammen aus `src/shared/theme.ts` der App.
-- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. Die Scheiben und die Hantel kommen aus der 3D-Szene der App.
+- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. Die Scheiben und die Hantel kommen aus der 3D-Szene der App. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
 
 ## Adressen, die die App benutzt
 

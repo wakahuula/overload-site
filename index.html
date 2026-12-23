@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Overload: Krafttraining-App und Trainingstagebuch für Android</title>
+    <title>KALYDON: Krafttraining-App und Trainingstagebuch für Android</title>
     <meta name="description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -14,7 +14,7 @@
     <link rel="alternate" hreflang="x-default" href="https://wakahuula.github.io/overload-site/en/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Overload: Krafttraining-App und Trainingstagebuch für Android" />
+    <meta property="og:title" content="KALYDON: Krafttraining-App und Trainingstagebuch für Android" />
     <meta property="og:description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
     <meta property="og:url" content="https://wakahuula.github.io/overload-site/" />
     <meta property="og:image" content="https://wakahuula.github.io/overload-site/images/og.jpg" />
@@ -25,7 +25,7 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="icon" type="image/png" href="favicon.png" />
-    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preload" href="fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
 
@@ -35,7 +35,7 @@
       (function () {
         var lang = new URLSearchParams(location.search).get('lang');
         try {
-          lang = lang || localStorage.getItem('overload-lang');
+          lang = lang || localStorage.getItem('kalydon-lang');
         } catch (error) {
           /* Speicher gesperrt: es gilt die Adresse. */
         }
@@ -50,7 +50,7 @@
         var root = document.documentElement;
         root.classList.add('js');
         try {
-          var theme = localStorage.getItem('overload-theme');
+          var theme = localStorage.getItem('kalydon-theme');
           if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
         } catch (error) {
           /* Speicher gesperrt: es gilt das System. */
@@ -66,7 +66,7 @@
       {
         "@context": "https://schema.org",
         "@type": "MobileApplication",
-        "name": "Overload",
+        "name": "KALYDON",
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Android 7.0",
         "url": "https://wakahuula.github.io/overload-site/",
@@ -88,7 +88,7 @@
 
     <header class="nav" data-nav>
       <div class="wrap">
-        <a class="logo" href="#top">Overload</a>
+        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
 
         <nav class="nav-links" id="nav-links">
           <a href="#training" data-i18n="nav.training">Training</a>
@@ -124,7 +124,7 @@
               <span data-i18n="hero.title1">Mehr Gewicht.</span>
               <span data-i18n="hero.title2">Jede Woche.</span>
             </h1>
-            <p class="lead" data-i18n="hero.lead">Overload ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
+            <p class="lead" data-i18n="hero.lead">KALYDON ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
             <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Bei Google Play installieren</a>
             <p class="note" data-i18n="hero.note">Kostenlos für Android, ohne Konto und ohne Werbung.</p>
           </div>
@@ -234,46 +234,46 @@
       <section class="section plans" id="plans">
         <div class="wrap split">
           <div class="phone">
-            <img src="images/plans-de-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Planliste der App mit dem aktiven Plan Overload Aufbau" data-i18n-attr="alt:plans.shotAlt" />
+            <img src="images/plans-de-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Planliste der App mit dem aktiven Plan Kalydon Aufbau" data-i18n-attr="alt:plans.shotAlt" />
           </div>
           <div>
             <h2 data-i18n="plans.title">Nimm einen fertigen Plan oder bau deinen eigenen</h2>
-            <p class="lead" data-i18n="plans.lead">Neun Pläne sind von Overload, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
+            <p class="lead" data-i18n="plans.lead">Neun Pläne sind von KALYDON, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
             <ul class="list plan-list">
               <li>
-                <strong data-i18n="plans.name1">Overload Fundament</strong>
+                <strong data-i18n="plans.name1">Kalydon Fundament</strong>
                 <span class="note" data-i18n="plans.days3">3 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name2">Overload Aufbau</strong>
+                <strong data-i18n="plans.name2">Kalydon Aufbau</strong>
                 <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name3">Overload Gezeiten</strong>
+                <strong data-i18n="plans.name3">Kalydon Gezeiten</strong>
                 <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name4">Overload Gipfel</strong>
+                <strong data-i18n="plans.name4">Kalydon Gipfel</strong>
                 <span class="note" data-i18n="plans.days4">4 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name5">Overload Schichtwerk</strong>
+                <strong data-i18n="plans.name5">Kalydon Schichtwerk</strong>
                 <span class="note" data-i18n="plans.days5">5 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name6">Overload Sechsertakt</strong>
+                <strong data-i18n="plans.name6">Kalydon Sechsertakt</strong>
                 <span class="note" data-i18n="plans.days6">6 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name7">Overload Heimspiel</strong>
+                <strong data-i18n="plans.name7">Kalydon Heimspiel</strong>
                 <span class="note" data-i18n="plans.home7">Ohne Geräte, 3 Tage pro Woche</span>
               </li>
               <li>
-                <strong data-i18n="plans.name8">Overload Hantelpaar</strong>
+                <strong data-i18n="plans.name8">Kalydon Hantelpaar</strong>
                 <span class="note" data-i18n="plans.home8">Kurzhanteln und Bank, 3 Tage</span>
               </li>
               <li>
-                <strong data-i18n="plans.name9">Overload Zwischenstopp</strong>
+                <strong data-i18n="plans.name9">Kalydon Zwischenstopp</strong>
                 <span class="note" data-i18n="plans.home9">Kleines Hotelgym, 2 Tage</span>
               </li>
             </ul>
@@ -281,7 +281,7 @@
             <a class="link" href="hilfe/plaene/" data-i18n="plans.link" data-i18n-attr="href:plans.linkHref">Alle Pläne im Vergleich</a>
             <div class="ai">
               <h3 data-i18n="plans.aiTitle">Plan von deiner KI</h3>
-              <p data-i18n="plans.aiText">Overload schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.</p>
+              <p data-i18n="plans.aiText">KALYDON schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.</p>
               <a class="link" href="plan/" data-i18n="plans.aiLink" data-i18n-attr="href:footer.planHref">Plan-Format ansehen</a>
             </div>
           </div>
@@ -340,7 +340,7 @@
         <div class="wrap split">
           <div>
             <h2 data-i18n="data.title">Dein Training bleibt bei dir</h2>
-            <p class="lead" data-i18n="data.lead">Overload speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
+            <p class="lead" data-i18n="data.lead">KALYDON speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
             <a class="link" href="hilfe/import-export/" data-i18n="data.moveLink" data-i18n-attr="href:data.moveHref">Trainings aus einer anderen App übernehmen</a>
             <a class="link" href="datenschutz/" data-i18n="data.privacyLink" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung lesen</a>
           </div>
@@ -367,17 +367,17 @@
           <div class="list">
             <details>
               <summary>
-                <span data-i18n="faq.q1">Ist Overload kostenlos?</span>
+                <span data-i18n="faq.q1">Ist KALYDON kostenlos?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
               <p data-i18n="faq.a1">Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.</p>
             </details>
             <details>
               <summary>
-                <span data-i18n="faq.q2">Gibt es Overload für das iPhone?</span>
+                <span data-i18n="faq.q2">Gibt es KALYDON für das iPhone?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p data-i18n="faq.a2">Zurzeit nicht. Overload gibt es für Android.</p>
+              <p data-i18n="faq.a2">Zurzeit nicht. KALYDON gibt es für Android.</p>
             </details>
             <details>
               <summary>
@@ -405,14 +405,14 @@
                 <span data-i18n="faq.q6">Kann ich meine Trainings aus Hevy oder Strong mitnehmen?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p data-i18n="faq.a6">Ja. Du exportierst sie dort als Datei und öffnest die Datei in Overload. Das geht auch mit JEFIT, FitNotes und Boostcamp.</p>
+              <p data-i18n="faq.a6">Ja. Du exportierst sie dort als Datei und öffnest die Datei in KALYDON. Das geht auch mit JEFIT, FitNotes und Boostcamp.</p>
             </details>
             <details>
               <summary>
                 <span data-i18n="faq.q7">Was heißt Progressive Overload?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p data-i18n="faq.a7">Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. Overload rechnet diese Schritte nach der Regel deines Plans aus.</p>
+              <p data-i18n="faq.a7">Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. KALYDON rechnet diese Schritte nach der Regel deines Plans aus.</p>
             </details>
           </div>
         </div>
@@ -423,8 +423,9 @@
           <div class="download-panel">
             <img src="images/stack.webp" width="1120" height="1120" loading="lazy" alt="" />
             <div>
+              <img class="app-icon" src="images/app-icon.svg" width="112" height="112" loading="lazy" alt="" />
               <h2 data-i18n="download.title">Bereit für die nächste Einheit?</h2>
-              <p class="lead" data-i18n="download.lead">Installiere Overload, wähl einen Plan und leg los.</p>
+              <p class="lead" data-i18n="download.lead">Installiere KALYDON, wähl einen Plan und leg los.</p>
               <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Bei Google Play installieren</a>
             </div>
           </div>
@@ -434,7 +435,7 @@
 
     <footer class="footer">
       <div class="wrap">
-        <a class="logo" href="#top">Overload</a>
+        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
         <nav>
           <a href="hilfe/" data-i18n="footer.help" data-i18n-attr="href:nav.helpHref">Hilfe</a>
           <a href="datenschutz/" data-i18n="footer.privacy" data-i18n-attr="href:footer.privacyHref">Datenschutzerklärung</a>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plan format overload-plan v1 · Overload</title>
-    <meta name="description" content="How Overload reads training plans as JSON: structure, fields, limits, example and JSON Schema." />
+    <title>Plan format kalydon-plan v1 · KALYDON</title>
+    <meta name="description" content="How KALYDON reads training plans as JSON: structure, fields, limits, example and JSON Schema." />
     <meta name="color-scheme" content="dark light" />
     <link rel="canonical" href="https://wakahuula.github.io/overload-site/plan/en/" />
     <link rel="alternate" hreflang="de" href="https://wakahuula.github.io/overload-site/plan/" />
@@ -17,12 +17,12 @@
   <body>
     <main class="doc">
       <nav class="doc-top">
-        <a class="logo" href="../../?lang=en" aria-label="Overload, back to the home page">Overload</a>
+        <a class="logo" href="../../?lang=en" aria-label="Kalydon, back to the home page"><span>KALYDON</span></a>
         <a href="../" hreflang="de" lang="de">Deutsch</a>
       </nav>
-<h1>Plan format overload-plan v1</h1>
-<p>Overload reads training plans as JSON. A plan gets into the app as a file someone shared from Overload (<code>Name.overload.json</code>) or as pasted text, such as an AI's answer. Overload contains no AI and sends nothing anywhere.</p>
-<p>In the app, <strong>Plans › Import › Plan with AI</strong> writes instructions for your own AI. Its answer comes back via <strong>Paste plan</strong>. Overload checks every field and shows what arrives before saving.</p>
+<h1>Plan format kalydon-plan v1</h1>
+<p>KALYDON reads training plans as JSON. A plan gets into the app as a file someone shared from KALYDON (<code>Name.kalydon.json</code>) or as pasted text, such as an AI's answer. KALYDON contains no AI and sends nothing anywhere.</p>
+<p>In the app, <strong>Plans › Import › Plan with AI</strong> writes instructions for your own AI. Its answer comes back via <strong>Paste plan</strong>. KALYDON checks every field and shows what arrives before saving.</p>
 <p>Machine-readable: <a href="../v1.schema.json">JSON Schema (draft 2020-12)</a>.</p>
 
 <h2>Structure</h2>
@@ -31,7 +31,7 @@
 <h2>Top level</h2>
 <div class="table-scroll"><table>
 <tr><th>Field</th><th>Rule</th></tr>
-<tr><td><code>format</code></td><td>required, exactly <code>"overload-plan"</code></td></tr>
+<tr><td><code>format</code></td><td>required, exactly <code>"kalydon-plan"</code></td></tr>
 <tr><td><code>version</code></td><td>required, exactly <code>1</code>. The app rejects a higher version and asks for an update.</td></tr>
 <tr><td><code>name</code></td><td>required, 1 to 80 characters</td></tr>
 <tr><td><code>description</code></td><td>optional, up to 500 characters</td></tr>
@@ -43,12 +43,12 @@
 <tr><td><code>weeks</code></td><td>required, 1 to 52 weeks</td></tr>
 <tr><td><code>repeat</code></td><td>optional, 1 to 12, default 1. Total weeks (<code>weeks</code> times <code>repeat</code>) at most 52.</td></tr>
 </table></div>
-<p>Only in plans Overload shares itself: <code>origin</code> (lineage for update and duplicate detection), <code>photo</code> (data URI, JPEG, PNG or WebP) and <code>customExercises</code> (custom exercises without a catalog slug).</p>
+<p>Only in plans KALYDON shares itself: <code>origin</code> (lineage for update and duplicate detection), <code>photo</code> (data URI, JPEG, PNG or WebP) and <code>customExercises</code> (custom exercises without a catalog slug).</p>
 
 <h2>Exercise</h2>
 <div class="table-scroll"><table>
 <tr><th>Field</th><th>Rule</th></tr>
-<tr><td><code>exercise</code></td><td>required. A slug from the app's catalog, such as <code>bench-press</code>, or a name. Overload creates unknown names as custom exercises and marks them in the preview.</td></tr>
+<tr><td><code>exercise</code></td><td>required. A slug from the app's catalog, such as <code>bench-press</code>, or a name. KALYDON creates unknown names as custom exercises and marks them in the preview.</td></tr>
 <tr><td><code>sets</code></td><td>required. A whole number 1 to 20 or a list of 1 to 20 sets, each with its own target: <code>reps</code> (required, number or <code>[min, max]</code>), at most one of <code>percentTM</code> and <code>rpe</code>, and <code>amrap</code>. One AMRAP set per exercise can carry <code>drivesProgression: true</code>: its reps then choose the tier of the <code>amrap</code> rule. With a list, leave out <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> and <code>percentTM</code> and <code>rpe</code> under <code>load</code>. Bodyweight, time and distance exercises use the first set for all sets.</td></tr>
 <tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>with <code>sets</code> as a number, exactly one of them. Whole number or <code>[min, max]</code>. Reps 1 to 100, seconds 1 to 3600, meters 1 to 10000.</td></tr>
 <tr><td><code>rest</code></td><td>rest in seconds, 0 to 900, default 120</td></tr>
@@ -80,9 +80,9 @@
 <h2>Week</h2>
 <p>Each week has <code>days</code> with 1 to 7 entries: a workout key or <code>null</code> for a rest day. <code>"deload": true</code> marks a deload week.</p>
 
-<h2>How Overload checks</h2>
+<h2>How KALYDON checks</h2>
 <ul>
-<li>Text up to 2 MB. If there is text before or after the JSON, Overload takes the first code block, or everything from the first <code>{</code> to the last <code>}</code>.</li>
+<li>Text up to 2 MB. If there is text before or after the JSON, KALYDON takes the first code block, or everything from the first <code>{</code> to the last <code>}</code>.</li>
 <li>Unknown fields are errors, not silently dropped. Otherwise nobody would notice <code>"weight_kg"</code> written instead of <code>"load"</code>.</li>
 <li>Cross-checks: every key in <code>days</code> exists under <code>workouts</code>, every workout appears in at least one week, and the plan has at least one training day.</li>
 <li>Errors are collected with their path, for example <code>workouts.upper.exercises[2].sets: must be a whole number from 1 to 20 (found: "4-5")</code>. "Copy errors" hands them back to the AI with a short request.</li>
@@ -90,7 +90,7 @@
 
 <h2>Example</h2>
 <pre><code>{
-  &quot;format&quot;: &quot;overload-plan&quot;,
+  &quot;format&quot;: &quot;kalydon-plan&quot;,
   &quot;version&quot;: 1,
   &quot;name&quot;: &quot;Full body A/B&quot;,
   &quot;level&quot;: &quot;beginner&quot;,

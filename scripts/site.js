@@ -5,7 +5,7 @@ import { initBarbell } from './barbell.js';
 import { initPlateDemo } from './plate-demo.js';
 import { initProgressionDemo } from './progression-demo.js';
 
-const THEME_KEY = 'overload-theme';
+const THEME_KEY = 'kalydon-theme';
 const root = document.documentElement;
 const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
