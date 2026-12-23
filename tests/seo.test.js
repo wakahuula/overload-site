@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { renderEn } from '../tools/build-en.mjs';
+import { renderDe } from '../tools/build-de.mjs';
 
 const SITE = 'https://kalydon.app/';
 const root = new URL('../', import.meta.url);
@@ -13,7 +13,10 @@ const files = globSync('**/index.html', {
   cwd: fileURLToPath(root),
   exclude: (path) => /node_modules|\.superpowers/.test(path),
 }).map((file) => file.replaceAll('\\', '/'));
-const pages = new Map(files.map((file) => [SITE + file.replace(/index\.html$/, ''), read(file)]));
+const all = files.map((file) => [SITE + file.replace(/index\.html$/, ''), read(file)]);
+const isRedirect = ([, html]) => html.includes('http-equiv="refresh"');
+const pages = new Map(all.filter((entry) => !isRedirect(entry)));
+const redirects = new Map(all.filter(isRedirect));
 
 const first = (html, pattern) => html.match(pattern)?.[1];
 const alternates = (html) =>
@@ -21,20 +24,49 @@ const alternates = (html) =>
     [...html.matchAll(/rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]),
   );
 
-test('en/index.html ist aktuell, sonst node tools/build-en.mjs ausfuehren', () => {
-  assert.equal(read('en/index.html'), renderEn(read('index.html')));
+test('de/index.html ist aktuell, sonst node tools/build-de.mjs ausfuehren', () => {
+  assert.equal(read('de/index.html'), renderDe(read('index.html')));
 });
 
 test('die Adressen, die die App benutzt, liegen im Repo', () => {
   for (const path of [
-    'datenschutz/index.html',
-    'datenschutz/en/index.html',
+    'privacy/index.html',
+    'de/privacy/index.html',
     'plan/index.html',
-    'plan/en/index.html',
+    'de/plan/index.html',
     'plan/exercises.txt',
     'plan/v1.schema.json',
   ]) {
     assert.ok(existsSync(new URL(path, root)), path);
+  }
+});
+
+test('Adressen bisheriger App-Versionen leiten auf die heutige Seite weiter', () => {
+  const targets = Object.fromEntries(
+    [...redirects].map(([url, html]) => [
+      url.slice(SITE.length),
+      new URL(first(html, /http-equiv="refresh" content="0; url=([^"]+)"/), url).href,
+    ]),
+  );
+  assert.deepEqual(targets, {
+    'datenschutz/': `${SITE}de/privacy/`,
+    'datenschutz/en/': `${SITE}privacy/`,
+    'plan/en/': `${SITE}plan/`,
+  });
+  for (const [url, html] of redirects) {
+    const target = targets[url.slice(SITE.length)];
+    assert.ok(pages.has(target), target);
+    assert.equal(first(html, /rel="canonical" href="([^"]+)"/), target);
+    assert.equal(first(html, /<html lang="(\w+)"/), first(pages.get(target), /<html lang="(\w+)"/));
+  }
+});
+
+test('Englisch liegt an der Wurzel, jede andere Sprache mit denselben Namen in ihrem Ordner', () => {
+  for (const [url, html] of pages) {
+    const path = url.slice(SITE.length);
+    const lang = first(html, /<html lang="(\w+)"/);
+    assert.equal(path.startsWith('de/') ? 'de' : 'en', lang, url);
+    assert.equal(alternates(html).en, SITE + path.replace(/^de\//, ''), url);
   }
 });
 
@@ -76,6 +108,15 @@ test('interne Links, Bilder und Sprungmarken fuehren zu etwas', () => {
       assert.ok(existsSync(new URL(file, root)), `${url}: ${ref}`);
       if (target.hash) assert.ok(read(file).includes(`id="${target.hash.slice(1)}"`), `${url}: ${ref}`);
     }
+  }
+});
+
+test('das Vorschaubild gibt es in der Sprache der Seite', () => {
+  for (const [url, html] of pages) {
+    const image = first(html, /property="og:image" content="([^"]+)"/);
+    if (!image) continue;
+    assert.equal(image, `${SITE}images/${html.includes('<html lang="de">') ? 'og-de' : 'og'}.jpg`, url);
+    assert.ok(existsSync(new URL(image.slice(SITE.length), root)), image);
   }
 });
 

@@ -11,28 +11,28 @@
 
 ## App
 
-- [Home page](https://kalydon.app/en/)
+- [Home page](https://kalydon.app/)
 - [Google Play](https://play.google.com/store/apps/details?id=de.stoupas.overload)
-- [Privacy policy](https://kalydon.app/datenschutz/en/)
+- [Privacy policy](https://kalydon.app/privacy/)
 
 ## Help
 
-- [Overview](https://kalydon.app/en/help/)
-- [Getting started](https://kalydon.app/en/help/getting-started/)
-- [Logging a workout](https://kalydon.app/en/help/workouts/)
-- [Adding weight with progressive overload](https://kalydon.app/en/help/progression/)
-- [Training plans](https://kalydon.app/en/help/plans/)
-- [Plate calculator](https://kalydon.app/en/help/plate-calculator/)
-- [Statistics and records](https://kalydon.app/en/help/statistics/)
-- [Import, export and backup](https://kalydon.app/en/help/import-export/)
+- [Overview](https://kalydon.app/help/)
+- [Getting started](https://kalydon.app/help/getting-started/)
+- [Logging a workout](https://kalydon.app/help/workouts/)
+- [Adding weight with progressive overload](https://kalydon.app/help/progression/)
+- [Training plans](https://kalydon.app/help/plans/)
+- [Plate calculator](https://kalydon.app/help/plate-calculator/)
+- [Statistics and records](https://kalydon.app/help/statistics/)
+- [Import, export and backup](https://kalydon.app/help/import-export/)
 
 ## Writing a plan for KALYDON
 
-- [Plan format kalydon-plan v1](https://kalydon.app/plan/en/)
+- [Plan format kalydon-plan v1](https://kalydon.app/plan/)
 - [JSON schema](https://kalydon.app/plan/v1.schema.json)
 - [Exercise list](https://kalydon.app/plan/exercises.txt)
 
 ## Optional
 
-- [German home page](https://kalydon.app/)
-- [German help](https://kalydon.app/hilfe/)
+- [German home page](https://kalydon.app/de/)
+- [German help](https://kalydon.app/de/help/)

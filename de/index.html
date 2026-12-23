@@ -1,0 +1,434 @@
+<!doctype html>
+<!-- Erzeugt von tools/build-de.mjs, nicht von Hand ändern. -->
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KALYDON: Krafttraining-App und Trainingstagebuch für Android</title>
+    <meta name="description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://kalydon.app/de/" />
+    <link rel="alternate" hreflang="de" href="https://kalydon.app/de/" />
+    <link rel="alternate" hreflang="en" href="https://kalydon.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://kalydon.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KALYDON: Krafttraining-App und Trainingstagebuch für Android" />
+    <meta property="og:description" content="Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung." />
+    <meta property="og:url" content="https://kalydon.app/de/" />
+    <meta property="og:image" content="https://kalydon.app/images/og-de.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="preload" href="../fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script>
+      // Das gewählte Farbschema vor dem ersten Bild setzen, damit nichts aufblitzt.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        try {
+          var theme = localStorage.getItem('kalydon-theme');
+          if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+        } catch (error) {
+          /* Speicher gesperrt: es gilt das System. */
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/site.css" />
+    <script type="module" src="../scripts/site.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "KALYDON",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android 7.0",
+        "url": "https://kalydon.app/de/",
+        "image": "https://kalydon.app/images/og-de.jpg",
+        "description": "Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung.",
+        "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "inLanguage": ["de", "en"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+    <header class="nav" data-nav>
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="#training">Training</a>
+          <a href="#plans">Pläne</a>
+          <a href="#analysis">Statistik</a>
+          <a href="#data">Deine Daten</a>
+          <a href="#faq">Fragen</a>
+          <a href="help/">Hilfe</a>
+        </nav>
+
+        <div class="nav-controls">
+          <div class="group" role="group" aria-label="Sprache">
+            <a href="../" hreflang="en" lang="en" data-lang-option="en">EN</a>
+            <a href="./" hreflang="de" lang="de" data-lang-option="de" aria-current="true">DE</a>
+          </div>
+          <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Dunkles Design">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
+          </button>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Installieren</a>
+          <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Menü">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div>
+            <h1>
+              <span>Mehr Gewicht.</span>
+              <span>Jede Woche.</span>
+            </h1>
+            <p class="lead">KALYDON ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.</p>
+            <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Bei Google Play installieren</a>
+            <p class="note">Kostenlos für Android, ohne Konto und ohne Werbung.</p>
+          </div>
+
+          <div class="hero-stage">
+            <svg class="hero-blob" viewBox="0 0 300 300" aria-hidden="true"><path d="M288.9 150.0L286.0 161.9L282.2 173.3L277.8 184.2L272.7 194.6L267.1 204.6L261.1 214.1L254.6 223.2L247.7 232.0L240.3 240.3L232.4 248.2L223.9 255.5L214.8 262.2L205.1 268.2L194.9 273.3L184.1 277.4L173.0 280.5L161.6 282.5L150.0 283.3L138.4 282.9L126.8 281.5L115.5 278.9L104.4 275.4L93.6 270.9L83.2 265.7L73.2 259.6L63.7 252.9L54.5 245.5L45.9 237.4L37.8 228.6L30.2 219.1L23.4 209.0L17.5 198.2L12.5 186.8L8.7 174.9L6.2 162.6L5.1 150.0L5.5 137.4L7.5 124.9L11.0 112.8L16.1 101.2L22.4 90.5L30.0 80.7L38.5 71.9L47.8 64.2L57.6 57.6L67.7 51.9L78.0 47.1L88.2 43.0L98.5 39.6L108.7 36.5L118.9 33.8L129.1 31.3L139.4 29.0L150.0 27.1L160.9 25.5L172.1 24.4L183.8 24.0L195.7 24.6L207.7 26.2L219.8 29.1L231.7 33.4L243.0 39.1L253.7 46.3L263.3 54.9L271.7 64.8L278.7 75.7L284.2 87.4L288.1 99.7L290.4 112.4L291.2 125.1L290.7 137.7Z" /></svg>
+            <div class="phone">
+              <img src="../images/today-de-light.webp" width="780" height="1688" data-shot="today" alt="Startseite der App: nächstes Training Unterkörper Volumen, Woche 5 von 12, mit sechs Übungen" />
+            </div>
+            <img class="hero-plates" src="../images/stack.webp" width="1120" height="1120" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="principle" data-principle>
+        <div class="principle-sticky">
+          <div class="wrap">
+            <h2>Jedes Mal ein bisschen mehr</h2>
+            <p class="lead">Das heißt Progressive Overload. Die App macht daraus eine Regel und gibt dir für jede Einheit das Gewicht vor.</p>
+          </div>
+          <div class="bar-frames" aria-hidden="true">
+            <img src="../images/bar-0.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="../images/bar-1.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="../images/bar-2.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="../images/bar-3.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="../images/bar-4.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img src="../images/bar-5.webp" width="1400" height="613" alt="" data-bar-frame />
+            <img class="is-on" src="../images/bar-6.webp" width="1400" height="613" alt="" data-bar-frame />
+          </div>
+          <div aria-hidden="true">
+            <div class="load-weight" data-load-weight>220 kg</div>
+            <div class="load-caption" data-load-caption></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="training">
+        <div class="wrap split">
+          <div>
+            <h2>Dein nächster Satz steht schon da</h2>
+            <p class="lead">Gewicht und Wiederholungen sind ausgefüllt. Ein Tipp bestätigt den Satz, dann läuft die Pause.</p>
+            <ul class="list">
+              <li>Die letzte Einheit steht direkt bei der Übung.</li>
+              <li>Der Pausentimer meldet sich auch, wenn die App im Hintergrund ist.</li>
+              <li>Im Supersatz wechselt die App von selbst zwischen den Übungen.</li>
+              <li>Einen Rekord erkennt sie, sobald du den Satz bestätigst.</li>
+            </ul>
+            <a class="link" href="help/workouts/">So läuft ein Training ab</a>
+          </div>
+          <div class="phone">
+            <img src="../images/logger-de-light.webp" width="780" height="1688" loading="lazy" data-shot="logger" alt="Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer" />
+          </div>
+        </div>
+
+        <div class="wrap demos">
+          <div class="panel demo" data-plate-demo>
+            <h2>Welche Scheiben müssen drauf?</h2>
+            <p class="lead">Beim Training zeigt dir die App die Scheiben pro Seite, in den Farben des IPF-Codes. Probier es aus.</p>
+            <div class="demo-body">
+              <div class="demo-row">
+                <span class="big-num" data-demo-value>100 kg</span>
+                <div class="group" role="group" aria-label="Einheit">
+                  <button type="button" data-unit="kg" aria-pressed="true">kg</button>
+                  <button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+                </div>
+              </div>
+              <div class="demo-bar" data-demo-bar></div>
+              <p class="demo-status" data-demo-plates></p>
+              <div class="range-row">
+                <button class="icon-btn" type="button" data-demo-minus aria-label="Gewicht verringern">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg>
+                </button>
+                <input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Gewicht auf der Stange" />
+                <button class="icon-btn" type="button" data-demo-plus aria-label="Gewicht erhöhen">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
+                </button>
+              </div>
+              <a class="link" href="help/plate-calculator/">Eigene Scheiben einstellen</a>
+            </div>
+          </div>
+
+          <div class="panel demo" data-prog-demo>
+            <h2>Und wenn es mal nicht klappt?</h2>
+            <p class="lead">Dann greift die Regel deines Plans. Hier siehst du die Hauptübung von GZCLP am Beispiel Bankdrücken.</p>
+            <div class="demo-body">
+              <div class="demo-row">
+                <span class="big-num" data-prog-weight>80 kg</span>
+                <span class="note"><span>Bankdrücken</span> · <span data-prog-session></span></span>
+              </div>
+              <ol class="ladder" data-prog-ladder aria-label="Stufen: Sätze mal Wiederholungen">
+                <li>5×3+</li>
+                <li>6×2+</li>
+                <li>10×1+</li>
+              </ol>
+              <p class="demo-status" data-prog-event role="status"></p>
+              <div class="demo-buttons">
+                <button class="btn btn-primary" type="button" data-prog="success">Geschafft</button>
+                <button class="btn" type="button" data-prog="fail">Nicht geschafft</button>
+                <button class="btn" type="button" data-prog="reset">Von vorn</button>
+              </div>
+              <a class="link" href="help/progression/">Alle Steigerungsregeln erklärt</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="wrap split">
+          <div class="phone">
+            <img src="../images/plans-de-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Planliste der App mit dem aktiven Plan Kalydon Aufbau" />
+          </div>
+          <div>
+            <h2>Nimm einen fertigen Plan oder bau deinen eigenen</h2>
+            <p class="lead">Neun Pläne sind von KALYDON, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.</p>
+            <ul class="list plan-list">
+              <li>
+                <strong>Kalydon Fundament</strong>
+                <span class="note">3 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Aufbau</strong>
+                <span class="note">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Gezeiten</strong>
+                <span class="note">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Gipfel</strong>
+                <span class="note">4 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Schichtwerk</strong>
+                <span class="note">5 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Sechsertakt</strong>
+                <span class="note">6 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Heimspiel</strong>
+                <span class="note">Ohne Geräte, 3 Tage pro Woche</span>
+              </li>
+              <li>
+                <strong>Kalydon Hantelpaar</strong>
+                <span class="note">Kurzhanteln und Bank, 3 Tage</span>
+              </li>
+              <li>
+                <strong>Kalydon Zwischenstopp</strong>
+                <span class="note">Kleines Hotelgym, 2 Tage</span>
+              </li>
+            </ul>
+            <p class="note plans-more">Auch dabei: GZCLP, nSuns, Ice Cream Fitness, zwei PPL-Pläne und der Dumbbell Stopgap.</p>
+            <a class="link" href="help/plans/">Alle Pläne im Vergleich</a>
+            <div class="ai">
+              <h3>Plan von deiner KI</h3>
+              <p>KALYDON schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.</p>
+              <a class="link" href="plan/">Plan-Format ansehen</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="analysis">
+        <div class="wrap">
+          <div class="analysis-panel">
+            <div class="analysis-copy">
+              <h2>Sieh, was sich tut</h2>
+              <p class="lead">Für jede Übung siehst du dein geschätztes Maximum über die Zeit. Dazu kommen deine Rekorde, ein Kalender und der Wochenreport.</p>
+              <p class="lead">Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.</p>
+              <a class="link" href="help/statistics/">So liest du die Statistik</a>
+              <p class="note">Alle App-Bilder zeigen Beispieldaten.</p>
+            </div>
+            <div class="analysis-phones">
+              <div class="phone">
+                <img src="../images/stats-de-light.webp" width="780" height="1688" loading="lazy" data-shot="stats" alt="Statistik zur Kniebeuge: geschätztes Maximum als Verlauf über drei Monate" />
+              </div>
+              <div class="phone">
+                <img src="../images/muscles-de-light.webp" width="780" height="1688" loading="lazy" data-shot="muscles" alt="Sätze pro Muskelgruppe in dieser Woche und das Verhältnis Drücken zu Ziehen" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section extras" id="extras">
+        <div class="wrap">
+          <h2>Weitere Funktionen</h2>
+          <ul class="list extras-list">
+            <li>
+              <h3>Freies Training ohne Plan</h3>
+            </li>
+            <li>
+              <h3>Aufwärmsätze aus dem Arbeitsgewicht</h3>
+            </li>
+            <li>
+              <h3>Ausdauer mit Zeit, Strecke und Tempo</h3>
+            </li>
+            <li>
+              <h3>Bewegte 3D-Figur für 272 Übungen</h3>
+            </li>
+            <li>
+              <h3>Fünf Widgets für den Startbildschirm</h3>
+            </li>
+            <li>
+              <h3>Medaillen in vier Stufen</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section data" id="data">
+        <div class="wrap split">
+          <div>
+            <h2>Dein Training bleibt bei dir</h2>
+            <p class="lead">KALYDON speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
+            <a class="link" href="help/import-export/">Trainings aus einer anderen App übernehmen</a>
+            <a class="link" href="privacy/">Datenschutzerklärung lesen</a>
+          </div>
+          <ul class="list data-list">
+            <li>
+              <h3>Umziehen</h3>
+              <p>Deinen Verlauf aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp importierst du als Datei.</p>
+            </li>
+            <li>
+              <h3>Mitnehmen</h3>
+              <p>Du exportierst deine Trainings als CSV oder alles zusammen als JSON-Backup.</p>
+            </li>
+            <li>
+              <h3>Sichern</h3>
+              <p>Ist die Android-Sicherung eingeschaltet, liegt eine Kopie in deinem Google-Konto. Wir sehen sie nicht.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="wrap split">
+          <h2>Häufige Fragen</h2>
+          <div class="list">
+            <details>
+              <summary>
+                <span>Ist KALYDON kostenlos?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Gibt es KALYDON für das iPhone?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Zurzeit nicht. KALYDON gibt es für Android.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Brauche ich im Studio Internet?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Nein. Training, Statistik und Export laufen offline.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Kann ich in Pfund trainieren?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Welche Sprachen gibt es?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Deutsch und Englisch.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Kann ich meine Trainings aus Hevy oder Strong mitnehmen?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ja. Du exportierst sie dort als Datei und öffnest die Datei in KALYDON. Das geht auch mit JEFIT, FitNotes und Boostcamp.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Was heißt Progressive Overload?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. KALYDON rechnet diese Schritte nach der Regel deines Plans aus.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="wrap">
+          <div class="download-panel">
+            <img src="../images/stack.webp" width="1120" height="1120" loading="lazy" alt="" />
+            <div>
+              <img class="app-icon" src="../images/app-icon.svg" width="112" height="112" loading="lazy" alt="" />
+              <h2>Bereit für die nächste Einheit?</h2>
+              <p class="lead">Installiere KALYDON, wähl einen Plan und leg los.</p>
+              <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Bei Google Play installieren</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
+        <nav>
+          <a href="help/">Hilfe</a>
+          <a href="privacy/">Datenschutzerklärung</a>
+          <a href="plan/">Plan-Format</a>
+          <a href="https://github.com/wakahuula/overload-site">Quellcode der Website</a>
+        </nav>
+        <p>
+          <span>Diese Seite setzt keine Cookies und lädt kein Tracking.</span>
+          <span>Google Play ist eine Marke von Google LLC.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
