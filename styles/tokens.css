@@ -22,13 +22,6 @@
   font-weight: 600 800;
   font-display: swap;
 }
-@font-face {
-  font-family: 'Overload Logo';
-  src: url('../fonts/BricolageGrotesque-Logo.woff2') format('woff2');
-  font-weight: 800;
-  font-display: swap;
-}
-
 /**
  * Design-Tokens der Website, übernommen aus `src/shared/theme.ts` der App.
  * Zwei Werte stehen als light-dark(hell, dunkel). Ohne Wahl gilt das System,
@@ -67,7 +60,6 @@
 
   /* Figtree und Bricolage Grotesque (SIL OFL, fonts/OFL-*.txt) wie in der App. */
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
-  --font-logo: 'Overload Logo', 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Figtree', system-ui, sans-serif;
   --font-code: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
@@ -93,24 +85,33 @@
   color-scheme: dark;
 }
 
-/* Die Wortmarke aus `BrandMark.tsx`: Die Leiste ist so breit wie das Wort,
-   darunter liegen die fünf Scheiben auf der Kante. */
+/* Das Logo aus `BrandMark.tsx`: die gezeichnete Wortmarke (`wordmark.ts` der App), darunter die
+   fünf Scheiben auf der Kante, genau so breit wie das Wort. Maße wie in `lockupOf`. */
 .logo {
-  --gap: max(3px, 0.09em);
+  --width: 116px;
+  --gap: max(3px, var(--width) * 0.019);
   --seg: calc((100% - 4 * var(--gap)) / 5) 100%;
   display: inline-block;
+  width: var(--width);
   color: var(--text);
-  font: 800 22px/1.05 var(--font-logo);
-  letter-spacing: -0.035em;
-  text-decoration: none;
-  text-transform: uppercase;
+}
+
+/* Der Name bleibt als Text im Dokument, sichtbar ist die Zeichnung. */
+.logo span {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3981.4 / 660;
+  background: currentColor;
+  mask: url('../images/wordmark.svg') center / 100% 100% no-repeat;
+  text-indent: 200%;
+  white-space: nowrap;
 }
 
 .logo::after {
   content: '';
   display: block;
-  height: max(6px, 0.19em);
-  margin-top: max(4px, 0.15em);
+  height: max(6px, var(--width) * 0.038);
+  margin-top: max(4px, var(--width) * 0.042);
   /* Die liegenden 3D-Scheiben aus dem Splash der App, dieselben Verläufe wie dort in LyingPlates:
      Licht oben, Schatten unten, links heller, rechts dunkler. Die Maske hält die Lücken frei. */
   --tile: calc((100% + var(--gap)) / 5) 100%;
