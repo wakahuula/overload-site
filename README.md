@@ -1,35 +1,40 @@
 # KALYDON-Website
 
-Die Website zur Android-App KALYDON: https://wakahuula.github.io/overload-site/
+Die Website zur Android-App KALYDON: https://kalydon.app/
 
-GitHub Pages liefert die Dateien direkt aus dem Repo aus. Es gibt keine Abhängigkeiten. Erzeugt wird nur `en/index.html`, die Datei liegt fertig im Repo.
+Cloudflare Workers liefert die Dateien bei jedem Merge auf `main` direkt aus dem Repo aus. `wrangler.jsonc` legt Projektname und Domains fest. Eine Datei, die nicht auf die Website gehört, kommt in `.assetsignore`. Es gibt keine Abhängigkeiten. Erzeugt wird nur `de/index.html`, die Datei liegt fertig im Repo.
 
 ## Lokal ansehen und testen
 
 ```
 node tools/serve.mjs      # http://localhost:4173/
-node tools/build-en.mjs   # schreibt en/index.html neu
+node tools/build-de.mjs   # schreibt de/index.html neu
 npm test
 ```
 
 ## Aufbau
 
-- `index.html` ist die Startseite. Der deutsche Text steht im HTML, damit sie auch ohne JavaScript lesbar ist.
-- `en/index.html` ist die englische Startseite. `tools/build-en.mjs` schreibt sie aus `index.html` und den englischen Texten. Nach jeder Änderung an der Startseite neu ausführen, ein Test vergleicht das Ergebnis.
-- `scripts/content.js` enthält die Texte der Startseite auf Deutsch und Englisch. Wer dort einen deutschen Text ändert, ändert ihn auch in `index.html`. Ein Test vergleicht beide.
-- `hilfe/` und `en/help/` erklären die Funktionen der App, eine Seite je Thema. Die Seiten sind von Hand gepflegtes HTML. Ein neues Thema braucht beide Sprachen, einen Eintrag in den beiden Übersichten, in `sitemap.xml` und in `llms.txt`.
-- `sitemap.xml` nennt alle Seiten für Suchmaschinen. Sie wird in der Google Search Console eingereicht. Eine `robots.txt` hätte in diesem Unterordner von `github.io` keine Wirkung.
+- Englisch ist die Standardsprache und liegt an der Wurzel. Deutsch liegt unter `de/`, mit denselben englischen Seitennamen: `help/plans/` und `de/help/plans/`. In Adressen steht kein deutsches Wort.
+- `index.html` ist die englische Startseite. Der Text steht im HTML, damit sie auch ohne JavaScript lesbar ist.
+- `de/index.html` ist die deutsche Startseite. `tools/build-de.mjs` schreibt sie aus `index.html` und den deutschen Texten. Nach jeder Änderung an der Startseite neu ausführen, ein Test vergleicht das Ergebnis.
+- `scripts/content.js` enthält die Texte der Startseite auf Deutsch und Englisch. Wer dort einen englischen Text ändert, ändert ihn auch in `index.html`. Ein Test vergleicht beide.
+- `help/` und `de/help/` erklären die Funktionen der App, eine Seite je Thema. Die Seiten sind von Hand gepflegtes HTML. Ein neues Thema braucht beide Sprachen, einen Eintrag in den beiden Übersichten, in `sitemap.xml` und in `llms.txt`.
+- `sitemap.xml` nennt alle Seiten für Suchmaschinen. Sie wird in der Google Search Console eingereicht. `robots.txt` verweist auf sie.
 - `llms.txt` fasst die App für KI-Assistenten zusammen und verlinkt die englischen Seiten und das Plan-Format.
 - `styles/tokens.css` enthält Farben, Schriften, Radien und das Logo. Die Werte stammen aus `src/shared/theme.ts` der App.
-- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. Die Scheiben und die Hantel kommen aus der 3D-Szene der App. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
+- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. Die Scheiben und die Hantel kommen aus der 3D-Szene der App. `og.jpg` und `og-de.jpg` sind die Vorschaubilder für geteilte Links. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
 
 ## Adressen, die die App benutzt
 
 Diese Pfade dürfen sich nicht ändern:
 
-- `datenschutz/` und `datenschutz/en/`
-- `plan/` und `plan/en/`
+- `privacy/` und `de/privacy/`
+- `plan/` und `de/plan/`
 - `plan/exercises.txt`
 - `plan/v1.schema.json`
 
-Auch alte Links auf die Startseite mit `?lang=en` funktionieren weiter, sie führen zu `en/`.
+App-Versionen bis 1.2.0 benutzen noch die alte Adresse `wakahuula.github.io/overload-site/`. Deshalb bleibt GitHub Pages für dieses Repo eingeschaltet, und das Repo behält seinen Namen.
+
+`datenschutz/`, `datenschutz/en/` und `plan/en/` leiten nur noch weiter. App-Versionen bis 1.2.0 verlinken die Datenschutzerklärung dort, deshalb bleiben die drei Seiten.
+
+`?lang=de` auf der Startseite führt zu `de/`.

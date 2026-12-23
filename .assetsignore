@@ -1,0 +1,8 @@
+.*
+node_modules
+tests
+tools
+README.md
+LICENSE
+package.json
+wrangler.jsonc

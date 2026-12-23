@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plan-Format kalydon-plan v1 · KALYDON</title>
-    <meta name="description" content="Wie KALYDON Trainingspläne als JSON liest: Aufbau, Felder, Grenzen, Beispiel und JSON-Schema." />
+    <title>Plan format kalydon-plan v1 · KALYDON</title>
+    <meta name="description" content="How KALYDON reads training plans as JSON: structure, fields, limits, example and JSON Schema." />
     <meta name="color-scheme" content="dark light" />
-    <link rel="canonical" href="https://wakahuula.github.io/overload-site/plan/" />
-    <link rel="alternate" hreflang="de" href="https://wakahuula.github.io/overload-site/plan/" />
-    <link rel="alternate" hreflang="en" href="https://wakahuula.github.io/overload-site/plan/en/" />
-    <link rel="alternate" type="application/schema+json" href="https://wakahuula.github.io/overload-site/plan/v1.schema.json" />
+    <link rel="canonical" href="https://kalydon.app/plan/" />
+    <link rel="alternate" hreflang="de" href="https://kalydon.app/de/plan/" />
+    <link rel="alternate" hreflang="en" href="https://kalydon.app/plan/" />
+    <link rel="alternate" type="application/schema+json" href="https://kalydon.app/plan/v1.schema.json" />
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="stylesheet" href="../styles/tokens.css" />
     <link rel="stylesheet" href="../styles/doc.css" />
@@ -17,87 +17,87 @@
   <body>
     <main class="doc">
       <nav class="doc-top">
-        <a class="logo" href="../" aria-label="Kalydon, zur Startseite"><span>KALYDON</span></a>
-        <a href="en/" hreflang="en" lang="en">English</a>
+        <a class="logo" href="../" aria-label="Kalydon, back to the home page"><span>KALYDON</span></a>
+        <a href="../de/plan/" hreflang="de" lang="de">Deutsch</a>
       </nav>
-<h1>Plan-Format kalydon-plan v1</h1>
-<p>KALYDON liest Trainingspläne als JSON. So kommt ein Plan in die App: als Datei, die jemand aus KALYDON geteilt hat (<code>Name.kalydon.json</code>), oder als eingefügter Text, etwa die Antwort einer KI. KALYDON enthält keine KI und schickt nichts weg.</p>
-<p>In der App unter <strong>Pläne › Import › Mit KI planen</strong> entsteht eine Anweisung für die eigene KI. Die Antwort kommt über <strong>Plan einfügen</strong> zurück. KALYDON prüft jedes Feld und zeigt vor dem Speichern, was ankommt.</p>
-<p>Maschinenlesbar: <a href="v1.schema.json">JSON-Schema (Draft 2020-12)</a>.</p>
+<h1>Plan format kalydon-plan v1</h1>
+<p>KALYDON reads training plans as JSON. A plan gets into the app as a file someone shared from KALYDON (<code>Name.kalydon.json</code>) or as pasted text, such as an AI's answer. KALYDON contains no AI and sends nothing anywhere.</p>
+<p>In the app, <strong>Plans › Import › Plan with AI</strong> writes instructions for your own AI. Its answer comes back via <strong>Paste plan</strong>. KALYDON checks every field and shows what arrives before saving.</p>
+<p>Machine-readable: <a href="v1.schema.json">JSON Schema (draft 2020-12)</a>.</p>
 
-<h2>Aufbau</h2>
-<p>Jedes Workout steht einmal unter einem Schlüssel in <code>workouts</code>. Die Wochen in <code>weeks</code> sind Listen von Tagen, die auf diese Schlüssel zeigen. <code>null</code> ist ein Ruhetag. Wiederholt sich die Wochenfolge, steht sie einmal da und <code>repeat</code> sagt, wie oft sie durchläuft. So bleibt auch ein Plan über zwölf Wochen kurz, und die Wochen dürfen sich trotzdem unterscheiden.</p>
+<h2>Structure</h2>
+<p>Each workout is written once, under a key in <code>workouts</code>. The weeks in <code>weeks</code> are lists of days pointing to those keys. <code>null</code> is a rest day. If the sequence of weeks repeats, write it once and set <code>repeat</code> to how often it runs. A twelve-week plan stays short, and weeks can still differ.</p>
 
-<h2>Oberste Ebene</h2>
+<h2>Top level</h2>
 <div class="table-scroll"><table>
-<tr><th>Feld</th><th>Regel</th></tr>
-<tr><td><code>format</code></td><td>Pflicht, genau <code>"kalydon-plan"</code></td></tr>
-<tr><td><code>version</code></td><td>Pflicht, genau <code>1</code>. Eine höhere Version lehnt die App mit Hinweis auf ein Update ab.</td></tr>
-<tr><td><code>name</code></td><td>Pflicht, 1 bis 80 Zeichen</td></tr>
-<tr><td><code>description</code></td><td>optional, bis 500 Zeichen</td></tr>
-<tr><td><code>author</code></td><td>optional, bis 80 Zeichen</td></tr>
+<tr><th>Field</th><th>Rule</th></tr>
+<tr><td><code>format</code></td><td>required, exactly <code>"kalydon-plan"</code></td></tr>
+<tr><td><code>version</code></td><td>required, exactly <code>1</code>. The app rejects a higher version and asks for an update.</td></tr>
+<tr><td><code>name</code></td><td>required, 1 to 80 characters</td></tr>
+<tr><td><code>description</code></td><td>optional, up to 500 characters</td></tr>
+<tr><td><code>author</code></td><td>optional, up to 80 characters</td></tr>
 <tr><td><code>style</code></td><td>optional: <code>bodybuilding</code>, <code>powerbuilding</code>, <code>powerlifting</code>, <code>strongman</code>, <code>crossfit</code>, <code>calisthenics</code>, <code>general_fitness</code></td></tr>
 <tr><td><code>level</code></td><td>optional: <code>beginner</code>, <code>intermediate</code>, <code>advanced</code></td></tr>
-<tr><td><code>unit</code></td><td>optional, <code>kg</code> oder <code>lbs</code>, Standard <code>kg</code>. Gilt für alle Gewichte im Plan.</td></tr>
-<tr><td><code>workouts</code></td><td>Pflicht, 1 bis 364 Workouts. Schlüssel 1 bis 32 Zeichen aus <code>a-z</code>, <code>0-9</code>, <code>_</code> und <code>-</code>. Jedes Workout hat <code>name</code> und <code>exercises</code> (1 bis 20 Übungen).</td></tr>
-<tr><td><code>weeks</code></td><td>Pflicht, 1 bis 52 Wochen</td></tr>
-<tr><td><code>repeat</code></td><td>optional, 1 bis 12, Standard 1. Wochen gesamt (<code>weeks</code> mal <code>repeat</code>) höchstens 52.</td></tr>
+<tr><td><code>unit</code></td><td>optional, <code>kg</code> or <code>lbs</code>, default <code>kg</code>. Applies to every weight in the plan.</td></tr>
+<tr><td><code>workouts</code></td><td>required, 1 to 364 workouts. Keys of 1 to 32 characters from <code>a-z</code>, <code>0-9</code>, <code>_</code> and <code>-</code>. Each workout has <code>name</code> and <code>exercises</code> (1 to 20 exercises).</td></tr>
+<tr><td><code>weeks</code></td><td>required, 1 to 52 weeks</td></tr>
+<tr><td><code>repeat</code></td><td>optional, 1 to 12, default 1. Total weeks (<code>weeks</code> times <code>repeat</code>) at most 52.</td></tr>
 </table></div>
-<p>Nur in Plänen, die KALYDON selbst teilt: <code>origin</code> (Herkunft für Update und Duplikat), <code>photo</code> (Data-URI, JPEG, PNG oder WebP) und <code>customExercises</code> (eigene Übungen ohne Katalog-Slug).</p>
+<p>Only in plans KALYDON shares itself: <code>origin</code> (lineage for update and duplicate detection), <code>photo</code> (data URI, JPEG, PNG or WebP) and <code>customExercises</code> (custom exercises without a catalog slug).</p>
 
-<h2>Übung</h2>
+<h2>Exercise</h2>
 <div class="table-scroll"><table>
-<tr><th>Feld</th><th>Regel</th></tr>
-<tr><td><code>exercise</code></td><td>Pflicht. Slug aus dem Katalog der App, etwa <code>bench-press</code>, oder ein Name. Unbekannte Namen legt KALYDON als eigene Übung an und markiert sie in der Vorschau.</td></tr>
-<tr><td><code>sets</code></td><td>Pflicht. Ganze Zahl 1 bis 20 oder eine Liste von 1 bis 20 Sätzen, jeder mit eigener Vorgabe: <code>reps</code> (Pflicht, Zahl oder <code>[min, max]</code>), dazu höchstens eins von <code>percentTM</code> und <code>rpe</code>, und <code>amrap</code>. Ein AMRAP-Satz kann <code>drivesProgression: true</code> tragen, höchstens einer je Übung: Seine Wiederholungen wählen dann die Stufe der Regel <code>amrap</code>. Mit Liste entfallen <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> sowie <code>percentTM</code> und <code>rpe</code> unter <code>load</code>. Körpergewichts-, Zeit- und Distanzübungen nehmen den ersten Satz für alle.</td></tr>
-<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>bei <code>sets</code> als Zahl genau eins davon. Ganze Zahl oder <code>[min, max]</code>. Wiederholungen 1 bis 100, Sekunden 1 bis 3600, Meter 1 bis 10000.</td></tr>
-<tr><td><code>rest</code></td><td>Pause in Sekunden, 0 bis 900, Standard 120</td></tr>
-<tr><td><code>load</code></td><td>optional, genau eins von: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 bis 120, Prozent vom Training Max, nur bei <code>reps</code>), <code>rpe</code> (5 bis 10 in halben Schritten)</td></tr>
-<tr><td><code>progression</code></td><td>optional, siehe unten</td></tr>
-<tr><td><code>amrapLast</code></td><td>optional, <code>true</code>: letzter Satz so viele Wiederholungen wie möglich</td></tr>
-<tr><td><code>tmFrom</code></td><td>optional, Übung wie bei <code>exercise</code>. Prozentangaben rechnen vom Training Max dieser Übung, etwa Sumo-Kreuzheben vom Kreuzheben. Nur zusammen mit <code>percentTM</code>.</td></tr>
-<tr><td><code>superset</code></td><td>optional, Marke bis 8 Zeichen. Gleiche Marke heißt Supersatz.</td></tr>
-<tr><td><code>notes</code></td><td>optional, bis 500 Zeichen</td></tr>
-<tr><td><code>tier</code></td><td>optional, <code>"T1"</code>, <code>"T2"</code> oder <code>"T3"</code>: Rang im Plan wie bei GZCLP. Ohne Angabe zeigt die App keine Marke.</td></tr>
+<tr><th>Field</th><th>Rule</th></tr>
+<tr><td><code>exercise</code></td><td>required. A slug from the app's catalog, such as <code>bench-press</code>, or a name. KALYDON creates unknown names as custom exercises and marks them in the preview.</td></tr>
+<tr><td><code>sets</code></td><td>required. A whole number 1 to 20 or a list of 1 to 20 sets, each with its own target: <code>reps</code> (required, number or <code>[min, max]</code>), at most one of <code>percentTM</code> and <code>rpe</code>, and <code>amrap</code>. One AMRAP set per exercise can carry <code>drivesProgression: true</code>: its reps then choose the tier of the <code>amrap</code> rule. With a list, leave out <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> and <code>percentTM</code> and <code>rpe</code> under <code>load</code>. Bodyweight, time and distance exercises use the first set for all sets.</td></tr>
+<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>with <code>sets</code> as a number, exactly one of them. Whole number or <code>[min, max]</code>. Reps 1 to 100, seconds 1 to 3600, meters 1 to 10000.</td></tr>
+<tr><td><code>rest</code></td><td>rest in seconds, 0 to 900, default 120</td></tr>
+<tr><td><code>load</code></td><td>optional, exactly one of: <code>weight</code> (in <code>unit</code>), <code>percentTM</code> (1 to 120, percent of training max, only with <code>reps</code>), <code>rpe</code> (5 to 10 in half steps)</td></tr>
+<tr><td><code>progression</code></td><td>optional, see below</td></tr>
+<tr><td><code>amrapLast</code></td><td>optional, <code>true</code>: last set as many reps as possible</td></tr>
+<tr><td><code>tmFrom</code></td><td>optional, an exercise as in <code>exercise</code>. Percentages use this exercise's training max, such as sumo deadlift from deadlift. Only together with <code>percentTM</code>.</td></tr>
+<tr><td><code>superset</code></td><td>optional, label up to 8 characters. Same label means superset.</td></tr>
+<tr><td><code>notes</code></td><td>optional, up to 500 characters</td></tr>
+<tr><td><code>tier</code></td><td>optional, <code>"T1"</code>, <code>"T2"</code> or <code>"T3"</code>: rank in the plan as in GZCLP. Without it the app shows no badge.</td></tr>
 </table></div>
 
 <h2>Progression</h2>
-<p><code>progression</code> hat eine Regel <code>rule</code> und deren Parameter. Gewichtsschritte stehen in der Einheit des Plans.</p>
+<p><code>progression</code> has a <code>rule</code> and that rule's parameters. Weight steps are in the plan's unit.</p>
 <div class="table-scroll"><table>
-<tr><th>Regel</th><th>Parameter</th></tr>
-<tr><td><code>linear</code></td><td><code>step</code>: mehr Gewicht nach jedem geschafften Training. Optional <code>ladder</code>, 1 bis 5 Stufen <code>{"sets", "reps"}</code> nach dem Schema der Übung: Ein Fehlversuch führt bei gleichem Gewicht zur nächsten Stufe. Nach der letzten Stufe geht es zurück aufs Schema, mit <code>resetPercent</code> (Prozent des letzten Gewichts) oder <code>resetStep</code> (letztes Gewicht der ersten Stufe plus Schritt). Nur bei <code>sets</code> als Zahl und <code>reps</code> (GZCLP). Ohne <code>ladder</code> optional <code>resetAfter</code>: so viele Fehlversuche in Folge, dann sinkt das Gewicht auf <code>resetPercent</code>, davor bleibt es (Ice Cream Fitness). Oder <code>workPercent</code>: Der Slot nimmt so viel Prozent des Arbeitsgewichts der Übung und steigert nicht selbst, etwa 90 am leichten Tag. Ohne <code>ladder</code> und <code>workPercent</code> optional <code>startStep</code> mit <code>startSessions</code>: Die ersten so vielen geschafften Trainings steigen um <code>startStep</code>, danach um <code>step</code> (Starting Strength).</td></tr>
-<tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: erst Wiederholungen bis <code>upperReps</code>, dann mehr Gewicht</td></tr>
-<tr><td><code>amrap</code></td><td><code>step</code>: Steigerung nach dem letzten Satz mit so vielen Wiederholungen wie möglich. Oder <code>tiers</code>, 1 bis 10 Stufen <code>{"minReps", "step"}</code>: ab <code>minReps</code> Wiederholungen im offenen Satz steigt das Training Max um <code>step</code>, darunter bleibt es (nSuns).</td></tr>
+<tr><th>Rule</th><th>Parameters</th></tr>
+<tr><td><code>linear</code></td><td><code>step</code>: more weight after every completed session. Optional <code>ladder</code>, 1 to 5 stages <code>{"sets", "reps"}</code> after the exercise's scheme: a failed session moves to the next stage at the same weight. After the last stage the exercise returns to its scheme, with <code>resetPercent</code> (percentage of the last weight) or <code>resetStep</code> (last weight of the first stage plus a step). Only with <code>sets</code> as a number and <code>reps</code> (GZCLP). Without <code>ladder</code>, optional <code>resetAfter</code>: after that many misses in a row the weight drops to <code>resetPercent</code>, before that it stays (Ice Cream Fitness). Or <code>workPercent</code>: the slot uses that percentage of the exercise's working weight and does not raise it itself, e.g. 90 on the light day. Without <code>ladder</code> and <code>workPercent</code>, optional <code>startStep</code> with <code>startSessions</code>: the first that many completed sessions rise by <code>startStep</code>, then by <code>step</code> (Starting Strength).</td></tr>
+<tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: reps first up to <code>upperReps</code>, then more weight</td></tr>
+<tr><td><code>amrap</code></td><td><code>step</code>: increase based on the last set taken to as many reps as possible. Or <code>tiers</code>, 1 to 10 tiers <code>{"minReps", "step"}</code>: from <code>minReps</code> reps in the open set the training max rises by <code>step</code>, below that it stays (nSuns).</td></tr>
 <tr><td><code>rpe</code></td><td><code>targetRpe</code>, <code>tolerance</code></td></tr>
 <tr><td><code>rir</code></td><td><code>targetRir</code>, <code>tolerance</code></td></tr>
-<tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> oder <code>weight</code>), nur bei <code>reps</code></td></tr>
-<tr><td><code>cycle</code></td><td><code>cycleSteps</code>, <code>cycleReps</code>: je Zykluswoche ein Wert</td></tr>
+<tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> or <code>weight</code>), only with <code>reps</code></td></tr>
+<tr><td><code>cycle</code></td><td><code>cycleSteps</code>, <code>cycleReps</code>: one value per cycle week</td></tr>
 <tr><td><code>time</code></td><td><code>stepSeconds</code>, <code>maxSeconds</code></td></tr>
 <tr><td><code>distance</code></td><td><code>stepDistance</code>, <code>maxDistance</code></td></tr>
-<tr><td><code>none</code></td><td>keine Steigerung</td></tr>
+<tr><td><code>none</code></td><td>no increase</td></tr>
 </table></div>
 
-<h2>Woche</h2>
-<p>Jede Woche hat <code>days</code> mit 1 bis 7 Einträgen: ein Workout-Schlüssel oder <code>null</code> für einen Ruhetag. <code>"deload": true</code> markiert eine Entlastungswoche.</p>
+<h2>Week</h2>
+<p>Each week has <code>days</code> with 1 to 7 entries: a workout key or <code>null</code> for a rest day. <code>"deload": true</code> marks a deload week.</p>
 
-<h2>Wie KALYDON prüft</h2>
+<h2>How KALYDON checks</h2>
 <ul>
-<li>Text bis 2 MB. Steht etwas vor oder nach dem JSON, nimmt KALYDON den ersten Codeblock oder den Abschnitt von der ersten <code>{</code> bis zur letzten <code>}</code>.</li>
-<li>Unbekannte Felder sind Fehler, keine stillen Auslassungen. Sonst fiele nicht auf, dass etwa <code>"weight_kg"</code> statt <code>"load"</code> steht.</li>
-<li>Querprüfungen: Jeder Schlüssel in <code>days</code> steht unter <code>workouts</code>, jedes Workout kommt in mindestens einer Woche vor, der Plan hat mindestens einen Trainingstag.</li>
-<li>Fehler kommen gesammelt mit Pfad, zum Beispiel <code>workouts.upper.exercises[2].sets: muss eine ganze Zahl von 1 bis 20 sein (gefunden: "4-5")</code>. „Fehler kopieren“ gibt sie samt kurzer Bitte an die KI zurück.</li>
+<li>Text up to 2 MB. If there is text before or after the JSON, KALYDON takes the first code block, or everything from the first <code>{</code> to the last <code>}</code>.</li>
+<li>Unknown fields are errors, not silently dropped. Otherwise nobody would notice <code>"weight_kg"</code> written instead of <code>"load"</code>.</li>
+<li>Cross-checks: every key in <code>days</code> exists under <code>workouts</code>, every workout appears in at least one week, and the plan has at least one training day.</li>
+<li>Errors are collected with their path, for example <code>workouts.upper.exercises[2].sets: must be a whole number from 1 to 20 (found: "4-5")</code>. "Copy errors" hands them back to the AI with a short request.</li>
 </ul>
 
-<h2>Beispiel</h2>
+<h2>Example</h2>
 <pre><code>{
   &quot;format&quot;: &quot;kalydon-plan&quot;,
   &quot;version&quot;: 1,
-  &quot;name&quot;: &quot;Ganzkörper A/B&quot;,
+  &quot;name&quot;: &quot;Full body A/B&quot;,
   &quot;level&quot;: &quot;beginner&quot;,
   &quot;unit&quot;: &quot;kg&quot;,
   &quot;workouts&quot;: {
     &quot;a&quot;: {
-      &quot;name&quot;: &quot;Ganzkörper A&quot;,
+      &quot;name&quot;: &quot;Full body A&quot;,
       &quot;exercises&quot;: [
         {
           &quot;exercise&quot;: &quot;squat&quot;,
@@ -138,7 +138,7 @@
       ]
     },
     &quot;b&quot;: {
-      &quot;name&quot;: &quot;Ganzkörper B&quot;,
+      &quot;name&quot;: &quot;Full body B&quot;,
       &quot;exercises&quot;: [
         {
           &quot;exercise&quot;: &quot;deadlift&quot;,

@@ -20,7 +20,7 @@ export const content = {
     'nav.data': 'Deine Daten',
     'nav.faq': 'Fragen',
     'nav.help': 'Hilfe',
-    'nav.helpHref': 'hilfe/',
+    'nav.helpHref': 'de/help/',
     'nav.install': 'Installieren',
     'nav.menuLabel': 'Menü',
     'nav.themeLabel': 'Dunkles Design',
@@ -49,7 +49,7 @@ export const content = {
     'training.item3': 'Im Supersatz wechselt die App von selbst zwischen den Übungen.',
     'training.item4': 'Einen Rekord erkennt sie, sobald du den Satz bestätigst.',
     'training.link': 'So läuft ein Training ab',
-    'training.linkHref': 'hilfe/training/',
+    'training.linkHref': 'de/help/workouts/',
     'training.shotAlt':
       'Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer',
 
@@ -63,7 +63,7 @@ export const content = {
     'demo.perSide': 'Pro Seite: {plates}',
     'demo.barOnly': 'Nur die Stange',
     'demo.link': 'Eigene Scheiben einstellen',
-    'demo.linkHref': 'hilfe/scheibenrechner/',
+    'demo.linkHref': 'de/help/plate-calculator/',
 
     'prog.title': 'Und wenn es mal nicht klappt?',
     'prog.lead':
@@ -75,7 +75,7 @@ export const content = {
     'prog.fail': 'Nicht geschafft',
     'prog.reset': 'Von vorn',
     'prog.link': 'Alle Steigerungsregeln erklärt',
-    'prog.linkHref': 'hilfe/progression/',
+    'prog.linkHref': 'de/help/progression/',
     'prog.event.start': 'Du startest mit {weight} und {scheme}.',
     'prog.event.increase': 'Geschafft, {step} mehr. Nächstes Mal {weight}.',
     'prog.event.step': 'Das Gewicht bleibt bei {weight}. Weiter mit {scheme}.',
@@ -102,7 +102,7 @@ export const content = {
     'plans.days6': '6 Tage pro Woche',
     'plans.more': 'Auch dabei: GZCLP, nSuns, Ice Cream Fitness, zwei PPL-Pläne und der Dumbbell Stopgap.',
     'plans.link': 'Alle Pläne im Vergleich',
-    'plans.linkHref': 'hilfe/plaene/',
+    'plans.linkHref': 'de/help/plans/',
     'plans.aiTitle': 'Plan von deiner KI',
     'plans.aiText':
       'KALYDON schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.',
@@ -115,7 +115,7 @@ export const content = {
     'analysis.muscles':
       'Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.',
     'analysis.link': 'So liest du die Statistik',
-    'analysis.linkHref': 'hilfe/statistik/',
+    'analysis.linkHref': 'de/help/statistics/',
     'analysis.statsAlt': 'Statistik zur Kniebeuge: geschätztes Maximum als Verlauf über drei Monate',
     'analysis.musclesAlt': 'Sätze pro Muskelgruppe in dieser Woche und das Verhältnis Drücken zu Ziehen',
     'analysis.note': 'Alle App-Bilder zeigen Beispieldaten.',
@@ -139,7 +139,7 @@ export const content = {
     'data.backupText':
       'Ist die Android-Sicherung eingeschaltet, liegt eine Kopie in deinem Google-Konto. Wir sehen sie nicht.',
     'data.moveLink': 'Trainings aus einer anderen App übernehmen',
-    'data.moveHref': 'hilfe/import-export/',
+    'data.moveHref': 'de/help/import-export/',
     'data.privacyLink': 'Datenschutzerklärung lesen',
 
     'faq.title': 'Häufige Fragen',
@@ -164,9 +164,9 @@ export const content = {
     'download.lead': 'Installiere KALYDON, wähl einen Plan und leg los.',
 
     'footer.privacy': 'Datenschutzerklärung',
-    'footer.privacyHref': 'datenschutz/',
+    'footer.privacyHref': 'de/privacy/',
     'footer.plan': 'Plan-Format',
-    'footer.planHref': 'plan/',
+    'footer.planHref': 'de/plan/',
     'footer.help': 'Hilfe',
     'footer.repo': 'Quellcode der Website',
     'footer.note': 'Diese Seite setzt keine Cookies und lädt kein Tracking.',
@@ -185,7 +185,7 @@ export const content = {
     'nav.data': 'Your data',
     'nav.faq': 'Questions',
     'nav.help': 'Help',
-    'nav.helpHref': 'en/help/',
+    'nav.helpHref': 'help/',
     'nav.install': 'Install',
     'nav.menuLabel': 'Menu',
     'nav.themeLabel': 'Dark theme',
@@ -213,7 +213,7 @@ export const content = {
     'training.item3': 'In a superset, the app switches between the exercises for you.',
     'training.item4': 'It spots a record as soon as you confirm the set.',
     'training.link': 'How a workout works',
-    'training.linkHref': 'en/help/workouts/',
+    'training.linkHref': 'help/workouts/',
     'training.shotAlt':
       'Workout in progress: bench press with four sets, two of them done, and the rest timer below',
 
@@ -227,7 +227,7 @@ export const content = {
     'demo.perSide': 'Per side: {plates}',
     'demo.barOnly': 'Just the bar',
     'demo.link': 'Set up your own plates',
-    'demo.linkHref': 'en/help/plate-calculator/',
+    'demo.linkHref': 'help/plate-calculator/',
 
     'prog.title': 'And when you miss a lift?',
     'prog.lead':
@@ -239,7 +239,7 @@ export const content = {
     'prog.fail': 'Missed it',
     'prog.reset': 'Start over',
     'prog.link': 'All progression rules explained',
-    'prog.linkHref': 'en/help/progression/',
+    'prog.linkHref': 'help/progression/',
     'prog.event.start': 'You start with {weight} and {scheme}.',
     'prog.event.increase': 'Done, {step} more. Next time {weight}.',
     'prog.event.step': 'The weight stays at {weight}. Continue with {scheme}.',
@@ -266,7 +266,7 @@ export const content = {
     'plans.days6': '6 days a week',
     'plans.more': 'Also included: GZCLP, nSuns, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.',
     'plans.link': 'Compare all plans',
-    'plans.linkHref': 'en/help/plans/',
+    'plans.linkHref': 'help/plans/',
     'plans.aiTitle': 'A plan from your AI',
     'plans.aiText':
       'KALYDON writes a prompt for an AI assistant. You paste the answer back into the app.',
@@ -279,7 +279,7 @@ export const content = {
     'analysis.muscles':
       'The app counts your sets per muscle and compares how much you push and pull.',
     'analysis.link': 'How to read your statistics',
-    'analysis.linkHref': 'en/help/statistics/',
+    'analysis.linkHref': 'help/statistics/',
     'analysis.statsAlt': 'Statistics for the squat: estimated max as a three-month chart',
     'analysis.musclesAlt': 'Sets per muscle group this week and the ratio of push to pull',
     'analysis.note': 'All app images show sample data.',
@@ -303,7 +303,7 @@ export const content = {
     'data.backupText':
       'If Android backup is on, a copy is kept in your Google account. We cannot see it.',
     'data.moveLink': 'Bring your workouts from another app',
-    'data.moveHref': 'en/help/import-export/',
+    'data.moveHref': 'help/import-export/',
     'data.privacyLink': 'Read the privacy policy',
 
     'faq.title': 'Common questions',
@@ -328,9 +328,9 @@ export const content = {
     'download.lead': 'Install KALYDON, pick a plan and start.',
 
     'footer.privacy': 'Privacy policy',
-    'footer.privacyHref': 'datenschutz/en/',
+    'footer.privacyHref': 'privacy/',
     'footer.plan': 'Plan format',
-    'footer.planHref': 'plan/en/',
+    'footer.planHref': 'plan/',
     'footer.help': 'Help',
     'footer.repo': 'Website source code',
     'footer.note': 'This page sets no cookies and loads no tracking.',

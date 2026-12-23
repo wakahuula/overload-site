@@ -32,7 +32,7 @@ If every set has its own target, "sets" is a list (1–20) instead of a number. 
 
 There are no other fields. KALYDON rejects unknown fields.
 
-Full description and JSON Schema: https://wakahuula.github.io/overload-site/plan/en/
+Full description and JSON Schema: https://kalydon.app/plan/
 
 ## Exercises (509)
 

@@ -1,6 +1,6 @@
 /**
  * Null-Abhängigkeiten-Static-Server nur für die lokale Prüfung.
- * GitHub Pages liefert die Dateien produktiv aus; das hier ist kein Build.
+ * Cloudflare liefert die Dateien produktiv aus; das hier ist kein Build.
  *
  *   node tools/serve.mjs        # http://localhost:4173/
  */

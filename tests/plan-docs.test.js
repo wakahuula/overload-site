@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const read = (path) => readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), 'utf8');
 
 const schema = JSON.parse(read('plan/v1.schema.json'));
-const pages = { de: read('plan/index.html'), en: read('plan/en/index.html') };
+const pages = { de: read('de/plan/index.html'), en: read('plan/index.html') };
 
 /** Das Beispiel steht HTML-escaped im einzigen <pre>-Block der Seite. */
 function example(html) {
@@ -22,7 +22,7 @@ function example(html) {
 }
 
 test('das Schema traegt die Adresse, unter der die Seite es ausliefert', () => {
-  assert.equal(schema.$id, 'https://wakahuula.github.io/overload-site/plan/v1.schema.json');
+  assert.equal(schema.$id, 'https://kalydon.app/plan/v1.schema.json');
   assert.equal(schema.properties.format.const, 'kalydon-plan');
   assert.equal(schema.properties.version.const, 1);
 });
@@ -48,7 +48,7 @@ for (const [lang, html] of Object.entries(pages)) {
   test(`${lang}: verlinkt Schema und andere Sprache, deklariert die Sprache`, () => {
     assert.match(html, new RegExp(`<html lang="${lang}">`));
     assert.match(html, /v1\.schema\.json/);
-    assert.match(html, lang === 'de' ? /href="en\/"/ : /href="\.\.\/"/);
+    assert.match(html, lang === 'de' ? /href="\.\.\/\.\.\/plan\/"/ : /href="\.\.\/de\/plan\/"/);
   });
 
   test(`${lang}: nennt jede Progressionsregel des Schemas`, () => {

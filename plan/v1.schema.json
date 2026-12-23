@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://wakahuula.github.io/overload-site/plan/v1.schema.json",
+  "$id": "https://kalydon.app/plan/v1.schema.json",
   "$comment": "Master copy: KALYDON app repo, src/shared/plan/v1.schema.json, checked against the app's own validation by src/shared/plan/__tests__/schema.test.ts. overload-site serves an identical copy.",
   "title": "kalydon-plan v1",
   "description": "A training plan for the KALYDON app. KALYDON checks the same rules itself; it also rejects unknown fields, unknown workout keys in weeks, unused workouts, plans without a single training day, \"percentTM\" or rule \"percentage\" on exercises without \"reps\", and more than 52 weeks in total (weeks × repeat). Files and pasted text may be at most 2 MB.",

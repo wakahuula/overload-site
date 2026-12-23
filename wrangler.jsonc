@@ -1,0 +1,13 @@
+// Website auf Cloudflare Workers, nur statische Dateien. Cloudflare liefert bei jedem Merge auf main
+// das Repo aus, ohne Build. `name` ist der Projektname bei Cloudflare. Was nicht auf die Website
+// gehört, steht in `.assetsignore`.
+{
+  "name": "kalydon-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  // DNS-Einträge und Zertifikate für die Domains legt Cloudflare beim Deploy selbst an.
+  "routes": [
+    { "pattern": "kalydon.app", "custom_domain": true },
+    { "pattern": "www.kalydon.app", "custom_domain": true }
+  ]
+}
