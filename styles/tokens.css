@@ -107,6 +107,46 @@
   white-space: nowrap;
 }
 
+/* Oben auf jeder Seite steht das App-Icon neben dem Namen, wie auf dem Vorschaubild `og.jpg`. */
+:is(.nav, .doc-top) .logo {
+  --icon: 44px;
+  position: relative;
+  flex: none;
+  box-sizing: content-box;
+  padding-left: calc(var(--icon) + 12px);
+}
+
+:is(.nav, .doc-top) .logo::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: var(--icon);
+  height: var(--icon);
+  border-radius: 22%;
+  background: url('../images/app-icon.svg') center / cover;
+  transform: translateY(-50%);
+}
+
+/* Auf dem Handy brauchen die Tasten rechts den Platz, auf sehr schmalen fällt das Icon weg. */
+@media (max-width: 560px) {
+  .nav .logo {
+    --icon: 36px;
+    --width: 100px;
+    padding-left: calc(var(--icon) + 8px);
+  }
+}
+
+@media (max-width: 345px) {
+  .nav .logo {
+    padding-left: 0;
+  }
+
+  .nav .logo::before {
+    display: none;
+  }
+}
+
 .logo::after {
   content: '';
   display: block;
