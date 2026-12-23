@@ -26,20 +26,15 @@ export const content = {
     'nav.themeLabel': 'Dunkles Design',
     'nav.langLabel': 'Sprache',
 
-    'hero.title1': 'Mehr Gewicht.',
-    'hero.title2': 'Jede Woche.',
+    'hero.title1': 'Stärker,',
+    'hero.title2': 'Stück für Stück.',
     'hero.lead':
       'KALYDON ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
     'hero.cta': 'Bei Google Play installieren',
-    'hero.note': 'Kostenlos für Android, ohne Konto und ohne Werbung.',
+    'hero.web': 'Im Browser öffnen',
+    'hero.note': 'Kostenlos für Android und im Browser, ohne Konto und ohne Werbung.',
     'hero.shotAlt':
       'Startseite der App: nächstes Training Unterkörper Volumen, Woche 5 von 12, mit sechs Übungen',
-
-    'principle.title': 'Jedes Mal ein bisschen mehr',
-    'principle.lead':
-      'Das heißt Progressive Overload. Die App macht daraus eine Regel und gibt dir für jede Einheit das Gewicht vor.',
-    'principle.empty': 'Leere Stange',
-    'principle.loaded': '{plate} mehr pro Seite',
 
     'training.title': 'Dein nächster Satz steht schon da',
     'training.lead':
@@ -48,29 +43,33 @@ export const content = {
     'training.item2': 'Der Pausentimer meldet sich auch, wenn die App im Hintergrund ist.',
     'training.item3': 'Im Supersatz wechselt die App von selbst zwischen den Übungen.',
     'training.item4': 'Einen Rekord erkennt sie, sobald du den Satz bestätigst.',
+    'training.plates': 'Neben dem Gewicht stehen die Scheiben pro Seite.',
+    'training.platesHref': 'de/help/plate-calculator/',
     'training.link': 'So läuft ein Training ab',
     'training.linkHref': 'de/help/workouts/',
     'training.shotAlt':
       'Laufendes Training: Bankdrücken mit vier Sätzen, zwei davon erledigt, darunter der Pausentimer',
 
-    'demo.title': 'Welche Scheiben müssen drauf?',
-    'demo.lead':
-      'Beim Training zeigt dir die App die Scheiben pro Seite, in den Farben des IPF-Codes. Probier es aus.',
-    'demo.unitLabel': 'Einheit',
-    'demo.minus': 'Gewicht verringern',
-    'demo.plus': 'Gewicht erhöhen',
-    'demo.weightLabel': 'Gewicht auf der Stange',
     'demo.perSide': 'Pro Seite: {plates}',
     'demo.barOnly': 'Nur die Stange',
-    'demo.link': 'Eigene Scheiben einstellen',
-    'demo.linkHref': 'de/help/plate-calculator/',
 
-    'prog.title': 'Und wenn es mal nicht klappt?',
+    'prog.title1': 'Jedes Mal ein bisschen mehr.',
+    'prog.title2': 'Und wenn es mal nicht klappt?',
     'prog.lead':
-      'Dann greift die Regel deines Plans. Hier siehst du die Hauptübung von GZCLP am Beispiel Bankdrücken.',
-    'prog.exercise': 'Bankdrücken',
-    'prog.session': 'Einheit {n}',
-    'prog.ladder': 'Stufen: Sätze mal Wiederholungen',
+      'Nach jedem geschafften Bankdrücken legen diese vier Pläne 2,5 kg drauf. Schaffst du es nicht, reagiert jeder anders.',
+    'prog.planLabel': 'Plan',
+    'prog.sessions': 'Einheiten',
+    'prog.rule.foundation':
+      '4×5+ heißt vier Sätze mit fünf Wiederholungen, im letzten so viele wie möglich. Zwei Fehlversuche in Folge nehmen 7,5 % vom Gewicht.',
+    'prog.rule.gzclp':
+      'Nach einem Fehlversuch bleibt das Gewicht, und du machst mehr Sätze mit weniger Wiederholungen: erst 5×3+, dann 6×2+, dann 10×1+. Klappt auch 10×1+ nicht, geht es mit 10 % weniger zurück zu 5×3+.',
+    'prog.rule.icf':
+      '5×5 heißt fünf Sätze mit fünf Wiederholungen. Zwei Fehlversuche in Folge nehmen 10 % vom Gewicht.',
+    'prog.rule.ppl':
+      '5×5+ heißt fünf Sätze mit fünf Wiederholungen, im letzten so viele wie möglich. Erst drei Fehlversuche in Folge nehmen 10 % vom Gewicht.',
+    'prog.point.made': 'Einheit {n}: {weight}, {scheme}, geschafft',
+    'prog.point.missed': 'Einheit {n}: {weight}, {scheme}, nicht geschafft',
+    'prog.point.next': 'Einheit {n}: {weight}, {scheme}, als Nächstes',
     'prog.success': 'Geschafft',
     'prog.fail': 'Nicht geschafft',
     'prog.reset': 'Von vorn',
@@ -79,27 +78,32 @@ export const content = {
     'prog.event.start': 'Du startest mit {weight} und {scheme}.',
     'prog.event.increase': 'Geschafft, {step} mehr. Nächstes Mal {weight}.',
     'prog.event.step': 'Das Gewicht bleibt bei {weight}. Weiter mit {scheme}.',
-    'prog.event.reset': 'Rund zehn Prozent runter auf {weight} und zurück zu {scheme}.',
+    'prog.event.hold':
+      'Das Gewicht bleibt. Schaffst du es wieder nicht, geht es um {percent} % runter.',
+    'prog.event.holdMore':
+      'Das Gewicht bleibt. Nach {left} weiteren Fehlversuchen in Folge geht es um {percent} % runter.',
+    'prog.event.reset': 'Wieder nicht geschafft: {percent} % weniger, abgerundet auf {weight}.',
+    'prog.event.resetLadder':
+      'Wieder nicht geschafft: {percent} % weniger, gerundet {weight}, und zurück zu {scheme}.',
+    'prog.fact1':
+      'Nach dem Training siehst du, in welchem Satz wie viele Wiederholungen gefehlt haben.',
+    'prog.fact2': 'Lässt du eine Übung aus, zählt das nicht als Fehlversuch.',
+    'prog.fact3':
+      'GZCLP zählt die Wiederholungen aller Sätze zusammen. Ein starker letzter Satz gleicht einen schwachen aus.',
+    'prog.fact4':
+      'Hat dein Plan keine Regel für Fehlversuche, entscheidest du selbst, ob du das Gewicht hältst oder senkst.',
 
     'plans.title': 'Nimm einen fertigen Plan oder bau deinen eigenen',
     'plans.lead':
       'Neun Pläne sind von KALYDON, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.',
     'plans.name1': 'Kalydon Fundament',
     'plans.name2': 'Kalydon Aufbau',
-    'plans.name3': 'Kalydon Gezeiten',
     'plans.name4': 'Kalydon Gipfel',
-    'plans.name5': 'Kalydon Schichtwerk',
-    'plans.name6': 'Kalydon Sechsertakt',
     'plans.name7': 'Kalydon Heimspiel',
-    'plans.name8': 'Kalydon Hantelpaar',
-    'plans.name9': 'Kalydon Zwischenstopp',
     'plans.home7': 'Ohne Geräte, 3 Tage pro Woche',
-    'plans.home8': 'Kurzhanteln und Bank, 3 Tage',
-    'plans.home9': 'Kleines Hotelgym, 2 Tage',
-    'plans.days3': '3 Tage pro Woche',
-    'plans.days4': '4 Tage pro Woche',
-    'plans.days5': '5 Tage pro Woche',
-    'plans.days6': '6 Tage pro Woche',
+    'plans.level1': 'Einsteiger, 3 Tage pro Woche',
+    'plans.level2': 'Einsteiger bis Mittel, 4 Tage pro Woche',
+    'plans.level4': 'Fortgeschritten, 4 Tage pro Woche',
     'plans.more': 'Auch dabei: GZCLP, nSuns, Ice Cream Fitness, zwei PPL-Pläne und der Dumbbell Stopgap.',
     'plans.link': 'Alle Pläne im Vergleich',
     'plans.linkHref': 'de/help/plans/',
@@ -147,9 +151,11 @@ export const content = {
     'faq.a1':
       'Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.',
     'faq.q2': 'Gibt es KALYDON für das iPhone?',
-    'faq.a2': 'Zurzeit nicht. KALYDON gibt es für Android.',
+    'faq.a2':
+      'Zurzeit nicht. Du kannst KALYDON aber im Browser öffnen. Trainings, die du dort einträgst, sind nur in diesem Browser gespeichert.',
     'faq.q3': 'Brauche ich im Studio Internet?',
-    'faq.a3': 'Nein. Training, Statistik und Export laufen offline.',
+    'faq.a3':
+      'Nein. In der Android-App laufen Training, Statistik und Export offline. Die Webapp braucht zum Öffnen Internet.',
     'faq.q4': 'Kann ich in Pfund trainieren?',
     'faq.a4':
       'Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.',
@@ -168,6 +174,7 @@ export const content = {
     'footer.plan': 'Plan-Format',
     'footer.planHref': 'de/plan/',
     'footer.help': 'Hilfe',
+    'footer.web': 'Webapp',
     'footer.note': 'Diese Seite setzt keine Cookies und lädt kein Tracking.',
     'footer.trademark': 'Google Play ist eine Marke von Google LLC.',
   },
@@ -190,20 +197,15 @@ export const content = {
     'nav.themeLabel': 'Dark theme',
     'nav.langLabel': 'Language',
 
-    'hero.title1': 'More weight.',
-    'hero.title2': 'Every week.',
+    'hero.title1': 'Stronger,',
+    'hero.title2': 'step by step.',
     'hero.lead':
       'KALYDON is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
     'hero.cta': 'Get it on Google Play',
-    'hero.note': 'Free for Android, with no account and no ads.',
+    'hero.web': 'Open in browser',
+    'hero.note': 'Free for Android and in the browser, with no account and no ads.',
     'hero.shotAlt':
       'Home screen of the app: the next lower body workout, week 5 of 12, with six exercises',
-
-    'principle.title': 'A little more each time',
-    'principle.lead':
-      'That is progressive overload. The app turns it into a rule and gives you the weight for every session.',
-    'principle.empty': 'Empty bar',
-    'principle.loaded': '{plate} more per side',
 
     'training.title': 'Your next set is already filled in',
     'training.lead': 'Weight and reps are in place. One tap confirms the set, then your rest starts.',
@@ -211,58 +213,64 @@ export const content = {
     'training.item2': 'The rest timer notifies you even when the app is in the background.',
     'training.item3': 'In a superset, the app switches between the exercises for you.',
     'training.item4': 'It spots a record as soon as you confirm the set.',
+    'training.plates': 'The plates for each side are next to the weight.',
+    'training.platesHref': 'help/plate-calculator/',
     'training.link': 'How a workout works',
     'training.linkHref': 'help/workouts/',
     'training.shotAlt':
       'Workout in progress: bench press with four sets, two of them done, and the rest timer below',
 
-    'demo.title': 'Which plates do you need?',
-    'demo.lead':
-      'During training the app shows the plates per side, in the colours of the IPF code. Try it.',
-    'demo.unitLabel': 'Unit',
-    'demo.minus': 'Decrease weight',
-    'demo.plus': 'Increase weight',
-    'demo.weightLabel': 'Weight on the bar',
     'demo.perSide': 'Per side: {plates}',
     'demo.barOnly': 'Just the bar',
-    'demo.link': 'Set up your own plates',
-    'demo.linkHref': 'help/plate-calculator/',
 
-    'prog.title': 'And when you miss a lift?',
+    'prog.title1': 'A little more each time.',
+    'prog.title2': 'And when you miss a lift?',
     'prog.lead':
-      'Then the rule of your plan applies. This is the main lift of GZCLP, with the bench press as the example.',
-    'prog.exercise': 'Bench press',
-    'prog.session': 'Session {n}',
-    'prog.ladder': 'Stages: sets times reps',
+      'After every successful bench press session, these four plans add 2.5 kg. When you miss, each one reacts differently.',
+    'prog.planLabel': 'Plan',
+    'prog.sessions': 'Sessions',
+    'prog.rule.foundation':
+      '4×5+ means four sets of five reps, with as many as you can in the last one. Two misses in a row take 7.5% off the weight.',
+    'prog.rule.gzclp':
+      'After a miss you keep the weight and do more sets of fewer reps: first 5×3+, then 6×2+, then 10×1+. If you miss 10×1+ too, you go back to 5×3+ with 10% less.',
+    'prog.rule.icf':
+      '5×5 means five sets of five reps. Two misses in a row take 10% off the weight.',
+    'prog.rule.ppl':
+      '5×5+ means five sets of five reps, with as many as you can in the last one. It takes three misses in a row to lose 10% of the weight.',
+    'prog.point.made': 'Session {n}: {weight}, {scheme}, made',
+    'prog.point.missed': 'Session {n}: {weight}, {scheme}, missed',
+    'prog.point.next': 'Session {n}: {weight}, {scheme}, up next',
     'prog.success': 'Made it',
     'prog.fail': 'Missed it',
     'prog.reset': 'Start over',
     'prog.link': 'All progression rules explained',
     'prog.linkHref': 'help/progression/',
     'prog.event.start': 'You start with {weight} and {scheme}.',
-    'prog.event.increase': 'Done, {step} more. Next time {weight}.',
+    'prog.event.increase': 'Made it, {step} more. Next time {weight}.',
     'prog.event.step': 'The weight stays at {weight}. Continue with {scheme}.',
-    'prog.event.reset': 'About ten percent off, down to {weight} and back to {scheme}.',
+    'prog.event.hold': 'The weight stays. Miss it again and it drops by {percent}%.',
+    'prog.event.holdMore':
+      'The weight stays. After {left} more misses in a row it drops by {percent}%.',
+    'prog.event.reset': 'Missed again: {percent}% less, rounded down to {weight}.',
+    'prog.event.resetLadder':
+      'Missed again: {percent}% less, rounded to {weight}, and back to {scheme}.',
+    'prog.fact1': 'After the workout you see which set fell short and by how many reps.',
+    'prog.fact2': 'Skipping an exercise does not count as a miss.',
+    'prog.fact3': 'GZCLP adds up the reps of all sets. A strong last set makes up for a weak one.',
+    'prog.fact4':
+      'If your plan has no rule for misses, you decide whether to keep the weight or go lighter.',
 
     'plans.title': 'Pick a ready-made plan or build your own',
     'plans.lead':
       'Nine plans are by KALYDON, and three of them need no barbell. In the builder you set exercises, supersets and deload weeks yourself.',
     'plans.name1': 'Kalydon Foundation',
     'plans.name2': 'Kalydon Build',
-    'plans.name3': 'Kalydon Tides',
     'plans.name4': 'Kalydon Summit',
-    'plans.name5': 'Kalydon Layers',
-    'plans.name6': 'Kalydon Six-Beat',
     'plans.name7': 'Kalydon Home Game',
-    'plans.name8': 'Kalydon Dumbbell Pair',
-    'plans.name9': 'Kalydon Stopover',
     'plans.home7': 'No equipment, 3 days a week',
-    'plans.home8': 'Dumbbells and bench, 3 days',
-    'plans.home9': 'Small hotel gym, 2 days',
-    'plans.days3': '3 days a week',
-    'plans.days4': '4 days a week',
-    'plans.days5': '5 days a week',
-    'plans.days6': '6 days a week',
+    'plans.level1': 'Beginner, 3 days a week',
+    'plans.level2': 'Beginner to intermediate, 4 days a week',
+    'plans.level4': 'Advanced, 4 days a week',
     'plans.more': 'Also included: GZCLP, nSuns, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.',
     'plans.link': 'Compare all plans',
     'plans.linkHref': 'help/plans/',
@@ -310,9 +318,11 @@ export const content = {
     'faq.a1':
       'Yes. Training, plans and export are free. Only extras such as sync or advanced analysis might cost money later.',
     'faq.q2': 'Is there an iPhone version?',
-    'faq.a2': 'Not at the moment. KALYDON is available for Android.',
+    'faq.a2':
+      'Not at the moment, but you can open KALYDON in your browser. Workouts you log there are saved only in that browser.',
     'faq.q3': 'Do I need internet at the gym?',
-    'faq.a3': 'No. Training, statistics and export run offline.',
+    'faq.a3':
+      'No. In the Android app, training, statistics and export run offline. The web app needs internet to open.',
     'faq.q4': 'Can I train in pounds?',
     'faq.a4':
       'Yes. Switch to pounds and the app also works with pound plates. It shows distances in metres or feet.',
@@ -331,6 +341,7 @@ export const content = {
     'footer.plan': 'Plan format',
     'footer.planHref': 'plan/',
     'footer.help': 'Help',
+    'footer.web': 'Web app',
     'footer.note': 'This page sets no cookies and loads no tracking.',
     'footer.trademark': 'Google Play is a trademark of Google LLC.',
   },

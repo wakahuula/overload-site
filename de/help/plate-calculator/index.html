@@ -19,7 +19,9 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="../../../favicon.png" />
     <link rel="stylesheet" href="../../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../../styles/controls.css" />
     <link rel="stylesheet" href="../../../styles/doc.css" />
+    <script type="module">import { initPlateDemo } from '../../../scripts/plate-demo.js'; initPlateDemo();</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KALYDON","item":"https://kalydon.app/de/"},{"@type":"ListItem","position":2,"name":"Hilfe","item":"https://kalydon.app/de/help/"},{"@type":"ListItem","position":3,"name":"Scheibenrechner","item":"https://kalydon.app/de/help/plate-calculator/"}]}</script>
   </head>
   <body>
@@ -32,7 +34,22 @@
 <p>Der Scheibenrechner zeigt, welche Scheiben du pro Seite auflegst. Im Training steht das direkt neben dem Gewicht. Für andere Gewichte öffnest du den Scheibenrechner in den Einstellungen und tippst das Zielgewicht ein.</p>
 <h2>Beispiel: 100 kg</h2>
 <p>Die Stange wiegt 20 kg, also bleiben 80 kg für die Scheiben. Das sind 40 kg pro Seite: eine 25er und eine 15er.</p>
-<p>Auf der <a href="../../#training">Startseite</a> kannst du andere Gewichte ausprobieren.</p>
+<div class="calculator" data-plate-demo hidden>
+<div class="calculator-head">
+<span class="big-num" data-demo-value></span>
+<div class="group" role="group" aria-label="Einheit">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div class="demo-bar" data-demo-bar></div>
+<p data-demo-plates role="status"></p>
+<div class="range-row">
+<button class="icon-btn" type="button" data-demo-minus aria-label="Gewicht verringern"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+<input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Gewicht auf der Stange" />
+<button class="icon-btn" type="button" data-demo-plus aria-label="Gewicht erhöhen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg></button>
+</div>
+</div>
 <h2>Farben</h2>
 <p>Die Farben folgen dem Code des Kraftdreikampf-Verbands IPF.</p>
 <div class="table-scroll"><table>

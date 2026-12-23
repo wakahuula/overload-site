@@ -3,6 +3,7 @@
 > KALYDON is a free Android app for logging strength training. It works out the next weight for every exercise from the progression rule of the training plan.
 
 - Runs on Android 7.0 and later. There is no iPhone version.
+- A web version runs in the browser at https://web.kalydon.app/. It stores workouts only in that browser and needs internet to open.
 - Works offline, without an account, ads or tracking. Training data stays on the device and, if Android backup is on, in the user's Google account.
 - App languages: English and German. Units: kg and lbs.
 - Imports workout history from Strong, Hevy, JEFIT, FitNotes and Boostcamp. Exports CSV and JSON.
@@ -12,6 +13,7 @@
 ## App
 
 - [Home page](https://kalydon.app/)
+- [Web app](https://web.kalydon.app/)
 - [Google Play](https://play.google.com/store/apps/details?id=de.stoupas.overload)
 - [Privacy policy](https://kalydon.app/privacy/)
 

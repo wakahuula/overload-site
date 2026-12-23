@@ -88,7 +88,7 @@ h2 {
 }
 
 h1 {
-  font-size: clamp(48px, 7.4vw, 92px);
+  font-size: clamp(46px, 6.6vw, 84px);
   line-height: 0.98;
   letter-spacing: -0.03em;
 }
@@ -195,8 +195,12 @@ h3 {
 .nav .wrap {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 8px;
   height: var(--nav-h);
+}
+
+.nav-menu {
+  display: contents;
 }
 
 .nav-links {
@@ -219,6 +223,7 @@ h3 {
   color: var(--text);
 }
 
+.nav-prefs,
 .nav-controls {
   display: flex;
   align-items: center;
@@ -227,62 +232,6 @@ h3 {
 
 .nav-controls .btn {
   min-height: 44px;
-}
-
-/* Auswahl in einer Zeile wie `ButtonGroup`: gewählt ist gefüllt und rund. */
-.group {
-  display: inline-flex;
-  gap: 2px;
-}
-
-.group :is(button, a) {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 12px;
-  border: 0;
-  border-radius: var(--r-badge);
-  background: var(--raised);
-  color: var(--text);
-  display: inline-grid;
-  place-items: center;
-  font: 500 15px/1 var(--font-body);
-  text-decoration: none;
-  cursor: pointer;
-  transition: border-radius var(--dur-base) var(--ease-out);
-}
-
-.group :is(button, a):first-child {
-  border-radius: var(--r-hero) var(--r-badge) var(--r-badge) var(--r-hero);
-}
-
-.group :is(button, a):last-child {
-  border-radius: var(--r-badge) var(--r-hero) var(--r-hero) var(--r-badge);
-}
-
-.group [aria-pressed='true'],
-.group [aria-current='true'] {
-  border-radius: var(--r-hero);
-  background: var(--primary);
-  color: var(--on-primary);
-}
-
-.icon-btn {
-  display: inline-grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  flex: none;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: var(--raised);
-  color: var(--text);
-  cursor: pointer;
-}
-
-.icon-btn svg {
-  width: 22px;
-  height: 22px;
 }
 
 .icon-btn[aria-pressed='true'] .icon-moon,
@@ -297,6 +246,7 @@ h3 {
 /* ------------------------------------------------------------- Telefon */
 
 .phone {
+  container-type: inline-size;
   width: min(330px, 100%);
   padding: 8px;
   border-radius: 46px;
@@ -306,9 +256,12 @@ h3 {
     0 30px 60px -24px rgb(13 21 48 / 0.45);
 }
 
+/* Platz der Statusleiste samt Kamera. Die App-Bilder haben den Hintergrund --bg. */
 .phone img {
   width: 100%;
+  padding-top: 9cqw;
   border-radius: 38px;
+  background: radial-gradient(circle closest-side, #000 92%, transparent) 50% 3.5cqw / 5cqw 5cqw no-repeat var(--bg);
 }
 
 /* --------------------------------------------------------------- Hero */
@@ -329,7 +282,7 @@ h3 {
   color: light-dark(var(--primary), var(--tint-info));
 }
 
-/* Scheiben und Form ragen aus der Spalte. */
+/* Figur und Form ragen aus der Spalte. */
 .hero {
   overflow-x: clip;
 }
@@ -338,7 +291,10 @@ h3 {
   max-width: 46ch;
 }
 
-.hero .btn {
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 32px;
 }
 
@@ -360,27 +316,25 @@ h3 {
   fill: var(--container);
 }
 
-/* Die Scheiben liegen vor dem Telefon. */
-.hero-plates {
+@media (min-width: 881px) {
+  .hero h1 span {
+    white-space: nowrap;
+  }
+}
+
+/* Die Figur steht neben dem Telefon und verdeckt nichts von der App. */
+.hero-figure {
   position: absolute;
   z-index: 1;
-  left: -20%;
-  bottom: 1%;
-  width: 76%;
+  right: 330px; /* Breite des Telefons */
+  bottom: 0;
+  width: calc(100% - 330px + 7vw);
+  pointer-events: none;
   max-width: none;
-  animation: hang 900ms var(--ease-out) backwards;
 }
 
 .hero .phone {
   position: relative;
-  margin-right: 5%;
-}
-
-@keyframes hang {
-  from {
-    transform: translateX(-12%) rotate(-28deg);
-    opacity: 0;
-  }
 }
 
 /* ---------------------------------------------------------- Abschnitte */
@@ -394,65 +348,6 @@ h3 {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: clamp(32px, 6vw, 88px);
-}
-
-/* ----------------------------------------------- Hantel beim Scrollen */
-
-.principle {
-  background: var(--container);
-  color: var(--on-container);
-}
-
-.principle .lead {
-  margin-inline: auto;
-  color: var(--on-container-mut);
-}
-
-.js .principle {
-  height: 280vh;
-}
-
-.principle-sticky {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: clamp(8px, 2vh, 24px);
-  padding: 48px 0;
-  text-align: center;
-}
-
-.js .principle-sticky {
-  position: sticky;
-  top: var(--nav-h);
-  height: calc(100svh - var(--nav-h));
-  padding: 0;
-  overflow: hidden;
-}
-
-.bar-frames {
-  display: grid;
-  width: min(820px, 92vw, 96svh);
-}
-
-.bar-frames img {
-  grid-area: 1 / 1;
-  width: 100%;
-  opacity: 0;
-}
-
-.bar-frames img.is-on {
-  opacity: 1;
-}
-
-.load-weight {
-  font: 700 clamp(64px, 11vw, 132px) / 0.95 var(--font-display);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.03em;
-}
-
-.load-caption {
-  color: var(--on-container-mut);
-  font-weight: 500;
 }
 
 /* ---------------------------------------------- Karten und Listengruppen */
@@ -483,156 +378,186 @@ h3 {
   margin-top: 32px;
 }
 
-/* ------------------------------------------------------------- Demos */
+/* --------------------------------------------------------- Steigerung */
 
-/* Ohne JavaScript hätten Demos und Farbschalter keine Wirkung. */
-html:not(.js) :is(.demos, .nav-controls button) {
-  display: none;
+.progress {
+  background: var(--container);
+  color: var(--on-container);
 }
 
-.demos {
-  margin-top: clamp(56px, 7vw, 100px);
+.progress h2 span {
+  display: block;
+}
+
+.progress .lead {
+  color: var(--on-container-mut);
+}
+
+.prog {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 20px clamp(28px, 4vw, 56px);
+  margin-top: 40px;
+  background: var(--bg);
+  color: var(--text);
 }
 
-.demo {
-  display: flex;
-  flex-direction: column;
+.prog-plans,
+.prog-rule {
+  grid-column: 1 / -1;
 }
 
-.demo h2 {
-  font-size: clamp(26px, 2.8vw, 34px);
-  line-height: 1.12;
+.prog-plans {
+  justify-self: start;
 }
 
-.demo .lead {
-  margin-top: 12px;
-  font-size: 17px;
+.prog-plans button {
+  padding-inline: 18px;
 }
 
-.demo-body {
-  display: grid;
-  gap: 20px;
-  margin-top: auto;
-  padding-top: 32px;
+/* Platz für die längste Regel, damit beim Planwechsel nichts springt. */
+.prog-rule {
+  max-width: 75ch;
+  min-height: 3.2em;
+  color: var(--text-dim);
 }
 
-.demo-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
+.track {
+  position: relative;
+  height: 300px;
+  padding: 44px 0 56px;
 }
 
-.big-num {
-  font: 700 clamp(44px, 5vw, 60px) / 1 var(--font-display);
+.track svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.track polyline {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.track ol {
+  position: absolute;
+  inset: 44px 0 56px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.track li {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  margin: 0 0 -10px -10px;
+  border: 4px solid var(--bg);
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+/* Nicht geschafft: ein Kreuz statt des Punkts, damit es nicht an der Farbe hängt. */
+.track .is-missed {
+  width: 26px;
+  height: 26px;
+  margin: 0 0 -13px -13px;
+  background:
+    linear-gradient(45deg, transparent 44%, var(--bg) 44% 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--bg) 44% 56%, transparent 56%),
+    var(--text);
+}
+
+.track .is-next {
+  width: 26px;
+  height: 26px;
+  margin: 0 0 -13px -13px;
+  border: 4px solid var(--primary);
+  background: var(--bg);
+}
+
+.track-weight,
+.track-scheme {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.02em;
   white-space: nowrap;
 }
 
-.demo-bar svg {
-  width: 100%;
+.track-weight {
+  bottom: calc(100% + 6px);
 }
 
-.demo-status {
-  min-height: 3.2em;
-  color: var(--text);
+.is-next .track-weight {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.track-scheme {
+  top: calc(100% + 6px);
+  background: var(--bg);
+  color: var(--mut);
+}
+
+.is-lowered .track-weight {
+  top: calc(100% + 6px);
+  bottom: auto;
+}
+
+.is-lowered .track-weight + .track-scheme {
+  top: calc(100% + 24px);
+}
+
+.prog-next {
+  align-self: center;
+}
+
+.prog-scheme {
+  color: var(--mut);
+  font-size: 0.5em;
+  letter-spacing: 0;
+}
+
+/* Drei Zeilen Platz, damit die Tasten beim Tippen stehen bleiben. */
+.prog-event {
+  min-height: 4.8em;
+  margin-block: 12px 16px;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
-}
-
-.range-row {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.range {
-  flex: 1;
-  min-width: 0;
-  height: 44px;
-  margin: 0;
-  appearance: none;
-  background: none;
-  cursor: pointer;
-}
-
-.range::-webkit-slider-runnable-track {
-  height: 12px;
-  border-radius: 6px;
-  background: linear-gradient(
-    90deg,
-    var(--primary) var(--fill, 0%),
-    var(--raised) var(--fill, 0%)
-  );
-}
-
-.range::-webkit-slider-thumb {
-  appearance: none;
-  width: 8px;
-  height: 36px;
-  margin-top: -12px;
-  border-radius: 4px;
-  background: var(--primary);
-  box-shadow: 0 0 0 5px var(--surface);
-}
-
-.range::-moz-range-track {
-  height: 12px;
-  border-radius: 6px;
-  background: var(--raised);
-}
-
-.range::-moz-range-progress {
-  height: 12px;
-  border-radius: 6px;
-  background: var(--primary);
-}
-
-.range::-moz-range-thumb {
-  width: 8px;
-  height: 36px;
-  border: 0;
-  border-radius: 4px;
-  background: var(--primary);
-  box-shadow: 0 0 0 5px var(--surface);
-}
-
-.ladder {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2px;
-  margin: 0;
-  padding: 0;
-  border-radius: var(--r-hero);
-  list-style: none;
-  overflow: hidden;
-}
-
-.ladder li {
-  padding: 13px 8px;
-  border-radius: var(--r-badge);
-  background: var(--raised);
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  text-align: center;
-  transition: border-radius var(--dur-base) var(--ease-out);
-}
-
-.ladder li[aria-current] {
-  border-radius: var(--r-hero);
-  background: var(--primary);
-  color: var(--on-primary);
 }
 
 .demo-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.btn-quiet {
+  background: none;
+  color: var(--text-dim);
+}
+
+.prog-facts {
+  grid-template-columns: 1fr 1fr;
+  margin: 20px 0 28px;
+}
+
+.prog-facts > li {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Ohne JavaScript bleiben Überschrift, Fakten und der Link zur Hilfe. */
+html:not(.js) :is(.prog, .nav-prefs button) {
+  display: none;
 }
 
 /* -------------------------------------------------------------- Pläne */
@@ -794,28 +719,19 @@ html:not(.js) :is(.demos, .nav-controls button) {
 /* ----------------------------------------------------------- Download */
 
 .download-panel {
-  position: relative;
   display: grid;
-  align-content: center;
-  min-height: 400px;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
   padding: clamp(36px, 6vw, 72px);
   border-radius: 40px;
   background: var(--primary);
   color: var(--on-primary);
-  overflow: hidden;
-}
-
-.download-panel > div {
-  position: relative;
-  max-width: 560px;
 }
 
 .app-icon {
-  display: block;
-  width: 112px;
-  height: 112px;
-  margin-bottom: 28px;
-  border-radius: 25px;
+  width: clamp(200px, 26vw, 320px);
+  border-radius: 22%;
 }
 
 .download-panel .lead {
@@ -823,7 +739,6 @@ html:not(.js) :is(.demos, .nav-controls button) {
 }
 
 .download-panel .btn {
-  margin-top: 28px;
   background: #fff;
   color: #141722;
 }
@@ -832,16 +747,18 @@ html:not(.js) :is(.demos, .nav-controls button) {
   background: #eef2fc;
 }
 
-.download-panel :focus-visible {
-  outline-color: #fff;
+.download-panel .btn-outline {
+  background: none;
+  box-shadow: inset 0 0 0 2px currentColor;
+  color: var(--on-primary);
 }
 
-.download-panel > img {
-  position: absolute;
-  right: -5%;
-  top: 50%;
-  width: min(520px, 50%);
-  translate: 0 -50%;
+.download-panel .btn-outline:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.download-panel :focus-visible {
+  outline-color: #fff;
 }
 
 /* ---------------------------------------------------------- Footer */
@@ -892,18 +809,25 @@ html:not(.js) :is(.demos, .nav-controls button) {
     margin-left: auto;
   }
 
-  .nav-links {
+  .nav-menu {
     position: absolute;
     inset: var(--nav-h) 0 auto;
     display: none;
-    flex-direction: column;
-    padding: 8px 12px 16px;
+    padding: 8px 12px 20px;
     background: var(--bg);
     box-shadow: 0 24px 32px -20px rgb(13 21 48 / 0.35);
   }
 
-  .nav.is-open .nav-links {
-    display: flex;
+  .nav.is-open .nav-menu {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .nav-prefs {
+    padding: 12px 14px 0;
   }
 
   .nav-links a {
@@ -918,7 +842,9 @@ html:not(.js) :is(.demos, .nav-controls button) {
 
   .hero .wrap,
   .split,
-  .demos,
+  .prog,
+  .prog-facts,
+  .download-panel,
   .analysis-panel {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -930,17 +856,18 @@ html:not(.js) :is(.demos, .nav-controls button) {
   }
 
   .hero .phone {
-    width: min(290px, 76vw);
-    margin-right: -14%;
+    width: min(270px, 62%);
+    justify-self: end;
   }
 
   .hero-blob {
     inset: 2% -8% auto auto;
   }
 
-  .hero-plates {
-    left: -10%;
-    width: min(60%, 340px);
+  .hero-figure {
+    right: auto;
+    left: -5%;
+    width: 43%;
   }
 
   .analysis-copy {
@@ -948,21 +875,13 @@ html:not(.js) :is(.demos, .nav-controls button) {
   }
 
   .analysis-phones {
-    height: min(96vw, 560px);
+    height: min(76vw, 560px);
     padding-top: 0;
   }
 
-  .download-panel {
-    align-content: start;
-    padding-bottom: min(64vw, 360px);
-  }
-
-  .download-panel > img {
-    top: auto;
-    right: -8%;
-    bottom: -14%;
-    width: min(76vw, 420px);
-    translate: none;
+  .app-icon {
+    order: -1;
+    width: 112px;
   }
 }
 
@@ -971,16 +890,25 @@ html:not(.js) :is(.demos, .nav-controls button) {
     gap: 12px;
   }
 
-  .nav-controls {
-    gap: 6px;
+  .prog-plans {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
   }
 
-  .nav-controls .btn {
-    display: none;
+  .prog-plans button {
+    padding-inline: 8px;
   }
 
-  .hero .btn,
-  .download-panel .btn {
+  .prog-rule {
+    min-height: 8em;
+  }
+
+  .track {
+    height: 250px;
+  }
+
+  .actions .btn {
     width: 100%;
   }
 
@@ -1015,23 +943,6 @@ html:not(.js) :is(.demos, .nav-controls button) {
   }
 }
 
-@media (max-width: 360px) {
-  .nav .wrap {
-    --pad: 12px;
-    gap: 8px;
-  }
-
-  .nav-controls {
-    gap: 4px;
-  }
-
-  .nav-controls :is(button, .group a) {
-    min-width: 0;
-    width: 40px;
-    padding: 0;
-  }
-}
-
 /* ----------------------------------------------------- Reduced Motion */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1044,15 +955,5 @@ html:not(.js) :is(.demos, .nav-controls button) {
   *::after {
     animation: none !important;
     transition: none !important;
-  }
-
-  .js .principle,
-  .js .principle-sticky {
-    position: static;
-    height: auto;
-  }
-
-  .js .principle-sticky {
-    padding: 72px 0;
   }
 }

@@ -19,7 +19,9 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="../../favicon.png" />
     <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../styles/controls.css" />
     <link rel="stylesheet" href="../../styles/doc.css" />
+    <script type="module">import { initPlateDemo } from '../../scripts/plate-demo.js'; initPlateDemo();</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KALYDON","item":"https://kalydon.app/"},{"@type":"ListItem","position":2,"name":"Help","item":"https://kalydon.app/help/"},{"@type":"ListItem","position":3,"name":"Plate calculator","item":"https://kalydon.app/help/plate-calculator/"}]}</script>
   </head>
   <body>
@@ -32,7 +34,22 @@
 <p>The plate calculator shows which plates to load on each side. During a workout you see them right next to the weight. For other weights, open the plate calculator in the settings and type in the target weight.</p>
 <h2>Example: 100 kg</h2>
 <p>The bar weighs 20 kg, which leaves 80 kg for plates. That is 40 kg per side: one 25 and one 15.</p>
-<p>You can try other weights on the <a href="../../#training">home page</a>.</p>
+<div class="calculator" data-plate-demo hidden>
+<div class="calculator-head">
+<span class="big-num" data-demo-value></span>
+<div class="group" role="group" aria-label="Unit">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div class="demo-bar" data-demo-bar></div>
+<p data-demo-plates role="status"></p>
+<div class="range-row">
+<button class="icon-btn" type="button" data-demo-minus aria-label="Decrease weight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+<input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Weight on the bar" />
+<button class="icon-btn" type="button" data-demo-plus aria-label="Increase weight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg></button>
+</div>
+</div>
 <h2>Colours</h2>
 <p>The colours follow the code of the powerlifting federation IPF.</p>
 <div class="table-scroll"><table>
