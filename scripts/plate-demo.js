@@ -45,6 +45,7 @@ function barbellSvg(platesKg) {
 export function initPlateDemo() {
   const root = document.querySelector('[data-plate-demo]');
   if (!root) return;
+  root.hidden = false;
 
   const range = root.querySelector('[data-demo-range]');
   const valueEl = root.querySelector('[data-demo-value]');

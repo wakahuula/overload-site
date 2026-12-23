@@ -21,8 +21,10 @@ npm test
 - `help/` und `de/help/` erklären die Funktionen der App, eine Seite je Thema. Die Seiten sind von Hand gepflegtes HTML. Ein neues Thema braucht beide Sprachen, einen Eintrag in den beiden Übersichten, in `sitemap.xml` und in `llms.txt`.
 - `sitemap.xml` nennt alle Seiten für Suchmaschinen. Sie wird in der Google Search Console eingereicht. `robots.txt` verweist auf sie.
 - `llms.txt` fasst die App für KI-Assistenten zusammen und verlinkt die englischen Seiten und das Plan-Format.
+- `scripts/progression.js` rechnet die Demo zur Steigerung auf der Startseite. Regeln und Zahlen der vier Pläne stammen aus `programs.ts` und `utils/progression.ts` der App. Ändert sich dort eine Regel, muss sie hier nachgezogen werden.
+- Der Scheibenrechner steht in der Hilfe unter `help/plate-calculator/` und `de/help/plate-calculator/`. `styles/controls.css` enthält die Bedienelemente, die Startseite und Hilfe teilen.
 - `styles/tokens.css` enthält Farben, Schriften, Radien und das Logo. Die Werte stammen aus `src/shared/theme.ts` der App.
-- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. Die Scheiben und die Hantel kommen aus der 3D-Szene der App. `og.jpg` und `og-de.jpg` sind die Vorschaubilder für geteilte Links. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
+- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. `climb.webp` ist die Szene `kalydon-aufbau` aus dem Repo `overload-avatar`, mit 1120 statt 420 Pixeln gerendert. `og.jpg` und `og-de.jpg` sind die Vorschaubilder für geteilte Links. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
 
 ## Adressen, die die App benutzt
 

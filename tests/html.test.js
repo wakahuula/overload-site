@@ -62,6 +62,11 @@ test('jedes App-Bild gibt es in beiden Sprachen und Farbschemata', () => {
   }
 });
 
+test('die Webapp ist oben, in den Fragen, beim Download und im Footer verlinkt', () => {
+  const links = [...html.matchAll(/href="(https:\/\/web\.[^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(links, Array(4).fill('https://web.kalydon.app/'));
+});
+
 test('alle Installieren-Links zeigen auf den Eintrag bei Google Play', () => {
   const links = [...html.matchAll(/href="(https:\/\/play\.google\.com[^"]+)"/g)].map((m) => m[1]);
   assert.ok(links.length >= 3);

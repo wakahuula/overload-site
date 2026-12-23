@@ -199,6 +199,40 @@ a {
   color: var(--on-container);
 }
 
+/* Rechner zum Ausprobieren. Erscheint erst, wenn das Skript läuft. */
+.calculator {
+  display: grid;
+  gap: 16px;
+  margin: 28px 0;
+  padding: clamp(20px, 4vw, 32px);
+  border-radius: var(--r-hero);
+  background: var(--surface);
+}
+
+.calculator[hidden] {
+  display: none;
+}
+
+.calculator-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.calculator .demo-bar svg {
+  display: block;
+  width: 100%;
+}
+
+.calculator p {
+  margin: 0;
+  min-height: 1.6em;
+  color: var(--text);
+  font-weight: 500;
+}
+
 .pager {
   display: flex;
   justify-content: space-between;

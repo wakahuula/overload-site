@@ -1,8 +1,6 @@
-/** Einstieg der Website: Theme, Navigation, App-Bilder und die Demos. */
+/** Einstieg der Website: Theme, Navigation, App-Bilder und die Demo zur Steigerung. */
 
 import { initLangLinks } from './i18n.js';
-import { initBarbell } from './barbell.js';
-import { initPlateDemo } from './plate-demo.js';
 import { initProgressionDemo } from './progression-demo.js';
 
 const THEME_KEY = 'kalydon-theme';
@@ -60,6 +58,4 @@ function initNav() {
 initLangLinks();
 initTheme();
 initNav();
-initBarbell();
-initPlateDemo();
 initProgressionDemo();
