@@ -2,7 +2,7 @@
 
 Die Website zur Android-App KALYDON: https://kalydon.app/
 
-GitHub Pages liefert die Dateien direkt aus dem Repo aus. `CNAME` legt die Domain fest. Es gibt keine Abhängigkeiten. Erzeugt wird nur `de/index.html`, die Datei liegt fertig im Repo.
+Cloudflare Workers liefert die Dateien bei jedem Merge auf `main` direkt aus dem Repo aus. `wrangler.jsonc` legt Projektname und Domains fest. Eine Datei, die nicht auf die Website gehört, kommt in `.assetsignore`. Es gibt keine Abhängigkeiten. Erzeugt wird nur `de/index.html`, die Datei liegt fertig im Repo.
 
 ## Lokal ansehen und testen
 
@@ -33,7 +33,7 @@ Diese Pfade dürfen sich nicht ändern:
 - `plan/exercises.txt`
 - `plan/v1.schema.json`
 
-GitHub leitet die alte Adresse `wakahuula.github.io/overload-site/` hierher weiter. Bisherige App-Versionen benutzen sie noch, deshalb behält dieses Repo seinen Namen.
+App-Versionen bis 1.2.0 benutzen noch die alte Adresse `wakahuula.github.io/overload-site/`. Deshalb bleibt GitHub Pages für dieses Repo eingeschaltet, und das Repo behält seinen Namen.
 
 `datenschutz/`, `datenschutz/en/` und `plan/en/` leiten nur noch weiter. App-Versionen bis 1.2.0 verlinken die Datenschutzerklärung dort, deshalb bleiben die drei Seiten.
 
