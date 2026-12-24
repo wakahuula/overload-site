@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 import { renderDe } from '../tools/build-de.mjs';
 
-const SITE = 'https://kalydon.app/';
+const SITE = 'https://pamegym.app/';
 const root = new URL('../', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), 'utf8').replaceAll('\r\n', '\n');
 

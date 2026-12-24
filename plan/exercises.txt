@@ -1,12 +1,12 @@
-# KALYDON exercise list
+# Páme exercise list
 
-This file is for AI assistants that write training plans for the KALYDON app.
+This file is for AI assistants that write training plans for the Páme app.
 
 Use the value in backticks as "exercise" in the plan. Exercises marked (time) get "seconds", exercises marked (distance) get "meters", all others "reps". Only pick exercises that match the equipment the user has. If an essential exercise is missing, write its name instead.
 
 ## Plan format
 
-Top level: "format" ("kalydon-plan"), "version" (1), "name" (up to 80 characters), "description" (optional, up to 500), "level" (optional: "beginner", "intermediate", "advanced"), "unit" ("kg" or "lbs"), "workouts", "weeks", "repeat" (optional, 1–12).
+Top level: "format" ("pame-plan"), "version" (1), "name" (up to 80 characters), "description" (optional, up to 500), "level" (optional: "beginner", "intermediate", "advanced"), "unit" ("kg" or "lbs"), "workouts", "weeks", "repeat" (optional, 1–12).
 
 "workouts" is an object. Keys from a–z, 0–9, _ and -. Each workout has "name" and "exercises" (1–20 exercises).
 
@@ -30,9 +30,9 @@ If every set has its own target, "sets" is a list (1–20) instead of a number. 
 
 "weeks" is a list of weeks (1–52). Each week has "days" (1–7 entries: a workout key or null for a rest day) and optionally "deload": true. Every workout must appear in at least one week. Total weeks ("weeks" × "repeat") at most 52.
 
-There are no other fields. KALYDON rejects unknown fields.
+There are no other fields. Páme rejects unknown fields.
 
-Full description and JSON Schema: https://kalydon.app/plan/
+Full description and JSON Schema: https://pamegym.app/plan/
 
 ## Exercises (509)
 

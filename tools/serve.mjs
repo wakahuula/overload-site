@@ -59,5 +59,5 @@ createServer((req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Not found');
   }
 }).listen(port, () => {
-  console.log(`KALYDON-Site lokal: http://localhost:${port}/`);
+  console.log(`Páme-Site lokal: http://localhost:${port}/`);
 });

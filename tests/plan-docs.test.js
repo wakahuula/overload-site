@@ -22,15 +22,15 @@ function example(html) {
 }
 
 test('das Schema traegt die Adresse, unter der die Seite es ausliefert', () => {
-  assert.equal(schema.$id, 'https://kalydon.app/plan/v1.schema.json');
-  assert.equal(schema.properties.format.const, 'kalydon-plan');
+  assert.equal(schema.$id, 'https://pamegym.app/plan/v1.schema.json');
+  assert.equal(schema.properties.format.const, 'pame-plan');
   assert.equal(schema.properties.version.const, 1);
 });
 
 for (const [lang, html] of Object.entries(pages)) {
   test(`${lang}: Beispiel ist gueltiges JSON mit Format und nur bekannten Feldern`, () => {
     const plan = example(html);
-    assert.equal(plan.format, 'kalydon-plan');
+    assert.equal(plan.format, 'pame-plan');
     assert.equal(plan.version, 1);
     for (const key of Object.keys(plan)) {
       assert.ok(key in schema.properties, `unbekanntes Feld im Beispiel: ${key}`);

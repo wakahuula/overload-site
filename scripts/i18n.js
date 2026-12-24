@@ -6,7 +6,7 @@
 
 import { content } from './content.js';
 
-const STORAGE_KEY = 'kalydon-lang';
+const STORAGE_KEY = 'pame-lang';
 
 /** Sprache der Seite. */
 export function getLang() {

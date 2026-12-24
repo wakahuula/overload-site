@@ -1,40 +1,40 @@
-# KALYDON
+# Páme
 
-> KALYDON is a free Android app for logging strength training. It works out the next weight for every exercise from the progression rule of the training plan.
+> Páme is a free Android app for logging strength training. It works out the next weight for every exercise from the progression rule of the training plan.
 
 - Runs on Android 7.0 and later. There is no iPhone version.
-- A web version runs in the browser at https://web.kalydon.app/. It stores workouts only in that browser and needs internet to open.
+- A web version runs in the browser at https://web.pamegym.app/. It stores workouts only in that browser and needs internet to open.
 - Works offline, without an account, ads or tracking. Training data stays on the device and, if Android backup is on, in the user's Google account.
 - App languages: English and German. Units: kg and lbs.
 - Imports workout history from Strong, Hevy, JEFIT, FitNotes and Boostcamp. Exports CSV and JSON.
-- Includes nine KALYDON plans as well as GZCLP, nSuns LP, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.
-- Contains no AI. Users can paste a plan written by an AI assistant in the kalydon-plan JSON format.
+- Includes nine Páme plans as well as GZCLP, nSuns LP, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.
+- Contains no AI. Users can paste a plan written by an AI assistant in the pame-plan JSON format.
 
 ## App
 
-- [Home page](https://kalydon.app/)
-- [Web app](https://web.kalydon.app/)
+- [Home page](https://pamegym.app/)
+- [Web app](https://web.pamegym.app/)
 - [Google Play](https://play.google.com/store/apps/details?id=de.stoupas.overload)
-- [Privacy policy](https://kalydon.app/privacy/)
+- [Privacy policy](https://pamegym.app/privacy/)
 
 ## Help
 
-- [Overview](https://kalydon.app/help/)
-- [Getting started](https://kalydon.app/help/getting-started/)
-- [Logging a workout](https://kalydon.app/help/workouts/)
-- [Adding weight with progressive overload](https://kalydon.app/help/progression/)
-- [Training plans](https://kalydon.app/help/plans/)
-- [Plate calculator](https://kalydon.app/help/plate-calculator/)
-- [Statistics and records](https://kalydon.app/help/statistics/)
-- [Import, export and backup](https://kalydon.app/help/import-export/)
+- [Overview](https://pamegym.app/help/)
+- [Getting started](https://pamegym.app/help/getting-started/)
+- [Logging a workout](https://pamegym.app/help/workouts/)
+- [Adding weight with progressive overload](https://pamegym.app/help/progression/)
+- [Training plans](https://pamegym.app/help/plans/)
+- [Plate calculator](https://pamegym.app/help/plate-calculator/)
+- [Statistics and records](https://pamegym.app/help/statistics/)
+- [Import, export and backup](https://pamegym.app/help/import-export/)
 
-## Writing a plan for KALYDON
+## Writing a plan for Páme
 
-- [Plan format kalydon-plan v1](https://kalydon.app/plan/)
-- [JSON schema](https://kalydon.app/plan/v1.schema.json)
-- [Exercise list](https://kalydon.app/plan/exercises.txt)
+- [Plan format pame-plan v1](https://pamegym.app/plan/)
+- [JSON schema](https://pamegym.app/plan/v1.schema.json)
+- [Exercise list](https://pamegym.app/plan/exercises.txt)
 
 ## Optional
 
-- [German home page](https://kalydon.app/de/)
-- [German help](https://kalydon.app/de/help/)
+- [German home page](https://pamegym.app/de/)
+- [German help](https://pamegym.app/de/help/)

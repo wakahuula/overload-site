@@ -7,7 +7,7 @@
   "assets": { "directory": "." },
   // DNS-Einträge und Zertifikate für die Domains legt Cloudflare beim Deploy selbst an.
   "routes": [
-    { "pattern": "kalydon.app", "custom_domain": true },
-    { "pattern": "www.kalydon.app", "custom_domain": true }
+    { "pattern": "pamegym.app", "custom_domain": true },
+    { "pattern": "www.pamegym.app", "custom_domain": true }
   ]
 }
