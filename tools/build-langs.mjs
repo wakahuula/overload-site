@@ -1,21 +1,21 @@
 /**
  * Schreibt `de/index.html` und `el/index.html` aus `index.html` und den Texten in
- * `scripts/content.js`. Nach jeder Änderung an einer der beiden Quellen laufen
+ * `scripts/content.js` und setzt das Sprachmenü in jede Seite. Nach jeder Änderung an einer der beiden Quellen laufen
  * lassen, ein Test vergleicht das Ergebnis.
  *
  *   node tools/build-langs.mjs
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { content } from '../scripts/content.js';
+import { LANG_NAMES, content } from '../scripts/content.js';
 
 const SITE = 'https://pamegym.app/';
 const LOCALES = { en: 'en_US', de: 'de_DE', el: 'el_GR' };
 
 /** Bis zu dieser Fensterbreite klappt die Navigation ein, sonst gilt der Wert aus index.html. */
-const NAV_BREAKPOINTS = { el: 1330 };
+const NAV_BREAKPOINTS = { el: 1279 };
 
 /** Sprachen mit eigenem Ordner. Englisch liegt an der Wurzel. */
 export const TRANSLATIONS = ['de', 'el'];
@@ -31,10 +31,32 @@ function fromFolder(path, lang) {
   return `../${path}`;
 }
 
+/**
+ * Setzt das Sprachmenü ein. `file` ist der Pfad im Repo wie `de/help/index.html`,
+ * daraus folgen die Sprache und die Links zur selben Seite in den anderen Sprachen.
+ */
+export function withLangMenu(html, file) {
+  const parts = file.split('/').slice(0, -1);
+  const lang = TRANSLATIONS.includes(parts[0]) ? parts[0] : 'en';
+  const page = (lang === 'en' ? parts : parts.slice(1)).map((part) => `${part}/`).join('');
+  const links = Object.entries(LANG_NAMES).map(([other, name]) => {
+    const href =
+      other === lang ? './' : '../'.repeat(parts.length) + (other === 'en' ? '' : `${other}/`) + page || './';
+    // Nur die Startseite merkt sich die Wahl, siehe initLangLinks.
+    const option = page ? '' : ` data-lang-option="${other}"`;
+    const current = other === lang ? ' aria-current="true"' : '';
+    return `<a href="${href}" hreflang="${other}" lang="${other}"${option}${current}>${name}</a>`;
+  });
+  const menu =
+    `<details class="lang-menu"><summary aria-label="${content[lang]['nav.langLabel']}: ${LANG_NAMES[lang]}">` +
+    `${LANG_NAMES[lang]}</summary><div class="lang-menu-list">${links.join('')}</div></details>`;
+  return html.replace(/<details class="lang-menu">[\s\S]*?<\/details>/, menu);
+}
+
 export function renderPage(html, lang) {
   const { en } = content;
   const text = content[lang];
-  return html
+  const page = html
     .replaceAll('\r\n', '\n')
     .replace(/[ \t]*<!-- nur-en -->[\s\S]*?<!-- \/nur-en -->\s*?\n\n?/g, '')
     .replaceAll(en['meta.title'], text['meta.title'])
@@ -59,14 +81,19 @@ export function renderPage(html, lang) {
     .replace(`"url": "${SITE}"`, `"url": "${SITE}${lang}/"`)
     .replace('property="og:locale" content="en_US"', `property="og:locale" content="${LOCALES[lang]}"`)
     .replace(`property="og:locale:alternate" content="${LOCALES[lang]}"`, 'property="og:locale:alternate" content="en_US"')
-    .replace('data-lang-option="en" aria-current="true"', 'data-lang-option="en"')
-    .replace(`data-lang-option="${lang}">`, `data-lang-option="${lang}" aria-current="true">`)
     .replace(/<!doctype html>\n/, (line) => `${line}<!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->\n`);
+  return withLangMenu(page, `${lang}/index.html`);
 }
 
 const root = new URL('../', import.meta.url);
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  for (const file of readdirSync(root, { recursive: true })) {
+    if (!/(^|\/)index\.html$/.test(file) || file.startsWith('node_modules/')) continue;
+    const before = readFileSync(new URL(file, root), 'utf8');
+    const after = withLangMenu(before, file);
+    if (after !== before) writeFileSync(new URL(file, root), after);
+  }
   const source = readFileSync(new URL('index.html', root), 'utf8');
   for (const lang of TRANSLATIONS) {
     writeFileSync(new URL(`${lang}/index.html`, root), renderPage(source, lang));

@@ -36,3 +36,11 @@
 .nav-links a {
   padding: 14px;
 }
+
+/* Die Sprachwahl steht hier ganz unten, die Liste öffnet nach oben. */
+.nav-prefs .lang-menu-list {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 4px);
+  left: 0;
+}

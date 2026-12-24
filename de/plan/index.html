@@ -14,12 +14,14 @@
     <link rel="icon" type="image/png" href="../../favicon.png" />
     <link rel="stylesheet" href="../../styles/tokens.css" />
     <link rel="stylesheet" href="../../styles/doc.css" />
+    <link rel="stylesheet" href="../../styles/lang-menu.css" />
+    <script type="module" src="../../scripts/lang-menu.js"></script>
   </head>
   <body>
     <main class="doc">
       <nav class="doc-top">
         <a class="logo" href="../" aria-label="Páme, zur Startseite"><span>Páme</span></a>
-        <span class="doc-links"><a href="../../plan/" hreflang="en" lang="en">English</a><a href="../../el/plan/" hreflang="el" lang="el">Ελληνικά</a></span>
+        <div class="doc-links"><details class="lang-menu"><summary aria-label="Sprache: Deutsch">Deutsch</summary><div class="lang-menu-list"><a href="./" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../../plan/" hreflang="en" lang="en">English</a><a href="../../el/plan/" hreflang="el" lang="el">Ελληνικά</a></div></details></div>
       </nav>
 <h1>Plan-Format pame-plan v1</h1>
 <p>Páme liest Trainingspläne als JSON. So kommt ein Plan in die App: als Datei, die jemand aus Páme geteilt hat (<code>Name.pame.json</code>), oder als eingefügter Text, etwa die Antwort einer KI. Páme enthält keine KI und schickt nichts weg.</p>

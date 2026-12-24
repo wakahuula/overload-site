@@ -50,9 +50,10 @@ for (const [lang, html] of Object.entries(pages)) {
     assert.match(html, /v1\.schema\.json/);
     const links = [...html.matchAll(/href="([^"]+)" hreflang="(\w+)" lang=/g)].map((m) => [m[2], m[1]]);
     const up = lang === 'en' ? '../' : '../../';
-    const expected = Object.keys(pages)
-      .filter((other) => other !== lang)
-      .map((other) => [other, `${up}${other === 'en' ? '' : `${other}/`}plan/`]);
+    const expected = Object.keys(pages).map((other) => [
+      other,
+      other === lang ? './' : `${up}${other === 'en' ? '' : `${other}/`}plan/`,
+    ]);
     assert.deepEqual(links.sort(), expected.sort());
   });
 

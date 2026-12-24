@@ -22,6 +22,8 @@
     <link rel="stylesheet" href="../../../styles/tokens.css" />
     <link rel="stylesheet" href="../../../styles/controls.css" />
     <link rel="stylesheet" href="../../../styles/doc.css" />
+    <link rel="stylesheet" href="../../../styles/lang-menu.css" />
+    <script type="module" src="../../../scripts/lang-menu.js"></script>
     <script type="module">import { initPlateDemo } from '../../../scripts/plate-demo.js'; initPlateDemo();</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/de/"},{"@type":"ListItem","position":2,"name":"Hilfe","item":"https://pamegym.app/de/help/"},{"@type":"ListItem","position":3,"name":"Scheibenrechner","item":"https://pamegym.app/de/help/plate-calculator/"}]}</script>
   </head>
@@ -29,7 +31,7 @@
     <main class="doc">
       <nav class="doc-top">
         <a class="logo" href="../../" aria-label="Páme, zur Startseite"><span>Páme</span></a>
-        <span class="doc-links"><a href="../">Hilfe</a><a href="../../../help/plate-calculator/" hreflang="en" lang="en">English</a><a href="../../../el/help/plate-calculator/" hreflang="el" lang="el">Ελληνικά</a></span>
+        <div class="doc-links"><a href="../">Hilfe</a><details class="lang-menu"><summary aria-label="Sprache: Deutsch">Deutsch</summary><div class="lang-menu-list"><a href="./" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../../../help/plate-calculator/" hreflang="en" lang="en">English</a><a href="../../../el/help/plate-calculator/" hreflang="el" lang="el">Ελληνικά</a></div></details></div>
       </nav>
 <h1>Scheibenrechner</h1>
 <p>Der Scheibenrechner zeigt, welche Scheiben du pro Seite auflegst. Im Training steht das direkt neben dem Gewicht. Für andere Gewichte öffnest du den Scheibenrechner in den Einstellungen und tippst das Zielgewicht ein.</p>

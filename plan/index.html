@@ -14,12 +14,14 @@
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="stylesheet" href="../styles/tokens.css" />
     <link rel="stylesheet" href="../styles/doc.css" />
+    <link rel="stylesheet" href="../styles/lang-menu.css" />
+    <script type="module" src="../scripts/lang-menu.js"></script>
   </head>
   <body>
     <main class="doc">
       <nav class="doc-top">
         <a class="logo" href="../" aria-label="Páme, back to the home page"><span>Páme</span></a>
-        <span class="doc-links"><a href="../de/plan/" hreflang="de" lang="de">Deutsch</a><a href="../el/plan/" hreflang="el" lang="el">Ελληνικά</a></span>
+        <div class="doc-links"><details class="lang-menu"><summary aria-label="Language: English">English</summary><div class="lang-menu-list"><a href="../de/plan/" hreflang="de" lang="de">Deutsch</a><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="../el/plan/" hreflang="el" lang="el">Ελληνικά</a></div></details></div>
       </nav>
 <h1>Plan format pame-plan v1</h1>
 <p>Páme reads training plans as JSON. A plan gets into the app as a file someone shared from Páme (<code>Name.pame.json</code>) or as pasted text, such as an AI's answer. Páme contains no AI and sends nothing anywhere.</p>

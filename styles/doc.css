@@ -38,7 +38,7 @@ a {
   color: var(--mut);
 }
 
-.doc-top a:not(.logo) {
+.doc-links > a {
   color: var(--mut);
 }
 
@@ -130,6 +130,7 @@ a {
 
 .doc-links {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 8px 20px;
 }

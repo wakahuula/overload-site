@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { TRANSLATIONS, renderPage } from '../tools/build-langs.mjs';
+import { LANGS, LANG_NAMES } from '../scripts/content.js';
+import { TRANSLATIONS, renderPage, withLangMenu } from '../tools/build-langs.mjs';
 
 const SITE = 'https://pamegym.app/';
 const root = new URL('../', import.meta.url);
@@ -27,6 +28,21 @@ const alternates = (html) =>
 test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mjs ausfuehren', () => {
   for (const lang of TRANSLATIONS) {
     assert.equal(read(`${lang}/index.html`), renderPage(read('index.html'), lang), lang);
+  }
+});
+
+test('jede Seite hat das aktuelle Sprachmenue mit allen Sprachen', () => {
+  assert.deepEqual(Object.keys(LANG_NAMES).sort(), [...LANGS].sort());
+  assert.deepEqual(['en', ...TRANSLATIONS].sort(), [...LANGS].sort());
+  for (const [url, html] of pages) {
+    const file = `${url.slice(SITE.length)}index.html`;
+    assert.match(html, /<details class="lang-menu"><summary /, url);
+    assert.match(html, /scripts\/lang-menu\.js"/, url);
+    assert.equal(html, withLangMenu(html, file), url);
+    const menu = first(html, /<details class="lang-menu">([\s\S]*?)<\/details>/);
+    const targets = [...menu.matchAll(/href="([^"]+)" hreflang="(\w+)"/g)].map((m) => [m[2], new URL(m[1], url).href]);
+    const { 'x-default': _, ...expected } = alternates(html);
+    assert.deepEqual(Object.fromEntries(targets), expected, url);
   }
 });
 

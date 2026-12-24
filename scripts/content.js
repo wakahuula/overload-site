@@ -8,6 +8,9 @@
 
 export const LANGS = ['de', 'en', 'el'];
 
+/** Name jeder Sprache in der Sprache selbst, in der Reihenfolge des Sprachmenüs. */
+export const LANG_NAMES = { de: 'Deutsch', en: 'English', el: 'Ελληνικά' };
+
 export const content = {
   de: {
     'meta.title': 'Páme: Krafttraining-App und Trainingstagebuch für Android',
