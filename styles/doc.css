@@ -29,6 +29,7 @@ a {
 
 .doc-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
@@ -129,7 +130,8 @@ a {
 
 .doc-links {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 /* App-Bild neben dem Text, auf schmalen Bildschirmen darüber. */

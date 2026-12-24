@@ -1,4 +1,6 @@
 Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+Greek glyphs from Noto Sans 2.004, Copyright 2015 Google LLC. All Rights Reserved.
+Greek outlines added to the bundled fonts for Páme under the same SIL OFL 1.1.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

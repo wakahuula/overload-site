@@ -1,11 +1,12 @@
 /**
- * Zweisprachiger Inhalt der Website. `de` ist die Referenz, `en` muss dieselbe
+ * Inhalt der Website in drei Sprachen. `de` ist die Referenz, `en` und `el` müssen dieselbe
  * Schlüsselmenge tragen (tests/content.test.js erzwingt das). Aussagen nur, wenn
  * die veröffentlichte App sie erfüllt: Quelle sind der Eintrag bei Google Play
- * und das README der App.
+ * und das README der App. Griechische Begriffe und Plannamen stammen aus `el.ts` und
+ * `templateText.ts` der App.
  */
 
-export const LANGS = ['de', 'en'];
+export const LANGS = ['de', 'en', 'el'];
 
 export const content = {
   de: {
@@ -160,7 +161,7 @@ export const content = {
     'faq.a4':
       'Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.',
     'faq.q5': 'Welche Sprachen gibt es?',
-    'faq.a5': 'Deutsch und Englisch.',
+    'faq.a5': 'Deutsch, Englisch und Griechisch.',
     'faq.q6': 'Kann ich meine Trainings aus Hevy oder Strong mitnehmen?',
     'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in Páme. Das geht auch mit JEFIT, FitNotes und Boostcamp.',
     'faq.q7': 'Was heißt Progressive Overload?',
@@ -327,7 +328,7 @@ export const content = {
     'faq.a4':
       'Yes. Switch to pounds and the app also works with pound plates. It shows distances in metres or feet.',
     'faq.q5': 'Which languages are there?',
-    'faq.a5': 'German and English.',
+    'faq.a5': 'German, English and Greek.',
     'faq.q6': 'Can I bring my workouts from Hevy or Strong?',
     'faq.a6': 'Yes. You export them there as a file and open the file in Páme. This also works with JEFIT, FitNotes and Boostcamp.',
     'faq.q7': 'What does progressive overload mean?',
@@ -344,5 +345,182 @@ export const content = {
     'footer.web': 'Web app',
     'footer.note': 'This page sets no cookies and loads no tracking.',
     'footer.trademark': 'Google Play is a trademark of Google LLC.',
+  },
+  el: {
+    'meta.title': 'Páme: εφαρμογή γυμναστηρίου και ημερολόγιο προπόνησης',
+    'meta.description':
+      'Δωρεάν εφαρμογή προπόνησης με αυτόματη πρόοδο, χρονόμετρο, υπολογισμό δίσκων και έτοιμα προγράμματα. Για Android, χωρίς ίντερνετ, λογαριασμό και διαφημίσεις.',
+    skip: 'Μετάβαση στο περιεχόμενο',
+
+    'nav.training': 'Προπόνηση',
+    'nav.plans': 'Προγράμματα',
+    'nav.analysis': 'Στατιστικά',
+    'nav.data': 'Δεδομένα',
+    'nav.faq': 'Ερωτήσεις',
+    'nav.help': 'Βοήθεια',
+    'nav.helpHref': 'el/help/',
+    'nav.install': 'Λήψη',
+    'nav.menuLabel': 'Μενού',
+    'nav.themeLabel': 'Σκούρα εμφάνιση',
+    'nav.langLabel': 'Γλώσσα',
+
+    'hero.title1': 'Πιο δυνατά,',
+    'hero.title2': 'βήμα βήμα.',
+    'hero.lead':
+      'Το Páme είναι ημερολόγιο για προπόνηση δύναμης. Επιβεβαιώνεις τα σετ σου και η εφαρμογή υπολογίζει πόσα κιλά θα βάλεις στην μπάρα την επόμενη φορά.',
+    'hero.cta': 'Λήψη από το Google Play',
+    'hero.web': 'Άνοιγμα στον περιηγητή',
+    'hero.note': 'Δωρεάν για Android και στον περιηγητή, χωρίς λογαριασμό και χωρίς διαφημίσεις.',
+    'hero.shotAlt':
+      'Αρχική οθόνη της εφαρμογής: η επόμενη προπόνηση για το κάτω μέρος του σώματος, εβδομάδα 5 από 12, με έξι ασκήσεις',
+
+    'training.title': 'Το επόμενο σετ είναι ήδη συμπληρωμένο',
+    'training.lead':
+      'Βάρος και επαναλήψεις είναι στη θέση τους. Με ένα πάτημα επιβεβαιώνεις το σετ και ξεκινά το διάλειμμα.',
+    'training.item1': 'Η τελευταία σου προπόνηση φαίνεται δίπλα στην άσκηση.',
+    'training.item2': 'Το χρονόμετρο σε ειδοποιεί ακόμα και όταν η εφαρμογή είναι στο παρασκήνιο.',
+    'training.item3': 'Στα σούπερ σετ η εφαρμογή αλλάζει μόνη της άσκηση.',
+    'training.item4': 'Αναγνωρίζει ένα ρεκόρ μόλις επιβεβαιώσεις το σετ.',
+    'training.plates': 'Οι δίσκοι για κάθε πλευρά φαίνονται δίπλα στο βάρος.',
+    'training.platesHref': 'el/help/plate-calculator/',
+    'training.link': 'Πώς γίνεται μια προπόνηση',
+    'training.linkHref': 'el/help/workouts/',
+    'training.shotAlt':
+      'Προπόνηση σε εξέλιξη: πιέσεις πάγκου με τέσσερα σετ, τα δύο ολοκληρωμένα, και από κάτω το χρονόμετρο διαλείμματος',
+
+    'demo.perSide': 'Ανά πλευρά: {plates}',
+    'demo.barOnly': 'Μόνο η μπάρα',
+
+    'prog.title1': 'Κάθε φορά λίγο παραπάνω.',
+    'prog.title2': 'Κι αν δεν τα καταφέρεις;',
+    'prog.lead':
+      'Μετά από κάθε πετυχημένη προπόνηση στον πάγκο, αυτά τα τέσσερα προγράμματα προσθέτουν 2,5 kg. Στην αποτυχία το καθένα αντιδρά διαφορετικά.',
+    'prog.planLabel': 'Πρόγραμμα',
+    'prog.sessions': 'Προπονήσεις',
+    'prog.rule.foundation':
+      '4×5+ σημαίνει τέσσερα σετ των πέντε επαναλήψεων, με όσες περισσότερες μπορείς στο τελευταίο. Δύο αποτυχίες στη σειρά μειώνουν το βάρος κατά 7,5%.',
+    'prog.rule.gzclp':
+      'Μετά από μια αποτυχία κρατάς το βάρος και κάνεις περισσότερα σετ με λιγότερες επαναλήψεις: πρώτα 5×3+, μετά 6×2+, μετά 10×1+. Αν δεν βγει ούτε το 10×1+, επιστρέφεις στο 5×3+ με 10% λιγότερο βάρος.',
+    'prog.rule.icf':
+      '5×5 σημαίνει πέντε σετ των πέντε επαναλήψεων. Δύο αποτυχίες στη σειρά μειώνουν το βάρος κατά 10%.',
+    'prog.rule.ppl':
+      '5×5+ σημαίνει πέντε σετ των πέντε επαναλήψεων, με όσες περισσότερες μπορείς στο τελευταίο. Το βάρος μειώνεται κατά 10% μόνο μετά από τρεις αποτυχίες στη σειρά.',
+    'prog.point.made': 'Προπόνηση {n}: {weight}, {scheme}, επιτυχία',
+    'prog.point.missed': 'Προπόνηση {n}: {weight}, {scheme}, αποτυχία',
+    'prog.point.next': 'Προπόνηση {n}: {weight}, {scheme}, επόμενη',
+    'prog.success': 'Τα κατάφερα',
+    'prog.fail': 'Δεν βγήκε',
+    'prog.reset': 'Από την αρχή',
+    'prog.link': 'Όλοι οι κανόνες προόδου',
+    'prog.linkHref': 'el/help/progression/',
+    'prog.event.start': 'Ξεκινάς με {weight} και {scheme}.',
+    'prog.event.increase': 'Τα κατάφερες, {step} παραπάνω. Την επόμενη φορά {weight}.',
+    'prog.event.step': 'Το βάρος μένει στα {weight}. Συνεχίζεις με {scheme}.',
+    'prog.event.hold':
+      'Το βάρος μένει ίδιο. Αν δεν βγει ούτε την επόμενη φορά, μειώνεται κατά {percent}%.',
+    'prog.event.holdMore':
+      'Το βάρος μένει ίδιο. Μετά από {left} ακόμα αποτυχίες στη σειρά μειώνεται κατά {percent}%.',
+    'prog.event.reset':
+      'Νέα αποτυχία: {percent}% λιγότερο, με στρογγυλοποίηση προς τα κάτω στα {weight}.',
+    'prog.event.resetLadder':
+      'Νέα αποτυχία: {percent}% λιγότερο, με στρογγυλοποίηση στα {weight}, και πίσω στο {scheme}.',
+    'prog.fact1':
+      'Μετά την προπόνηση βλέπεις σε ποιο σετ έλειψαν επαναλήψεις και πόσες.',
+    'prog.fact2': 'Αν παραλείψεις μια άσκηση, δεν μετρά ως αποτυχία.',
+    'prog.fact3':
+      'Το GZCLP αθροίζει τις επαναλήψεις όλων των σετ. Ένα δυνατό τελευταίο σετ καλύπτει ένα αδύναμο.',
+    'prog.fact4':
+      'Αν το πρόγραμμά σου δεν έχει κανόνα για τις αποτυχίες, αποφασίζεις εσύ αν θα κρατήσεις ή θα μειώσεις το βάρος.',
+
+    'plans.title': 'Διάλεξε έτοιμο πρόγραμμα ή φτιάξε το δικό σου',
+    'plans.lead':
+      'Εννέα προγράμματα είναι του Páme και τα τρία δεν χρειάζονται μπάρα. Στο δικό σου πρόγραμμα ορίζεις ασκήσεις, σούπερ σετ και εβδομάδες αποφόρτισης.',
+    'plans.name1': 'Páme Θεμέλια',
+    'plans.name2': 'Páme Ανάπτυξη',
+    'plans.name4': 'Páme Κορυφή',
+    'plans.name7': 'Páme Στο σπίτι',
+    'plans.home7': 'Χωρίς εξοπλισμό, 3 ημέρες την εβδομάδα',
+    'plans.level1': 'Αρχάριο επίπεδο, 3 ημέρες την εβδομάδα',
+    'plans.level2': 'Αρχάριο έως μέσο επίπεδο, 4 ημέρες την εβδομάδα',
+    'plans.level4': 'Προχωρημένο επίπεδο, 4 ημέρες την εβδομάδα',
+    'plans.more':
+      'Θα βρεις επίσης GZCLP, nSuns, Ice Cream Fitness, δύο προγράμματα PPL και το Dumbbell Stopgap.',
+    'plans.link': 'Σύγκριση όλων των προγραμμάτων',
+    'plans.linkHref': 'el/help/plans/',
+    'plans.aiTitle': 'Πρόγραμμα από την AI σου',
+    'plans.aiText':
+      'Το Páme ετοιμάζει οδηγίες για έναν βοηθό AI. Την απάντηση την επικολλάς στην εφαρμογή.',
+    'plans.aiLink': 'Δες τη μορφή προγράμματος',
+    'plans.shotAlt': 'Λίστα προγραμμάτων της εφαρμογής με ενεργό το Páme Ανάπτυξη',
+
+    'analysis.title': 'Δες τι αλλάζει',
+    'analysis.lead':
+      'Για κάθε άσκηση βλέπεις πώς εξελίσσεται το εκτιμώμενο μέγιστό σου. Έχεις ακόμα τα ρεκόρ σου, ημερολόγιο και εβδομαδιαία αναφορά.',
+    'analysis.muscles':
+      'Η εφαρμογή μετρά τα σετ ανά μυ και συγκρίνει πόσο βάρος σηκώνεις σε πιέσεις και σε έλξεις.',
+    'analysis.link': 'Πώς διαβάζεις τα στατιστικά',
+    'analysis.linkHref': 'el/help/statistics/',
+    'analysis.statsAlt':
+      'Στατιστικά για τα καθίσματα: γράφημα του εκτιμώμενου μέγιστου για τρεις μήνες',
+    'analysis.musclesAlt':
+      'Σετ ανά μυϊκή ομάδα αυτή την εβδομάδα και η αναλογία πιέσεων προς έλξεις',
+    'analysis.note': 'Όλες οι εικόνες της εφαρμογής δείχνουν ενδεικτικά δεδομένα.',
+    'extras.title': 'Περισσότερες λειτουργίες',
+    'extras.freeTitle': 'Ελεύθερη προπόνηση χωρίς πρόγραμμα',
+    'extras.warmupTitle': 'Σετ προθέρμανσης με βάση το βάρος εργασίας',
+    'extras.cardioTitle': 'Αερόβια με χρόνο, απόσταση και ρυθμό',
+    'extras.figureTitle': 'Κινούμενη τρισδιάστατη φιγούρα για 272 ασκήσεις',
+    'extras.widgetTitle': 'Πέντε widget για την αρχική οθόνη',
+    'extras.medalTitle': 'Μετάλλια σε τέσσερις βαθμίδες',
+
+    'data.title': 'Η προπόνησή σου μένει σε σένα',
+    'data.lead':
+      'Το Páme αποθηκεύει τα πάντα στη συσκευή σου και λειτουργεί χωρίς ίντερνετ. Δεν υπάρχει λογαριασμός, διαφήμιση ή παρακολούθηση.',
+    'data.importTitle': 'Μεταφορά',
+    'data.importText':
+      'Εισάγεις ως αρχείο το ιστορικό σου από Strong, Hevy, JEFIT, FitNotes ή Boostcamp.',
+    'data.exportTitle': 'Εξαγωγή',
+    'data.exportText':
+      'Εξάγεις τις προπονήσεις σου σε CSV ή όλα τα δεδομένα σε αντίγραφο ασφαλείας JSON.',
+    'data.backupTitle': 'Αντίγραφο ασφαλείας',
+    'data.backupText':
+      'Αν είναι ενεργό το αντίγραφο ασφαλείας του Android, ένα αντίγραφο μένει στον λογαριασμό σου Google. Εμείς δεν το βλέπουμε.',
+    'data.moveLink': 'Μεταφορά προπονήσεων από άλλη εφαρμογή',
+    'data.moveHref': 'el/help/import-export/',
+    'data.privacyLink': 'Διάβασε την πολιτική απορρήτου',
+
+    'faq.title': 'Συχνές ερωτήσεις',
+    'faq.q1': 'Είναι δωρεάν το Páme;',
+    'faq.a1':
+      'Ναι. Προπόνηση, προγράμματα και εξαγωγή είναι δωρεάν. Στο μέλλον ίσως κοστίζουν μόνο πρόσθετες λειτουργίες, όπως συγχρονισμός ή πιο αναλυτικά στατιστικά.',
+    'faq.q2': 'Υπάρχει έκδοση για iPhone;',
+    'faq.a2':
+      'Προς το παρόν όχι, αλλά μπορείς να ανοίξεις το Páme στον περιηγητή. Οι προπονήσεις που καταγράφεις εκεί αποθηκεύονται μόνο σε αυτόν τον περιηγητή.',
+    'faq.q3': 'Χρειάζομαι ίντερνετ στο γυμναστήριο;',
+    'faq.a3':
+      'Όχι. Στην εφαρμογή Android, προπόνηση, στατιστικά και εξαγωγή λειτουργούν χωρίς σύνδεση. Η εφαρμογή στον περιηγητή χρειάζεται ίντερνετ για να ανοίξει.',
+    'faq.q4': 'Μπορώ να προπονούμαι σε λίβρες;',
+    'faq.a4':
+      'Ναι. Αν αλλάξεις τη μονάδα σε λίβρες, η εφαρμογή υπολογίζει και με δίσκους σε λίβρες. Τις αποστάσεις τις δείχνει σε μέτρα ή πόδια.',
+    'faq.q5': 'Ποιες γλώσσες υπάρχουν;',
+    'faq.a5': 'Ελληνικά, αγγλικά και γερμανικά.',
+    'faq.q6': 'Μπορώ να φέρω τις προπονήσεις μου από το Hevy ή το Strong;',
+    'faq.a6':
+      'Ναι. Τις εξάγεις από εκεί ως αρχείο και ανοίγεις το αρχείο στο Páme. Το ίδιο ισχύει για JEFIT, FitNotes και Boostcamp.',
+    'faq.q7': 'Τι σημαίνει προοδευτική υπερφόρτωση;',
+    'faq.a7':
+      'Αυξάνεις σιγά σιγά την επιβάρυνση, με περισσότερο βάρος, περισσότερες επαναλήψεις ή περισσότερα σετ. Το Páme υπολογίζει αυτά τα βήματα με τον κανόνα του προγράμματός σου.',
+
+    'download.title': 'Πάμε για την επόμενη προπόνηση;',
+    'download.lead': 'Εγκατάστησε το Páme, διάλεξε πρόγραμμα και ξεκίνα.',
+
+    'footer.privacy': 'Πολιτική απορρήτου',
+    'footer.privacyHref': 'el/privacy/',
+    'footer.plan': 'Μορφή προγράμματος',
+    'footer.planHref': 'el/plan/',
+    'footer.help': 'Βοήθεια',
+    'footer.web': 'Εφαρμογή web',
+    'footer.note': 'Η σελίδα δεν χρησιμοποιεί cookies και δεν φορτώνει εργαλεία παρακολούθησης.',
+    'footer.trademark': 'Το Google Play είναι εμπορικό σήμα της Google LLC.',
   },
 };

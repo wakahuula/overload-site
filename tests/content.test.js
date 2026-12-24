@@ -3,8 +3,10 @@ import assert from 'node:assert/strict';
 
 import { LANGS, content } from '../scripts/content.js';
 
-test('beide Sprachen haben dieselben Schluessel', () => {
-  assert.deepEqual(Object.keys(content.en).sort(), Object.keys(content.de).sort());
+test('alle Sprachen haben dieselben Schluessel', () => {
+  for (const lang of LANGS) {
+    assert.deepEqual(Object.keys(content[lang]).sort(), Object.keys(content.de).sort(), lang);
+  }
 });
 
 test('jede Sprache ist gefuellt und enthaelt nur Strings', () => {
@@ -16,7 +18,7 @@ test('jede Sprache ist gefuellt und enthaelt nur Strings', () => {
       assert.ok(value.trim().length > 0, `${lang}.${key} ist leer`);
     }
   }
-  assert.deepEqual(LANGS, ['de', 'en']);
+  assert.deepEqual(LANGS, ['de', 'en', 'el']);
 });
 
 test('keine Gedankenstriche, Platzhalter oder erfundenen Store-Behauptungen', () => {
@@ -34,13 +36,15 @@ test('keine Gedankenstriche, Platzhalter oder erfundenen Store-Behauptungen', ()
   }
 });
 
-test('Schluessel mit Platzhaltern haben sie in beiden Sprachen', () => {
+test('Schluessel mit Platzhaltern haben sie in allen Sprachen', () => {
   const placeholders = (value) => (value.match(/\{\w+\}/g) || []).sort();
-  for (const key of Object.keys(content.de)) {
-    assert.deepEqual(
-      placeholders(content.en[key]),
-      placeholders(content.de[key]),
-      `${key}: Platzhalter weichen ab`,
-    );
+  for (const lang of LANGS) {
+    for (const key of Object.keys(content.de)) {
+      assert.deepEqual(
+        placeholders(content[lang][key]),
+        placeholders(content.de[key]),
+        `${lang}.${key}: Platzhalter weichen ab`,
+      );
+    }
   }
 });

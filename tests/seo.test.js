@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { renderDe } from '../tools/build-de.mjs';
+import { TRANSLATIONS, renderPage } from '../tools/build-langs.mjs';
 
 const SITE = 'https://pamegym.app/';
 const root = new URL('../', import.meta.url);
@@ -24,8 +24,10 @@ const alternates = (html) =>
     [...html.matchAll(/rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]),
   );
 
-test('de/index.html ist aktuell, sonst node tools/build-de.mjs ausfuehren', () => {
-  assert.equal(read('de/index.html'), renderDe(read('index.html')));
+test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mjs ausfuehren', () => {
+  for (const lang of TRANSLATIONS) {
+    assert.equal(read(`${lang}/index.html`), renderPage(read('index.html'), lang), lang);
+  }
 });
 
 test('die Adressen, die die App benutzt, liegen im Repo', () => {
@@ -65,8 +67,9 @@ test('Englisch liegt an der Wurzel, jede andere Sprache mit denselben Namen in i
   for (const [url, html] of pages) {
     const path = url.slice(SITE.length);
     const lang = first(html, /<html lang="(\w+)"/);
-    assert.equal(path.startsWith('de/') ? 'de' : 'en', lang, url);
-    assert.equal(alternates(html).en, SITE + path.replace(/^de\//, ''), url);
+    const folder = TRANSLATIONS.find((name) => path.startsWith(`${name}/`));
+    assert.equal(folder ?? 'en', lang, url);
+    assert.equal(alternates(html).en, SITE + (folder ? path.slice(folder.length + 1) : path), url);
   }
 });
 
@@ -91,7 +94,8 @@ test('canonical zeigt auf die Seite selbst, hreflang gilt in beide Richtungen', 
     assert.equal(first(html, /rel="canonical" href="([^"]+)"/), url);
     const own = alternates(html);
     assert.equal(own[first(html, /<html lang="(\w+)"/)], url);
-    for (const target of [own.de, own.en]) {
+    for (const lang of ['en', ...TRANSLATIONS]) {
+      const target = own[lang];
       assert.ok(pages.has(target), `${url}: ${target} fehlt`);
       assert.deepEqual(alternates(pages.get(target)), own, `${target} verweist anders als ${url}`);
     }
@@ -115,7 +119,8 @@ test('das Vorschaubild gibt es in der Sprache der Seite', () => {
   for (const [url, html] of pages) {
     const image = first(html, /property="og:image" content="([^"]+)"/);
     if (!image) continue;
-    assert.equal(image, `${SITE}images/${html.includes('<html lang="de">') ? 'og-de' : 'og'}.jpg`, url);
+    const lang = first(html, /<html lang="(\w+)"/);
+    assert.equal(image, `${SITE}images/${lang === 'en' ? 'og' : `og-${lang}`}.jpg`, url);
     assert.ok(existsSync(new URL(image.slice(SITE.length), root)), image);
   }
 });

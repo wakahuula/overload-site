@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Υπολογισμός δίσκων για μπάρα και αλτήρες · Páme</title>
+    <meta name="description" content="Ο υπολογισμός δίσκων στο Páme δείχνει ποιοι δίσκοι μπαίνουν σε κάθε πλευρά της μπάρας, σε kg ή lbs και με τους δίσκους που έχεις." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/el/help/plate-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/help/plate-calculator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Υπολογισμός δίσκων για μπάρα και αλτήρες · Páme" />
+    <meta property="og:description" content="Ο υπολογισμός δίσκων στο Páme δείχνει ποιοι δίσκοι μπαίνουν σε κάθε πλευρά της μπάρας, σε kg ή lbs και με τους δίσκους που έχεις." />
+    <meta property="og:url" content="https://pamegym.app/el/help/plate-calculator/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-el.jpg" />
+    <meta property="og:locale" content="el_GR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../../../favicon.png" />
+    <link rel="stylesheet" href="../../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../../styles/controls.css" />
+    <link rel="stylesheet" href="../../../styles/doc.css" />
+    <script type="module">import { initPlateDemo } from '../../../scripts/plate-demo.js'; initPlateDemo();</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/el/"},{"@type":"ListItem","position":2,"name":"Βοήθεια","item":"https://pamegym.app/el/help/"},{"@type":"ListItem","position":3,"name":"Υπολογισμός δίσκων","item":"https://pamegym.app/el/help/plate-calculator/"}]}</script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../../" aria-label="Páme, στην αρχική σελίδα"><span>Páme</span></a>
+        <span class="doc-links"><a href="../">Βοήθεια</a><a href="../../../help/plate-calculator/" hreflang="en" lang="en">English</a><a href="../../../de/help/plate-calculator/" hreflang="de" lang="de">Deutsch</a></span>
+      </nav>
+<h1>Υπολογισμός δίσκων</h1>
+<p>Ο υπολογισμός δίσκων δείχνει ποιους δίσκους βάζεις σε κάθε πλευρά. Στην προπόνηση τους βλέπεις δίπλα στο βάρος. Για άλλα βάρη άνοιξε τον υπολογισμό δίσκων στις ρυθμίσεις και γράψε το βάρος που θέλεις.</p>
+<h2>Παράδειγμα: 100 kg</h2>
+<p>Η μπάρα ζυγίζει 20 kg, άρα μένουν 80 kg για δίσκους. Αυτά είναι 40 kg ανά πλευρά: ένας δίσκος των 25 και ένας των 15.</p>
+<div class="calculator" data-plate-demo hidden>
+<div class="calculator-head">
+<span class="big-num" data-demo-value></span>
+<div class="group" role="group" aria-label="Μονάδα μέτρησης">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div class="demo-bar" data-demo-bar></div>
+<p data-demo-plates role="status"></p>
+<div class="range-row">
+<button class="icon-btn" type="button" data-demo-minus aria-label="Μείωση βάρους"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+<input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Βάρος στην μπάρα" />
+<button class="icon-btn" type="button" data-demo-plus aria-label="Αύξηση βάρους"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg></button>
+</div>
+</div>
+<h2>Χρώματα</h2>
+<p>Τα χρώματα ακολουθούν τον κώδικα της ομοσπονδίας powerlifting IPF.</p>
+<div class="table-scroll"><table>
+<tr><th>Δίσκος</th><th>Χρώμα</th></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-25)"></span>25 kg</td><td>Κόκκινο</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-20)"></span>20 kg</td><td>Μπλε</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-15)"></span>15 kg</td><td>Κίτρινο</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-10)"></span>10 kg</td><td>Πράσινο</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-5)"></span>5 kg</td><td>Λευκό</td></tr>
+</table></div>
+<h2>Οι δικοί σου δίσκοι και η μπάρα σου</h2>
+<p>Στις ρυθμίσεις, στην ενότητα <strong>Βάρη και δίσκοι</strong>, θα βρεις:</p>
+<ul>
+<li><strong>Διαθέσιμοι δίσκοι</strong>: ορίζεις ποιους δίσκους έχεις.</li>
+<li><strong>Βάρος μπάρας</strong>: για μπάρες που δεν ζυγίζουν 20 kg.</li>
+<li><strong>Μονάδα μέτρησης</strong>: αλλάζει ανάμεσα σε kg και lbs. Με lbs η εφαρμογή χρησιμοποιεί και δίσκους σε λίβρες.</li>
+</ul>
+<p>Αν ένα βάρος δεν βγαίνει ακριβώς με τους δίσκους σου, η εφαρμογή δείχνει το πλησιέστερο που βγαίνει.</p>
+<h2>Αλτήρες με δίσκους</h2>
+<p>Όρισε στις ρυθμίσεις το <strong>Βάρος λαβής αλτήρα</strong>, μαζί με τα κολάρα. Τότε η εφαρμογή δείχνει δίσκους και στις ασκήσεις με αλτήρες. Το βάρος που καταγράφεις αφορά έναν αλτήρα. Για αλτήρες σταθερού βάρους άφησε τη ρύθμιση στο <strong>Χωρίς λαβή</strong>.</p>
+<nav class="pager" aria-label="Βοήθεια">
+<a href="../plans/" rel="prev"><span>Προηγούμενο</span>Προγράμματα προπόνησης</a>
+<a href="../statistics/" rel="next"><span>Επόμενο</span>Στατιστικά και ρεκόρ</a>
+</nav>
+<p><a class="doc-btn" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Λήψη από το Google Play</a></p>
+    </main>
+  </body>
+</html>

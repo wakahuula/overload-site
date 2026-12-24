@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const read = (path) => readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), 'utf8');
 
 const schema = JSON.parse(read('plan/v1.schema.json'));
-const pages = { de: read('de/plan/index.html'), en: read('plan/index.html') };
+const pages = { de: read('de/plan/index.html'), el: read('el/plan/index.html'), en: read('plan/index.html') };
 
 /** Das Beispiel steht HTML-escaped im einzigen <pre>-Block der Seite. */
 function example(html) {
@@ -45,10 +45,15 @@ for (const [lang, html] of Object.entries(pages)) {
     }
   });
 
-  test(`${lang}: verlinkt Schema und andere Sprache, deklariert die Sprache`, () => {
+  test(`${lang}: verlinkt Schema und andere Sprachen, deklariert die Sprache`, () => {
     assert.match(html, new RegExp(`<html lang="${lang}">`));
     assert.match(html, /v1\.schema\.json/);
-    assert.match(html, lang === 'de' ? /href="\.\.\/\.\.\/plan\/"/ : /href="\.\.\/de\/plan\/"/);
+    const links = [...html.matchAll(/href="([^"]+)" hreflang="(\w+)" lang=/g)].map((m) => [m[2], m[1]]);
+    const up = lang === 'en' ? '../' : '../../';
+    const expected = Object.keys(pages)
+      .filter((other) => other !== lang)
+      .map((other) => [other, `${up}${other === 'en' ? '' : `${other}/`}plan/`]);
+    assert.deepEqual(links.sort(), expected.sort());
   });
 
   test(`${lang}: nennt jede Progressionsregel des Schemas`, () => {

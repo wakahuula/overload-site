@@ -19,12 +19,11 @@ function collectKeys() {
   return keys;
 }
 
-test('jeder im HTML verwendete Schluessel existiert in beiden Sprachen', () => {
+test('jeder im HTML verwendete Schluessel existiert in allen Sprachen', () => {
   const keys = collectKeys();
   assert.ok(keys.size > 40, `zu wenige Schluessel gefunden: ${keys.size}`);
   for (const key of keys) {
-    assert.ok(content.de[key] !== undefined, `de fehlt: ${key}`);
-    assert.ok(content.en[key] !== undefined, `en fehlt: ${key}`);
+    for (const lang of LANGS) assert.ok(content[lang][key] !== undefined, `${lang} fehlt: ${key}`);
   }
 });
 
@@ -49,7 +48,7 @@ test('jede verlinkte Datei der Startseite liegt im Repo', () => {
   for (const [, path] of refs) assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), path);
 });
 
-test('jedes App-Bild gibt es in beiden Sprachen und Farbschemata', () => {
+test('jedes App-Bild gibt es in allen Sprachen und Farbschemata', () => {
   const shots = [...html.matchAll(/data-shot="(\w+)"/g)].map((match) => match[1]);
   assert.ok(shots.length > 0);
   for (const shot of shots) {

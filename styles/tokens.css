@@ -22,6 +22,37 @@
   font-weight: 600 800;
   font-display: swap;
 }
+/* Beiden Schriften fehlt Griechisch. Die Zeichen kommen wie in der App aus Noto Sans und laden nur,
+   wenn eine Seite sie braucht. Die Gewichte müssen denen der lateinischen Schnitte gleichen, sonst
+   nimmt der Browser eine Ersatzschrift. */
+@font-face {
+  font-family: 'Figtree';
+  src: url('../fonts/Greek-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+386-3CE;
+}
+@font-face {
+  font-family: 'Figtree';
+  src: url('../fonts/Greek-Regular.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+386-3CE;
+}
+@font-face {
+  font-family: 'Figtree';
+  src: url('../fonts/Greek-Bold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+386-3CE;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('../fonts/Greek-Bold.woff2') format('woff2');
+  font-weight: 600 800;
+  font-display: swap;
+  unicode-range: U+386-3CE;
+}
 /**
  * Design-Tokens der Website, übernommen aus `src/shared/theme.ts` der App.
  * Zwei Werte stehen als light-dark(hell, dunkel). Ohne Wahl gilt das System,
