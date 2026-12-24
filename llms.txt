@@ -5,7 +5,7 @@
 - Runs on Android 7.0 and later. There is no iPhone version.
 - A web version runs in the browser at https://web.pamegym.app/. It stores workouts only in that browser and needs internet to open.
 - Works offline, without an account, ads or tracking. Training data stays on the device and, if Android backup is on, in the user's Google account.
-- App languages: English and German. Units: kg and lbs.
+- App languages: English, German and Greek. Units: kg and lbs.
 - Imports workout history from Strong, Hevy, JEFIT, FitNotes and Boostcamp. Exports CSV and JSON.
 - Includes nine Páme plans as well as GZCLP, nSuns LP, Ice Cream Fitness, two PPL plans and the Dumbbell Stopgap.
 - Contains no AI. Users can paste a plan written by an AI assistant in the pame-plan JSON format.
@@ -38,3 +38,5 @@
 
 - [German home page](https://pamegym.app/de/)
 - [German help](https://pamegym.app/de/help/)
+- [Greek home page](https://pamegym.app/el/)
+- [Greek help](https://pamegym.app/el/help/)

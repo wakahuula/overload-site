@@ -29,6 +29,7 @@ a {
 
 .doc-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
@@ -37,7 +38,7 @@ a {
   color: var(--mut);
 }
 
-.doc-top a:not(.logo) {
+.doc-links > a {
   color: var(--mut);
 }
 
@@ -129,7 +130,9 @@ a {
 
 .doc-links {
   display: flex;
-  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 
 /* App-Bild neben dem Text, auf schmalen Bildschirmen darüber. */

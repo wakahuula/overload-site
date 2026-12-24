@@ -1,0 +1,395 @@
+<!doctype html>
+<!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->
+<html lang="el">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Páme: εφαρμογή γυμναστηρίου και ημερολόγιο προπόνησης</title>
+    <meta name="description" content="Δωρεάν εφαρμογή προπόνησης με αυτόματη πρόοδο, χρονόμετρο, υπολογισμό δίσκων και έτοιμα προγράμματα. Για Android, χωρίς ίντερνετ, λογαριασμό και διαφημίσεις." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://pamegym.app/el/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Páme: εφαρμογή γυμναστηρίου και ημερολόγιο προπόνησης" />
+    <meta property="og:description" content="Δωρεάν εφαρμογή προπόνησης με αυτόματη πρόοδο, χρονόμετρο, υπολογισμό δίσκων και έτοιμα προγράμματα. Για Android, χωρίς ίντερνετ, λογαριασμό και διαφημίσεις." />
+    <meta property="og:url" content="https://pamegym.app/el/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-el.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="el_GR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="preload" href="../fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script>
+      // Das gewählte Farbschema vor dem ersten Bild setzen, damit nichts aufblitzt.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        try {
+          var theme = localStorage.getItem('pame-theme');
+          if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+        } catch (error) {
+          /* Speicher gesperrt: es gilt das System. */
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/controls.css" />
+    <link rel="stylesheet" href="../styles/lang-menu.css" />
+    <link rel="stylesheet" href="../styles/site.css" />
+    <link rel="stylesheet" href="../styles/nav-compact.css" media="(max-width: 1279px)" />
+    <script type="module" src="../scripts/lang-menu.js"></script>
+    <script type="module" src="../scripts/site.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Páme",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android 7.0",
+        "url": "https://pamegym.app/el/",
+        "image": "https://pamegym.app/images/og-el.jpg",
+        "description": "Δωρεάν εφαρμογή προπόνησης με αυτόματη πρόοδο, χρονόμετρο, υπολογισμό δίσκων και έτοιμα προγράμματα. Για Android, χωρίς ίντερνετ, λογαριασμό και διαφημίσεις.",
+        "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "inLanguage": ["de", "en", "el"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+    <header class="nav" data-nav>
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
+
+        <div class="nav-menu" id="nav-menu">
+          <nav class="nav-links">
+            <a href="#training">Προπόνηση</a>
+            <a href="#plans">Προγράμματα</a>
+            <a href="#analysis">Στατιστικά</a>
+            <a href="#data">Δεδομένα</a>
+            <a href="#faq">Ερωτήσεις</a>
+            <a href="help/">Βοήθεια</a>
+          </nav>
+          <div class="nav-prefs">
+            <details class="lang-menu"><summary aria-label="Γλώσσα: Ελληνικά">Ελληνικά</summary><div class="lang-menu-list"><a href="../de/" hreflang="de" lang="de" data-lang-option="de">Deutsch</a><a href="../" hreflang="en" lang="en" data-lang-option="en">English</a><a href="./" hreflang="el" lang="el" data-lang-option="el" aria-current="true">Ελληνικά</a></div></details>
+            <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Σκούρα εμφάνιση">
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></svg>
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Λήψη</a>
+          <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-menu" aria-label="Μενού">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div>
+            <h1>
+              <span>Πιο δυνατά,</span>
+              <span>βήμα βήμα.</span>
+            </h1>
+            <p class="lead">Το Páme είναι ημερολόγιο για προπόνηση δύναμης. Επιβεβαιώνεις τα σετ σου και η εφαρμογή υπολογίζει πόσα κιλά θα βάλεις στην μπάρα την επόμενη φορά.</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Λήψη από το Google Play</a>
+              <a class="btn btn-large" href="https://web.pamegym.app/">Άνοιγμα στον περιηγητή</a>
+            </div>
+            <p class="note">Δωρεάν για Android και στον περιηγητή, χωρίς λογαριασμό και χωρίς διαφημίσεις.</p>
+          </div>
+
+          <div class="hero-stage">
+            <svg class="hero-blob" viewBox="0 0 300 300" aria-hidden="true"><path d="M288.9 150.0L286.0 161.9L282.2 173.3L277.8 184.2L272.7 194.6L267.1 204.6L261.1 214.1L254.6 223.2L247.7 232.0L240.3 240.3L232.4 248.2L223.9 255.5L214.8 262.2L205.1 268.2L194.9 273.3L184.1 277.4L173.0 280.5L161.6 282.5L150.0 283.3L138.4 282.9L126.8 281.5L115.5 278.9L104.4 275.4L93.6 270.9L83.2 265.7L73.2 259.6L63.7 252.9L54.5 245.5L45.9 237.4L37.8 228.6L30.2 219.1L23.4 209.0L17.5 198.2L12.5 186.8L8.7 174.9L6.2 162.6L5.1 150.0L5.5 137.4L7.5 124.9L11.0 112.8L16.1 101.2L22.4 90.5L30.0 80.7L38.5 71.9L47.8 64.2L57.6 57.6L67.7 51.9L78.0 47.1L88.2 43.0L98.5 39.6L108.7 36.5L118.9 33.8L129.1 31.3L139.4 29.0L150.0 27.1L160.9 25.5L172.1 24.4L183.8 24.0L195.7 24.6L207.7 26.2L219.8 29.1L231.7 33.4L243.0 39.1L253.7 46.3L263.3 54.9L271.7 64.8L278.7 75.7L284.2 87.4L288.1 99.7L290.4 112.4L291.2 125.1L290.7 137.7Z" /></svg>
+            <div class="phone">
+              <img src="../images/today-el-light.webp" width="780" height="1688" data-shot="today" alt="Αρχική οθόνη της εφαρμογής: η επόμενη προπόνηση για το κάτω μέρος του σώματος, εβδομάδα 5 από 12, με έξι ασκήσεις" />
+            </div>
+            <img class="hero-figure" src="../images/climb.webp" width="1120" height="1120" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section progress" id="progression">
+        <div class="wrap">
+          <h2>
+            <span>Κάθε φορά λίγο παραπάνω.</span>
+            <span>Κι αν δεν τα καταφέρεις;</span>
+          </h2>
+          <p class="lead">Μετά από κάθε πετυχημένη προπόνηση στον πάγκο, αυτά τα τέσσερα προγράμματα προσθέτουν 2,5 kg. Στην αποτυχία το καθένα αντιδρά διαφορετικά.</p>
+
+          <div class="panel prog" data-prog-demo>
+            <div class="group prog-plans" role="group" aria-label="Πρόγραμμα">
+              <button type="button" data-prog-plan="foundation" aria-pressed="true">Páme Θεμέλια</button>
+              <button type="button" data-prog-plan="gzclp" aria-pressed="false">GZCLP</button>
+              <button type="button" data-prog-plan="icf" aria-pressed="false">Ice Cream Fitness</button>
+              <button type="button" data-prog-plan="ppl" aria-pressed="false">Metallicadpa PPL</button>
+            </div>
+            <p class="prog-rule" data-prog-rule></p>
+            <div class="track" data-prog-track>
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline data-prog-line /></svg>
+              <ol data-prog-sessions aria-label="Προπονήσεις"></ol>
+            </div>
+            <div class="prog-next">
+              <p class="big-num"><span data-prog-weight></span> <span class="prog-scheme" data-prog-scheme></span></p>
+              <p class="prog-event" data-prog-event role="status"></p>
+              <div class="demo-buttons">
+                <button class="btn btn-primary" type="button" data-prog-success>Τα κατάφερα</button>
+                <button class="btn" type="button" data-prog-fail>Δεν βγήκε</button>
+                <button class="btn btn-quiet" type="button" data-prog-reset>Από την αρχή</button>
+              </div>
+            </div>
+          </div>
+
+          <ul class="list prog-facts">
+            <li>Μετά την προπόνηση βλέπεις σε ποιο σετ έλειψαν επαναλήψεις και πόσες.</li>
+            <li>Αν παραλείψεις μια άσκηση, δεν μετρά ως αποτυχία.</li>
+            <li>Το GZCLP αθροίζει τις επαναλήψεις όλων των σετ. Ένα δυνατό τελευταίο σετ καλύπτει ένα αδύναμο.</li>
+            <li>Αν το πρόγραμμά σου δεν έχει κανόνα για τις αποτυχίες, αποφασίζεις εσύ αν θα κρατήσεις ή θα μειώσεις το βάρος.</li>
+          </ul>
+          <a class="link" href="help/progression/">Όλοι οι κανόνες προόδου</a>
+        </div>
+      </section>
+
+      <section class="section" id="training">
+        <div class="wrap split">
+          <div>
+            <h2>Το επόμενο σετ είναι ήδη συμπληρωμένο</h2>
+            <p class="lead">Βάρος και επαναλήψεις είναι στη θέση τους. Με ένα πάτημα επιβεβαιώνεις το σετ και ξεκινά το διάλειμμα.</p>
+            <ul class="list">
+              <li>Η τελευταία σου προπόνηση φαίνεται δίπλα στην άσκηση.</li>
+              <li>Το χρονόμετρο σε ειδοποιεί ακόμα και όταν η εφαρμογή είναι στο παρασκήνιο.</li>
+              <li>Στα σούπερ σετ η εφαρμογή αλλάζει μόνη της άσκηση.</li>
+              <li>Αναγνωρίζει ένα ρεκόρ μόλις επιβεβαιώσεις το σετ.</li>
+              <li><a class="link" href="help/plate-calculator/">Οι δίσκοι για κάθε πλευρά φαίνονται δίπλα στο βάρος.</a></li>
+            </ul>
+            <a class="link" href="help/workouts/">Πώς γίνεται μια προπόνηση</a>
+          </div>
+          <div class="phone">
+            <img src="../images/logger-el-light.webp" width="780" height="1688" loading="lazy" data-shot="logger" alt="Προπόνηση σε εξέλιξη: πιέσεις πάγκου με τέσσερα σετ, τα δύο ολοκληρωμένα, και από κάτω το χρονόμετρο διαλείμματος" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="wrap split">
+          <div class="phone">
+            <img src="../images/plans-el-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Λίστα προγραμμάτων της εφαρμογής με ενεργό το Páme Ανάπτυξη" />
+          </div>
+          <div>
+            <h2>Διάλεξε έτοιμο πρόγραμμα ή φτιάξε το δικό σου</h2>
+            <p class="lead">Εννέα προγράμματα είναι του Páme και τα τρία δεν χρειάζονται μπάρα. Στο δικό σου πρόγραμμα ορίζεις ασκήσεις, σούπερ σετ και εβδομάδες αποφόρτισης.</p>
+            <ul class="list plan-list">
+              <li>
+                <strong>Páme Θεμέλια</strong>
+                <span class="note">Αρχάριο επίπεδο, 3 ημέρες την εβδομάδα</span>
+              </li>
+              <li>
+                <strong>Páme Ανάπτυξη</strong>
+                <span class="note">Αρχάριο έως μέσο επίπεδο, 4 ημέρες την εβδομάδα</span>
+              </li>
+              <li>
+                <strong>Páme Κορυφή</strong>
+                <span class="note">Προχωρημένο επίπεδο, 4 ημέρες την εβδομάδα</span>
+              </li>
+              <li>
+                <strong>Páme Στο σπίτι</strong>
+                <span class="note">Χωρίς εξοπλισμό, 3 ημέρες την εβδομάδα</span>
+              </li>
+            </ul>
+            <p class="note plans-more">Θα βρεις επίσης GZCLP, nSuns, Ice Cream Fitness, δύο προγράμματα PPL και το Dumbbell Stopgap.</p>
+            <a class="link" href="help/plans/">Σύγκριση όλων των προγραμμάτων</a>
+            <div class="ai">
+              <h3>Πρόγραμμα από την AI σου</h3>
+              <p>Το Páme ετοιμάζει οδηγίες για έναν βοηθό AI. Την απάντηση την επικολλάς στην εφαρμογή.</p>
+              <a class="link" href="plan/">Δες τη μορφή προγράμματος</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="analysis">
+        <div class="wrap">
+          <div class="analysis-panel">
+            <div class="analysis-copy">
+              <h2>Δες τι αλλάζει</h2>
+              <p class="lead">Για κάθε άσκηση βλέπεις πώς εξελίσσεται το εκτιμώμενο μέγιστό σου. Έχεις ακόμα τα ρεκόρ σου, ημερολόγιο και εβδομαδιαία αναφορά.</p>
+              <p class="lead">Η εφαρμογή μετρά τα σετ ανά μυ και συγκρίνει πόσο βάρος σηκώνεις σε πιέσεις και σε έλξεις.</p>
+              <a class="link" href="help/statistics/">Πώς διαβάζεις τα στατιστικά</a>
+              <p class="note">Όλες οι εικόνες της εφαρμογής δείχνουν ενδεικτικά δεδομένα.</p>
+            </div>
+            <div class="analysis-phones">
+              <div class="phone">
+                <img src="../images/stats-el-light.webp" width="780" height="1688" loading="lazy" data-shot="stats" alt="Στατιστικά για τα καθίσματα: γράφημα του εκτιμώμενου μέγιστου για τρεις μήνες" />
+              </div>
+              <div class="phone">
+                <img src="../images/muscles-el-light.webp" width="780" height="1688" loading="lazy" data-shot="muscles" alt="Σετ ανά μυϊκή ομάδα αυτή την εβδομάδα και η αναλογία πιέσεων προς έλξεις" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section extras" id="extras">
+        <div class="wrap">
+          <h2>Περισσότερες λειτουργίες</h2>
+          <ul class="list extras-list">
+            <li>
+              <h3>Ελεύθερη προπόνηση χωρίς πρόγραμμα</h3>
+            </li>
+            <li>
+              <h3>Σετ προθέρμανσης με βάση το βάρος εργασίας</h3>
+            </li>
+            <li>
+              <h3>Αερόβια με χρόνο, απόσταση και ρυθμό</h3>
+            </li>
+            <li>
+              <h3>Κινούμενη τρισδιάστατη φιγούρα για 272 ασκήσεις</h3>
+            </li>
+            <li>
+              <h3>Πέντε widget για την αρχική οθόνη</h3>
+            </li>
+            <li>
+              <h3>Μετάλλια σε τέσσερις βαθμίδες</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section data" id="data">
+        <div class="wrap split">
+          <div>
+            <h2>Η προπόνησή σου μένει σε σένα</h2>
+            <p class="lead">Το Páme αποθηκεύει τα πάντα στη συσκευή σου και λειτουργεί χωρίς ίντερνετ. Δεν υπάρχει λογαριασμός, διαφήμιση ή παρακολούθηση.</p>
+            <a class="link" href="help/import-export/">Μεταφορά προπονήσεων από άλλη εφαρμογή</a>
+            <a class="link" href="privacy/">Διάβασε την πολιτική απορρήτου</a>
+          </div>
+          <ul class="list data-list">
+            <li>
+              <h3>Μεταφορά</h3>
+              <p>Εισάγεις ως αρχείο το ιστορικό σου από Strong, Hevy, JEFIT, FitNotes ή Boostcamp.</p>
+            </li>
+            <li>
+              <h3>Εξαγωγή</h3>
+              <p>Εξάγεις τις προπονήσεις σου σε CSV ή όλα τα δεδομένα σε αντίγραφο ασφαλείας JSON.</p>
+            </li>
+            <li>
+              <h3>Αντίγραφο ασφαλείας</h3>
+              <p>Αν είναι ενεργό το αντίγραφο ασφαλείας του Android, ένα αντίγραφο μένει στον λογαριασμό σου Google. Εμείς δεν το βλέπουμε.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="wrap split">
+          <h2>Συχνές ερωτήσεις</h2>
+          <div class="list">
+            <details>
+              <summary>
+                <span>Είναι δωρεάν το Páme;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ναι. Προπόνηση, προγράμματα και εξαγωγή είναι δωρεάν. Στο μέλλον ίσως κοστίζουν μόνο πρόσθετες λειτουργίες, όπως συγχρονισμός ή πιο αναλυτικά στατιστικά.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Υπάρχει έκδοση για iPhone;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p><span>Προς το παρόν όχι, αλλά μπορείς να ανοίξεις το Páme στον περιηγητή. Οι προπονήσεις που καταγράφεις εκεί αποθηκεύονται μόνο σε αυτόν τον περιηγητή.</span> <a class="link" href="https://web.pamegym.app/">Άνοιγμα στον περιηγητή</a></p>
+            </details>
+            <details>
+              <summary>
+                <span>Χρειάζομαι ίντερνετ στο γυμναστήριο;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Όχι. Στην εφαρμογή Android, προπόνηση, στατιστικά και εξαγωγή λειτουργούν χωρίς σύνδεση. Η εφαρμογή στον περιηγητή χρειάζεται ίντερνετ για να ανοίξει.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Μπορώ να προπονούμαι σε λίβρες;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ναι. Αν αλλάξεις τη μονάδα σε λίβρες, η εφαρμογή υπολογίζει και με δίσκους σε λίβρες. Τις αποστάσεις τις δείχνει σε μέτρα ή πόδια.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Ποιες γλώσσες υπάρχουν;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ελληνικά, αγγλικά και γερμανικά.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Μπορώ να φέρω τις προπονήσεις μου από το Hevy ή το Strong;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Ναι. Τις εξάγεις από εκεί ως αρχείο και ανοίγεις το αρχείο στο Páme. Το ίδιο ισχύει για JEFIT, FitNotes και Boostcamp.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Τι σημαίνει προοδευτική υπερφόρτωση;</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Αυξάνεις σιγά σιγά την επιβάρυνση, με περισσότερο βάρος, περισσότερες επαναλήψεις ή περισσότερα σετ. Το Páme υπολογίζει αυτά τα βήματα με τον κανόνα του προγράμματός σου.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="wrap">
+          <div class="download-panel">
+            <div>
+              <h2>Πάμε για την επόμενη προπόνηση;</h2>
+              <p class="lead">Εγκατάστησε το Páme, διάλεξε πρόγραμμα και ξεκίνα.</p>
+              <div class="actions">
+                <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Λήψη από το Google Play</a>
+                <a class="btn btn-large btn-outline" href="https://web.pamegym.app/">Άνοιγμα στον περιηγητή</a>
+              </div>
+            </div>
+            <img class="app-icon" src="../images/app-icon.svg" width="360" height="360" loading="lazy" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
+        <nav>
+          <a href="https://web.pamegym.app/">Εφαρμογή web</a>
+          <a href="help/">Βοήθεια</a>
+          <a href="privacy/">Πολιτική απορρήτου</a>
+          <a href="plan/">Μορφή προγράμματος</a>
+        </nav>
+        <p>
+          <span>Η σελίδα δεν χρησιμοποιεί cookies και δεν φορτώνει εργαλεία παρακολούθησης.</span>
+          <span>Το Google Play είναι εμπορικό σήμα της Google LLC.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

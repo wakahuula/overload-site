@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Μορφή προγράμματος pame-plan v1 · Páme</title>
+    <meta name="description" content="Η μορφή JSON για προγράμματα προπόνησης στο Páme: δομή, πεδία, κανόνες προόδου και ένα παράδειγμα." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/el/plan/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <link rel="alternate" type="application/schema+json" href="https://pamegym.app/plan/v1.schema.json" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../styles/doc.css" />
+    <link rel="stylesheet" href="../../styles/lang-menu.css" />
+    <script type="module" src="../../scripts/lang-menu.js"></script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../" aria-label="Páme, στην αρχική σελίδα"><span>Páme</span></a>
+        <div class="doc-links"><details class="lang-menu"><summary aria-label="Γλώσσα: Ελληνικά">Ελληνικά</summary><div class="lang-menu-list"><a href="../../de/plan/" hreflang="de" lang="de">Deutsch</a><a href="../../plan/" hreflang="en" lang="en">English</a><a href="./" hreflang="el" lang="el" aria-current="true">Ελληνικά</a></div></details></div>
+      </nav>
+<h1>Μορφή προγράμματος pame-plan v1</h1>
+<p>Το Páme διαβάζει προγράμματα προπόνησης σε JSON. Ένα πρόγραμμα μπαίνει στην εφαρμογή ως αρχείο που κοινοποίησε κάποιος από το Páme (<code>Name.pame.json</code>) ή ως κείμενο με επικόλληση, για παράδειγμα η απάντηση μιας AI. Το Páme δεν περιέχει AI και δεν στέλνει τίποτα πουθενά.</p>
+<p>Στην εφαρμογή, το <strong>Προγράμματα › Εισαγωγή › Πρόγραμμα με AI</strong> γράφει οδηγίες για τη δική σου AI. Η απάντησή της επιστρέφει με <strong>Επικόλληση προγράμματος</strong>. Το Páme ελέγχει κάθε πεδίο και δείχνει τι έλαβε πριν το αποθηκεύσει.</p>
+<p>Για μηχανική ανάγνωση: <a href="../../plan/v1.schema.json">JSON Schema (draft 2020-12)</a>.</p>
+
+<h2>Δομή</h2>
+<p>Κάθε προπόνηση γράφεται μία φορά, με ένα κλειδί στο <code>workouts</code>. Οι εβδομάδες στο <code>weeks</code> είναι λίστες ημερών που δείχνουν σε αυτά τα κλειδιά. Το <code>null</code> είναι ημέρα ξεκούρασης. Αν η σειρά των εβδομάδων επαναλαμβάνεται, γράψε τη μία φορά και βάλε στο <code>repeat</code> πόσες φορές εκτελείται. Έτσι ένα πρόγραμμα δώδεκα εβδομάδων μένει σύντομο και οι εβδομάδες μπορούν και πάλι να διαφέρουν.</p>
+
+<h2>Κύρια πεδία</h2>
+<div class="table-scroll"><table>
+<tr><th>Πεδίο</th><th>Κανόνας</th></tr>
+<tr><td><code>format</code></td><td>υποχρεωτικό, ακριβώς <code>"pame-plan"</code></td></tr>
+<tr><td><code>version</code></td><td>υποχρεωτικό, ακριβώς <code>1</code>. Μεγαλύτερη έκδοση η εφαρμογή την απορρίπτει και ζητά ενημέρωση.</td></tr>
+<tr><td><code>name</code></td><td>υποχρεωτικό, 1 έως 80 χαρακτήρες</td></tr>
+<tr><td><code>description</code></td><td>προαιρετικό, έως 500 χαρακτήρες</td></tr>
+<tr><td><code>author</code></td><td>προαιρετικό, έως 80 χαρακτήρες</td></tr>
+<tr><td><code>style</code></td><td>προαιρετικό: <code>bodybuilding</code>, <code>powerbuilding</code>, <code>powerlifting</code>, <code>strongman</code>, <code>crossfit</code>, <code>calisthenics</code>, <code>general_fitness</code></td></tr>
+<tr><td><code>level</code></td><td>προαιρετικό: <code>beginner</code>, <code>intermediate</code>, <code>advanced</code></td></tr>
+<tr><td><code>unit</code></td><td>προαιρετικό, <code>kg</code> ή <code>lbs</code>, προεπιλογή <code>kg</code>. Ισχύει για κάθε βάρος του προγράμματος.</td></tr>
+<tr><td><code>workouts</code></td><td>υποχρεωτικό, 1 έως 364 προπονήσεις. Κλειδιά 1 έως 32 χαρακτήρων από <code>a-z</code>, <code>0-9</code>, <code>_</code> και <code>-</code>. Κάθε προπόνηση έχει <code>name</code> και <code>exercises</code> (1 έως 20 ασκήσεις).</td></tr>
+<tr><td><code>weeks</code></td><td>υποχρεωτικό, 1 έως 52 εβδομάδες</td></tr>
+<tr><td><code>repeat</code></td><td>προαιρετικό, 1 έως 12, προεπιλογή 1. Σύνολο εβδομάδων (<code>weeks</code> επί <code>repeat</code>) το πολύ 52.</td></tr>
+</table></div>
+<p>Μόνο σε προγράμματα που κοινοποιεί το ίδιο το Páme: <code>origin</code> (προέλευση, για τον εντοπισμό ενημερώσεων και διπλών προγραμμάτων), <code>photo</code> (data URI, JPEG, PNG ή WebP) και <code>customExercises</code> (δικές σου ασκήσεις χωρίς slug του καταλόγου).</p>
+
+<h2>Άσκηση</h2>
+<div class="table-scroll"><table>
+<tr><th>Πεδίο</th><th>Κανόνας</th></tr>
+<tr><td><code>exercise</code></td><td>υποχρεωτικό. Ένα slug από τον κατάλογο της εφαρμογής, όπως <code>bench-press</code>, ή ένα όνομα. Τα άγνωστα ονόματα το Páme τα δημιουργεί ως δικές σου ασκήσεις και τα επισημαίνει στην προεπισκόπηση.</td></tr>
+<tr><td><code>sets</code></td><td>υποχρεωτικό. Ακέραιος από 1 έως 20 ή λίστα με 1 έως 20 σετ, το καθένα με δικό του στόχο: <code>reps</code> (υποχρεωτικό, αριθμός ή <code>[min, max]</code>), το πολύ ένα από τα <code>percentTM</code> και <code>rpe</code>, και <code>amrap</code>. Ένα σετ AMRAP ανά άσκηση μπορεί να έχει <code>drivesProgression: true</code>: τότε οι επαναλήψεις του καθορίζουν τη βαθμίδα του κανόνα <code>amrap</code>. Με λίστα παραλείπεις τα <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> και, μέσα στο <code>load</code>, τα <code>percentTM</code> και <code>rpe</code>. Οι ασκήσεις με βάρος σώματος, χρόνο ή απόσταση χρησιμοποιούν το πρώτο σετ για όλα τα σετ.</td></tr>
+<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>όταν το <code>sets</code> είναι αριθμός, ακριβώς ένα από αυτά. Ακέραιος ή <code>[min, max]</code>. Επαναλήψεις 1 έως 100, δευτερόλεπτα 1 έως 3600, μέτρα 1 έως 10000.</td></tr>
+<tr><td><code>rest</code></td><td>διάλειμμα σε δευτερόλεπτα, 0 έως 900, προεπιλογή 120</td></tr>
+<tr><td><code>load</code></td><td>προαιρετικό, ακριβώς ένα από τα: <code>weight</code> (στη μονάδα <code>unit</code>), <code>percentTM</code> (1 έως 120, ποσοστό του μέγιστου προπόνησης, μόνο με <code>reps</code>), <code>rpe</code> (5 έως 10 σε βήματα του μισού)</td></tr>
+<tr><td><code>progression</code></td><td>προαιρετικό, δες παρακάτω</td></tr>
+<tr><td><code>amrapLast</code></td><td>προαιρετικό, <code>true</code>: τελευταίο σετ με όσες περισσότερες επαναλήψεις γίνεται</td></tr>
+<tr><td><code>tmFrom</code></td><td>προαιρετικό, μια άσκηση όπως στο <code>exercise</code>. Τα ποσοστά χρησιμοποιούν το μέγιστο προπόνησης αυτής της άσκησης, για παράδειγμα οι άρσεις θανάτου σούμο από τις άρσεις θανάτου. Μόνο μαζί με <code>percentTM</code>.</td></tr>
+<tr><td><code>superset</code></td><td>προαιρετικό, ετικέτα έως 8 χαρακτήρες. Ίδια ετικέτα σημαίνει σούπερ σετ.</td></tr>
+<tr><td><code>notes</code></td><td>προαιρετικό, έως 500 χαρακτήρες</td></tr>
+<tr><td><code>tier</code></td><td>προαιρετικό, <code>"T1"</code>, <code>"T2"</code> ή <code>"T3"</code>: βαθμίδα στο πρόγραμμα όπως στο GZCLP. Χωρίς αυτό η εφαρμογή δεν δείχνει ένδειξη.</td></tr>
+</table></div>
+
+<h2>Πρόοδος</h2>
+<p>Το <code>progression</code> έχει ένα <code>rule</code> και τις παραμέτρους αυτού του κανόνα. Τα βήματα βάρους είναι στη μονάδα του προγράμματος.</p>
+<div class="table-scroll"><table>
+<tr><th>Κανόνας</th><th>Παράμετροι</th></tr>
+<tr><td><code>linear</code></td><td><code>step</code>: περισσότερο βάρος μετά από κάθε ολοκληρωμένη προπόνηση. Προαιρετικό <code>ladder</code>, 1 έως 5 στάδια <code>{"sets", "reps"}</code> μετά το σχήμα της άσκησης: μια αποτυχημένη προπόνηση περνά στο επόμενο στάδιο με το ίδιο βάρος. Μετά το τελευταίο στάδιο η άσκηση επιστρέφει στο αρχικό σχήμα, με <code>resetPercent</code> (ποσοστό του τελευταίου βάρους) ή <code>resetStep</code> (τελευταίο βάρος του πρώτου σταδίου συν ένα βήμα). Μόνο με <code>sets</code> ως αριθμό και <code>reps</code> (GZCLP). Χωρίς <code>ladder</code>, προαιρετικό <code>resetAfter</code>: μετά από τόσες αποτυχίες στη σειρά το βάρος πέφτει στο <code>resetPercent</code>, μέχρι τότε μένει ίδιο (Ice Cream Fitness). Ή <code>workPercent</code>: η θέση χρησιμοποιεί αυτό το ποσοστό του βάρους εργασίας της άσκησης και δεν το αυξάνει η ίδια, π.χ. 90 την ελαφριά ημέρα. Χωρίς <code>ladder</code> και <code>workPercent</code>, προαιρετικό <code>startStep</code> με <code>startSessions</code>: οι πρώτες τόσες ολοκληρωμένες προπονήσεις ανεβαίνουν κατά <code>startStep</code>, μετά κατά <code>step</code> (Starting Strength).</td></tr>
+<tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: πρώτα επαναλήψεις έως <code>upperReps</code>, μετά περισσότερο βάρος</td></tr>
+<tr><td><code>amrap</code></td><td><code>step</code>: αύξηση με βάση το τελευταίο σετ με όσες περισσότερες επαναλήψεις γίνεται. Ή <code>tiers</code>, 1 έως 10 βαθμίδες <code>{"minReps", "step"}</code>: από <code>minReps</code> επαναλήψεις στο ανοιχτό σετ το μέγιστο προπόνησης ανεβαίνει κατά <code>step</code>, κάτω από αυτές μένει ίδιο (nSuns).</td></tr>
+<tr><td><code>rpe</code></td><td><code>targetRpe</code>, <code>tolerance</code></td></tr>
+<tr><td><code>rir</code></td><td><code>targetRir</code>, <code>tolerance</code></td></tr>
+<tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> ή <code>weight</code>), μόνο με <code>reps</code></td></tr>
+<tr><td><code>cycle</code></td><td><code>cycleSteps</code>, <code>cycleReps</code>: μία τιμή ανά εβδομάδα του κύκλου</td></tr>
+<tr><td><code>time</code></td><td><code>stepSeconds</code>, <code>maxSeconds</code></td></tr>
+<tr><td><code>distance</code></td><td><code>stepDistance</code>, <code>maxDistance</code></td></tr>
+<tr><td><code>none</code></td><td>καμία αύξηση</td></tr>
+</table></div>
+
+<h2>Εβδομάδα</h2>
+<p>Κάθε εβδομάδα έχει <code>days</code> με 1 έως 7 στοιχεία: ένα κλειδί προπόνησης ή <code>null</code> για ημέρα ξεκούρασης. Το <code>"deload": true</code> ορίζει εβδομάδα αποφόρτισης.</p>
+
+<h2>Πώς ελέγχει το Páme</h2>
+<ul>
+<li>Κείμενο έως 2 MB. Αν υπάρχει κείμενο πριν ή μετά το JSON, το Páme παίρνει το πρώτο μπλοκ κώδικα ή ό,τι βρίσκεται από το πρώτο <code>{</code> έως το τελευταίο <code>}</code>.</li>
+<li>Τα άγνωστα πεδία είναι σφάλματα και δεν αγνοούνται σιωπηλά. Διαφορετικά κανείς δεν θα πρόσεχε ένα <code>"weight_kg"</code> στη θέση του <code>"load"</code>.</li>
+<li>Διασταυρώσεις: κάθε κλειδί στο <code>days</code> υπάρχει στο <code>workouts</code>, κάθε προπόνηση εμφανίζεται σε τουλάχιστον μία εβδομάδα και το πρόγραμμα έχει τουλάχιστον μία ημέρα προπόνησης.</li>
+<li>Τα σφάλματα συγκεντρώνονται μαζί με τη διαδρομή τους, για παράδειγμα <code>workouts.upper.exercises[2].sets: χρειάζεται ακέραιος από 1 έως 20 (βρέθηκε: "4-5")</code>. Με «Αντιγραφή σφαλμάτων» τα δίνεις πίσω στην AI μαζί με ένα σύντομο αίτημα.</li>
+</ul>
+
+<h2>Παράδειγμα</h2>
+<pre><code>{
+  &quot;format&quot;: &quot;pame-plan&quot;,
+  &quot;version&quot;: 1,
+  &quot;name&quot;: &quot;Όλο το σώμα A/B&quot;,
+  &quot;level&quot;: &quot;beginner&quot;,
+  &quot;unit&quot;: &quot;kg&quot;,
+  &quot;workouts&quot;: {
+    &quot;a&quot;: {
+      &quot;name&quot;: &quot;Όλο το σώμα A&quot;,
+      &quot;exercises&quot;: [
+        {
+          &quot;exercise&quot;: &quot;squat&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: 5,
+          &quot;rest&quot;: 180,
+          &quot;load&quot;: {
+            &quot;weight&quot;: 60
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;linear&quot;,
+            &quot;step&quot;: 2.5
+          }
+        },
+        {
+          &quot;exercise&quot;: &quot;bench-press&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            8,
+            10
+          ],
+          &quot;rest&quot;: 120,
+          &quot;load&quot;: {
+            &quot;rpe&quot;: 8
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;double&quot;,
+            &quot;upperReps&quot;: 10,
+            &quot;step&quot;: 2.5
+          }
+        },
+        {
+          &quot;exercise&quot;: &quot;plank&quot;,
+          &quot;sets&quot;: 3,
+          &quot;seconds&quot;: 45,
+          &quot;rest&quot;: 60
+        }
+      ]
+    },
+    &quot;b&quot;: {
+      &quot;name&quot;: &quot;Όλο το σώμα B&quot;,
+      &quot;exercises&quot;: [
+        {
+          &quot;exercise&quot;: &quot;deadlift&quot;,
+          &quot;sets&quot;: 1,
+          &quot;reps&quot;: 5,
+          &quot;rest&quot;: 180,
+          &quot;load&quot;: {
+            &quot;weight&quot;: 80
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;linear&quot;,
+            &quot;step&quot;: 5
+          },
+          &quot;amrapLast&quot;: true
+        },
+        {
+          &quot;exercise&quot;: &quot;pull-up&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            5,
+            8
+          ],
+          &quot;rest&quot;: 120,
+          &quot;superset&quot;: &quot;A&quot;
+        },
+        {
+          &quot;exercise&quot;: &quot;overhead-press&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            8,
+            10
+          ],
+          &quot;rest&quot;: 120,
+          &quot;superset&quot;: &quot;A&quot;
+        }
+      ]
+    }
+  },
+  &quot;weeks&quot;: [
+    {
+      &quot;days&quot;: [
+        &quot;a&quot;,
+        null,
+        &quot;b&quot;,
+        null,
+        &quot;a&quot;,
+        null,
+        null
+      ]
+    },
+    {
+      &quot;days&quot;: [
+        &quot;b&quot;,
+        null,
+        &quot;a&quot;,
+        null,
+        &quot;b&quot;,
+        null,
+        null
+      ]
+    }
+  ],
+  &quot;repeat&quot;: 2
+}</code></pre>
+    </main>
+  </body>
+</html>

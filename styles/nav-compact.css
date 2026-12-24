@@ -1,0 +1,46 @@
+/**
+ * Kopfzeile mit Menüknopf. Ab welcher Breite sie gilt, steht am <link> der Startseiten:
+ * Griechische Wörter sind länger und brauchen das Menü früher (`NAV_BREAKPOINTS` in
+ * `tools/build-langs.mjs`).
+ */
+
+.nav-toggle {
+  display: inline-grid;
+}
+
+.nav-controls {
+  margin-left: auto;
+}
+
+.nav-menu {
+  position: absolute;
+  inset: var(--nav-h) 0 auto;
+  display: none;
+  padding: 8px 12px 20px;
+  background: var(--bg);
+  box-shadow: 0 24px 32px -20px rgb(13 21 48 / 0.35);
+}
+
+.nav.is-open .nav-menu {
+  display: block;
+}
+
+.nav-links {
+  flex-direction: column;
+}
+
+.nav-prefs {
+  padding: 12px 14px 0;
+}
+
+.nav-links a {
+  padding: 14px;
+}
+
+/* Die Sprachwahl steht hier ganz unten, die Liste öffnet nach oben. */
+.nav-prefs .lang-menu-list {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 4px);
+  left: 0;
+}
