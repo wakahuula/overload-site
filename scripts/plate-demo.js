@@ -1,6 +1,6 @@
 /** Scheiben pro Seite, gerechnet in Kilogramm oder Pfund und gezeichnet wie in der App. */
 
-import { calculatePlates, formatWeight, kgToLb, lbToKg, plateColorToken } from './plate-math.js';
+import { formatWeight, kgToLb, lbToKg, plateColorToken, platesPerSide } from './plate-math.js';
 import { getLang, t } from './i18n.js';
 
 const LIMITS = {
@@ -62,7 +62,7 @@ export function initPlateDemo() {
     range.value = String(value);
     range.style.setProperty('--fill', `${((value - min) / (max - min)) * 100}%`);
 
-    const { perSide } = calculatePlates(value, { unit });
+    const perSide = platesPerSide(value, unit);
     const format = (n) => formatWeight(n, unit === 'lb' ? 'lbs' : 'kg', getLang());
     valueEl.textContent = format(value);
     range.setAttribute('aria-valuetext', format(value));

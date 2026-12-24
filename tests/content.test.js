@@ -9,16 +9,12 @@ test('alle Sprachen haben dieselben Schluessel', () => {
   }
 });
 
-test('jede Sprache ist gefuellt und enthaelt nur Strings', () => {
+test('kein Text ist leer', () => {
   for (const lang of LANGS) {
-    const entries = Object.entries(content[lang]);
-    assert.ok(entries.length > 50, `${lang} hat zu wenige Keys`);
-    for (const [key, value] of entries) {
-      assert.equal(typeof value, 'string', `${lang}.${key} ist kein String`);
-      assert.ok(value.trim().length > 0, `${lang}.${key} ist leer`);
+    for (const [key, value] of Object.entries(content[lang])) {
+      assert.ok(value.trim(), `${lang}.${key} ist leer`);
     }
   }
-  assert.deepEqual(LANGS, ['de', 'en', 'el']);
 });
 
 test('keine Gedankenstriche, Platzhalter oder erfundenen Store-Behauptungen', () => {

@@ -10,12 +10,8 @@
  * Farbe ihres Gewichts, unabhängig davon, ob sie in kg oder lb geladen wird.
  */
 
-export const RACKS = Object.freeze({
-  kg: Object.freeze([25, 20, 15, 10, 5, 2.5, 1.25]),
-  lb: Object.freeze([45, 35, 25, 10, 5, 2.5]),
-});
-
-export const BAR = Object.freeze({ kg: 20, lb: 45 });
+const RACKS = { kg: [25, 20, 15, 10, 5, 2.5, 1.25], lb: [45, 35, 25, 10, 5, 2.5] };
+const BAR = { kg: 20, lb: 45 };
 
 const KG_PER_LB = 2.2046226218;
 
@@ -27,54 +23,22 @@ export function lbToKg(lb) {
   return lb / KG_PER_LB;
 }
 
-const toHundredths = (value) => Math.round(value * 100);
-const fromHundredths = (value) => value / 100;
-
 /**
- * Verteilt eine Gesamtlast auf die beiden Stangenseiten.
+ * Scheiben für eine Seite der Stange, die schwerste zuerst.
  *
- * @param {number} total Zielgewicht in der aktiven Einheit
- * @param {{ unit?: 'kg' | 'lb', barWeight?: number }} [options]
- * @returns {{
- *   unit: 'kg' | 'lb',
- *   total: number,
- *   barWeight: number,
- *   perSide: number[],
- *   perSideWeight: number,
- *   loadedWeight: number,
- *   remainder: number,
- * }}
- *   `remainder` ist das Restgewicht **pro Seite**, das sich mit dem Inventar
- *   nicht mehr laden lässt.
+ * @param {number} total Gewicht samt Stange, in der Einheit
+ * @param {'kg' | 'lb'} unit
  */
-export function calculatePlates(total, { unit = 'kg', barWeight } = {}) {
-  const bar = barWeight ?? BAR[unit];
-  const inventory = [...RACKS[unit]].sort((a, b) => b - a);
-
-  const barH = toHundredths(bar);
-  const totalH = Math.max(toHundredths(total), barH);
-  let remainingH = Math.round((totalH - barH) / 2);
-
-  const perSide = [];
-  for (const plate of inventory) {
-    const plateH = toHundredths(plate);
-    while (remainingH >= plateH && perSide.length < 12) {
-      perSide.push(plate);
-      remainingH -= plateH;
+export function platesPerSide(total, unit) {
+  let remaining = Math.round(((total - BAR[unit]) / 2) * 100);
+  const plates = [];
+  for (const plate of RACKS[unit]) {
+    while (remaining >= plate * 100) {
+      plates.push(plate);
+      remaining -= plate * 100;
     }
   }
-
-  const loadedH = barH + 2 * (Math.round((totalH - barH) / 2) - remainingH);
-
-  return {
-    unit,
-    total: fromHundredths(totalH),
-    barWeight: bar,
-    perSide,
-    perSideWeight: fromHundredths(Math.round((totalH - barH) / 2) - remainingH),
-    loadedWeight: fromHundredths(loadedH),
-    remainder: fromHundredths(remainingH),
-  };
+  return plates;
 }
 
 /**

@@ -12,6 +12,8 @@ node tools/build-langs.mjs   # schreibt de/index.html und el/index.html neu
 npm test
 ```
 
+GitHub führt `npm test` bei jedem Pull Request aus (`.github/workflows/test.yml`). Ein Test muss einen echten Fehler finden können. Werte aus dem Code zu wiederholen zählt nicht.
+
 ## Aufbau
 
 - Englisch ist die Standardsprache und liegt an der Wurzel. Deutsch liegt unter `de/` und Griechisch unter `el/`, mit denselben englischen Seitennamen: `help/plans/`, `de/help/plans/` und `el/help/plans/`. In Adressen steht nur Englisch.
@@ -23,7 +25,7 @@ npm test
 - `llms.txt` fasst die App für KI-Assistenten zusammen und verlinkt die englischen Seiten und das Plan-Format.
 - `scripts/progression.js` rechnet die Demo zur Steigerung auf der Startseite. Regeln und Zahlen der vier Pläne stammen aus `programs.ts` und `utils/progression.ts` der App. Ändert sich dort eine Regel, muss sie hier nachgezogen werden.
 - Der Scheibenrechner steht in der Hilfe unter `help/plate-calculator/`, auch unter `de/` und `el/`. `styles/controls.css` enthält die Bedienelemente, die Startseite und Hilfe teilen.
-- Das Sprachmenü schreibt `tools/build-langs.mjs` in jede Seite. Eine neue Sprache kommt in `LANGS`, `LANG_NAMES` und `content` (`scripts/content.js`) sowie in `TRANSLATIONS` und `LOCALES` (`tools/build-langs.mjs`). Aussehen und Verhalten stehen in `styles/lang-menu.css` und `scripts/lang-menu.js`.
+- Das Sprachmenü schreibt `tools/build-langs.mjs` in jede Seite. Eine neue Sprache kommt in `LANG_NAMES` und `content` (`scripts/content.js`) sowie in `LOCALES` (`tools/build-langs.mjs`). Aussehen und Verhalten stehen in `styles/lang-menu.css` und `scripts/lang-menu.js`.
 - `styles/nav-compact.css` ist die Kopfzeile mit Menüknopf. Griechisch klappt früher ein, die Breite steht in `tools/build-langs.mjs`.
 - `styles/tokens.css` enthält Farben, Schriften, Radien und das Logo. Die Werte stammen aus `src/shared/theme.ts` der App.
 - `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. `climb.webp` ist die Szene `pame-aufbau` aus dem Repo `overload-avatar`, mit 1120 statt 420 Pixeln gerendert. `og.jpg`, `og-de.jpg` und `og-el.jpg` sind die Vorschaubilder für geteilte Links. `wordmark.svg` (Stamm und Buchstaben) und `feathers.svg` (Federn) bilden zusammen das Logo, `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon. Die Pfade stammen aus `src/shared/components/wordmark.ts` der App.
