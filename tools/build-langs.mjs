@@ -9,7 +9,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { LANG_NAMES, content } from '../scripts/content.js';
+import { LANGS, LANG_NAMES, content } from '../scripts/content.js';
 
 const SITE = 'https://pamegym.app/';
 const LOCALES = { en: 'en_US', de: 'de_DE', el: 'el_GR' };
@@ -18,7 +18,7 @@ const LOCALES = { en: 'en_US', de: 'de_DE', el: 'el_GR' };
 const NAV_BREAKPOINTS = { el: 1279 };
 
 /** Sprachen mit eigenem Ordner. Englisch liegt an der Wurzel. */
-export const TRANSLATIONS = ['de', 'el'];
+export const TRANSLATIONS = LANGS.filter((lang) => lang !== 'en');
 
 const escape = (text) =>
   text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

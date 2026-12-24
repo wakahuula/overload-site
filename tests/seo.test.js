@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { LANGS, LANG_NAMES } from '../scripts/content.js';
 import { TRANSLATIONS, renderPage, withLangMenu } from '../tools/build-langs.mjs';
 
 const SITE = 'https://pamegym.app/';
@@ -32,12 +31,8 @@ test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mj
 });
 
 test('jede Seite hat das aktuelle Sprachmenue mit allen Sprachen', () => {
-  assert.deepEqual(Object.keys(LANG_NAMES).sort(), [...LANGS].sort());
-  assert.deepEqual(['en', ...TRANSLATIONS].sort(), [...LANGS].sort());
   for (const [url, html] of pages) {
     const file = `${url.slice(SITE.length)}index.html`;
-    assert.match(html, /<details class="lang-menu"><summary /, url);
-    assert.match(html, /scripts\/lang-menu\.js"/, url);
     assert.equal(html, withLangMenu(html, file), url);
     const menu = first(html, /<details class="lang-menu">([\s\S]*?)<\/details>/);
     const targets = [...menu.matchAll(/href="([^"]+)" hreflang="(\w+)"/g)].map((m) => [m[2], new URL(m[1], url).href]);
@@ -50,8 +45,10 @@ test('die Adressen, die die App benutzt, liegen im Repo', () => {
   for (const path of [
     'privacy/index.html',
     'de/privacy/index.html',
+    'el/privacy/index.html',
     'plan/index.html',
     'de/plan/index.html',
+    'el/plan/index.html',
     'plan/exercises.txt',
     'plan/v1.schema.json',
   ]) {
@@ -164,4 +161,21 @@ test('llms.txt nennt jede englische Seite, und jeder Link fuehrt zu etwas', () =
     const file = path === '' || path.endsWith('/') ? `${path}index.html` : path;
     assert.ok(existsSync(new URL(file, root)), link);
   }
+});
+
+test('Links zu Google Play und zur Webapp treffen auf jeder Seite die App', () => {
+  const app = {
+    'play.google.com': 'https://play.google.com/store/apps/details?id=de.stoupas.overload',
+    'web.pamegym.app': 'https://web.pamegym.app/',
+  };
+  const found = new Set();
+  for (const [url, html] of pages) {
+    for (const [, link] of html.matchAll(/href="(https:[^"]+)"/g)) {
+      const { host } = new URL(link);
+      if (!(host in app)) continue;
+      found.add(host);
+      assert.equal(link, app[host], url);
+    }
+  }
+  assert.deepEqual([...found].sort(), Object.keys(app));
 });

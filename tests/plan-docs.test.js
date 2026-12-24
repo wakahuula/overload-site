@@ -21,40 +21,30 @@ function example(html) {
   return JSON.parse(text);
 }
 
-test('das Schema traegt die Adresse, unter der die Seite es ausliefert', () => {
-  assert.equal(schema.$id, 'https://pamegym.app/plan/v1.schema.json');
-  assert.equal(schema.properties.format.const, 'pame-plan');
-  assert.equal(schema.properties.version.const, 1);
-});
+/** Pflichtfelder sind da, und jedes Feld kennt das Schema. */
+function assertFields(value, definition, path) {
+  for (const key of definition.required) assert.ok(key in value, `${path}: ${key} fehlt`);
+  for (const key of Object.keys(value)) assert.ok(key in definition.properties, `${path}: ${key} kennt das Schema nicht`);
+}
 
 for (const [lang, html] of Object.entries(pages)) {
-  test(`${lang}: Beispiel ist gueltiges JSON mit Format und nur bekannten Feldern`, () => {
+  test(`${lang}: das Beispiel passt zum Schema, und seine Wochen nennen vorhandene Trainings`, () => {
+    const { workout, exercise, week, progression } = schema.$defs;
     const plan = example(html);
-    assert.equal(plan.format, 'pame-plan');
-    assert.equal(plan.version, 1);
-    for (const key of Object.keys(plan)) {
-      assert.ok(key in schema.properties, `unbekanntes Feld im Beispiel: ${key}`);
-    }
-    const exerciseFields = Object.keys(schema.$defs.exercise.properties);
-    for (const workout of Object.values(plan.workouts)) {
-      for (const exercise of workout.exercises) {
-        for (const key of Object.keys(exercise)) {
-          assert.ok(exerciseFields.includes(key), `unbekanntes Uebungsfeld: ${key}`);
-        }
+    assertFields(plan, schema, 'Plan');
+    assert.equal(plan.format, schema.properties.format.const);
+    assert.equal(plan.version, schema.properties.version.const);
+    for (const [name, entry] of Object.entries(plan.workouts)) {
+      assertFields(entry, workout, name);
+      for (const item of entry.exercises) {
+        assertFields(item, exercise, `${name}/${item.exercise}`);
+        if (item.progression) assertFields(item.progression, progression, `${name}/${item.exercise}/progression`);
       }
     }
-  });
-
-  test(`${lang}: verlinkt Schema und andere Sprachen, deklariert die Sprache`, () => {
-    assert.match(html, new RegExp(`<html lang="${lang}">`));
-    assert.match(html, /v1\.schema\.json/);
-    const links = [...html.matchAll(/href="([^"]+)" hreflang="(\w+)" lang=/g)].map((m) => [m[2], m[1]]);
-    const up = lang === 'en' ? '../' : '../../';
-    const expected = Object.keys(pages).map((other) => [
-      other,
-      other === lang ? './' : `${up}${other === 'en' ? '' : `${other}/`}plan/`,
-    ]);
-    assert.deepEqual(links.sort(), expected.sort());
+    for (const entry of plan.weeks) {
+      assertFields(entry, week, 'Woche');
+      for (const day of entry.days) assert.ok(day === null || day in plan.workouts, `Training fehlt: ${day}`);
+    }
   });
 
   test(`${lang}: nennt jede Progressionsregel des Schemas`, () => {

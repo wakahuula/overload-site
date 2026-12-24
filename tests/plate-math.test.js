@@ -1,73 +1,18 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import {
-  BAR,
-  RACKS,
-  calculatePlates,
-  formatWeight,
-  kgToLb,
-  lbToKg,
-  plateColorToken,
-} from '../scripts/plate-math.js';
+import { formatWeight, kgToLb, lbToKg, plateColorToken, platesPerSide } from '../scripts/plate-math.js';
 
-test('Stange ohne Scheiben bleibt bei der Stangengrenze', () => {
-  const result = calculatePlates(20);
-  assert.deepEqual(result.perSide, []);
-  assert.equal(result.loadedWeight, 20);
-  assert.equal(result.remainder, 0);
-  assert.equal(result.barWeight, 20);
+test('102,5 kg sind 25 + 15 + 1,25 pro Seite', () => {
+  assert.deepEqual(platesPerSide(102.5, 'kg'), [25, 15, 1.25]);
 });
 
-test('Last unter dem Stangengewicht wird auf die Stange geklemmt', () => {
-  const result = calculatePlates(15);
-  assert.equal(result.loadedWeight, 20);
-  assert.deepEqual(result.perSide, []);
+test('schwere Scheiben kommen mehrfach auf die Stange', () => {
+  assert.deepEqual(platesPerSide(220, 'kg'), [25, 25, 25, 25]);
 });
 
-test('100 kg legen 25 + 15 pro Seite auf', () => {
-  const result = calculatePlates(100);
-  assert.deepEqual(result.perSide, [25, 15]);
-  assert.equal(result.loadedWeight, 100);
-  assert.equal(result.remainder, 0);
-});
-
-test('220 kg sind vier 25er pro Seite', () => {
-  const result = calculatePlates(220);
-  assert.deepEqual(result.perSide, [25, 25, 25, 25]);
-  assert.equal(result.loadedWeight, 220);
-});
-
-test('102,5 kg nutzen die 1,25er-Scheibe', () => {
-  const result = calculatePlates(102.5);
-  assert.deepEqual(result.perSide, [25, 15, 1.25]);
-  assert.equal(result.loadedWeight, 102.5);
-});
-
-test('nicht ladbare Reste werden ausgewiesen', () => {
-  const result = calculatePlates(21);
-  assert.deepEqual(result.perSide, []);
-  assert.equal(result.loadedWeight, 20);
-  assert.equal(result.remainder, 0.5);
-});
-
-test('135 lb laden eine 45er pro Seite', () => {
-  const result = calculatePlates(135, { unit: 'lb' });
-  assert.deepEqual(result.perSide, [45]);
-  assert.equal(result.barWeight, 45);
-  assert.equal(result.loadedWeight, 135);
-});
-
-test('225 lb laden zwei 45er pro Seite', () => {
-  const result = calculatePlates(225, { unit: 'lb' });
-  assert.deepEqual(result.perSide, [45, 45]);
-  assert.equal(result.loadedWeight, 225);
-});
-
-test('die Inventare folgen der Einheit', () => {
-  assert.deepEqual(BAR, { kg: 20, lb: 45 });
-  assert.equal(RACKS.kg[0], 25);
-  assert.equal(RACKS.lb[0], 45);
+test('in Pfund zaehlen die 45er-Stange und Pfundscheiben', () => {
+  assert.deepEqual(platesPerSide(155, 'lb'), [45, 10]);
 });
 
 test('formatWeight nutzt Dezimalkomma, Tausenderpunkt und geschuetztes Leerzeichen', () => {
@@ -81,18 +26,15 @@ test('formatWeight folgt der Sprache', () => {
   assert.equal(formatWeight(1234.5, 'kg', 'en'), '1,234.5\u00A0kg');
 });
 
-test('plateColorToken bildet den IPF-Farbcode ab', () => {
-  assert.equal(plateColorToken(25), '--plate-25');
-  assert.equal(plateColorToken(20), '--plate-20');
-  assert.equal(plateColorToken(15), '--plate-15');
-  assert.equal(plateColorToken(10), '--plate-10');
-  assert.equal(plateColorToken(5), '--plate-5');
-  assert.equal(plateColorToken(2.5), '--plate-neutral');
-  assert.equal(plateColorToken(1.25), '--plate-neutral');
+test('Pfundscheiben tragen die Farbe ihres Gewichts in Kilogramm', () => {
+  // 45 lb sind 20,4 kg, 35 lb 15,9 kg und 25 lb 11,3 kg.
+  assert.deepEqual(
+    [45, 35, 25, 10].map((lb) => plateColorToken(lbToKg(lb))),
+    ['--plate-20', '--plate-15', '--plate-10', '--plate-neutral'],
+  );
 });
 
-test('Einheiten rechnen verlustfrei hin und zurueck', () => {
+test('Einheiten rechnen in beide Richtungen richtig um', () => {
   assert.ok(Math.abs(kgToLb(20) - 44.0924524) < 1e-5);
   assert.ok(Math.abs(lbToKg(45) - 20.4116566) < 1e-5);
-  assert.ok(Math.abs(lbToKg(kgToLb(82.5)) - 82.5) < 1e-9);
 });

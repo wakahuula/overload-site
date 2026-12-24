@@ -47,6 +47,7 @@ a {
   font-weight: 800;
   font-size: clamp(32px, 6vw, 48px);
   line-height: 1.05;
+  overflow-wrap: break-word;
   letter-spacing: -0.015em;
   margin: 0 0 16px;
   text-wrap: balance;
@@ -78,6 +79,8 @@ a {
   color: var(--text);
   padding: 1px 5px;
   border-radius: var(--r-badge);
+  /* Lange Pfade brechen auf schmalen Bildschirmen um. */
+  overflow-wrap: anywhere;
 }
 
 .doc pre {
