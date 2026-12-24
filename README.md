@@ -1,6 +1,6 @@
-# KALYDON-Website
+# Páme-Website
 
-Die Website zur Android-App KALYDON: https://kalydon.app/
+Die Website zur Android-App Páme: https://pamegym.app/
 
 Cloudflare Workers liefert die Dateien bei jedem Merge auf `main` direkt aus dem Repo aus. `wrangler.jsonc` legt Projektname und Domains fest. Eine Datei, die nicht auf die Website gehört, kommt in `.assetsignore`. Es gibt keine Abhängigkeiten. Erzeugt wird nur `de/index.html`, die Datei liegt fertig im Repo.
 
@@ -24,7 +24,8 @@ npm test
 - `scripts/progression.js` rechnet die Demo zur Steigerung auf der Startseite. Regeln und Zahlen der vier Pläne stammen aus `programs.ts` und `utils/progression.ts` der App. Ändert sich dort eine Regel, muss sie hier nachgezogen werden.
 - Der Scheibenrechner steht in der Hilfe unter `help/plate-calculator/` und `de/help/plate-calculator/`. `styles/controls.css` enthält die Bedienelemente, die Startseite und Hilfe teilen.
 - `styles/tokens.css` enthält Farben, Schriften, Radien und das Logo. Die Werte stammen aus `src/shared/theme.ts` der App.
-- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. `climb.webp` ist die Szene `kalydon-aufbau` aus dem Repo `overload-avatar`, mit 1120 statt 420 Pixeln gerendert. `og.jpg` und `og-de.jpg` sind die Vorschaubilder für geteilte Links. `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon aus `scripts/brand/icons/app-icon.svg` der App.
+- `images/` enthält die App-Bilder als `<ansicht>-<sprache>-<farbschema>.webp`, 780 × 1688 Pixel, mit Beispieldaten. `climb.webp` ist die Szene `pame-aufbau` aus dem Repo `overload-avatar`, mit 1120 statt 420 Pixeln gerendert. `og.jpg` und `og-de.jpg` sind die Vorschaubilder für geteilte Links. `wordmark.svg` (Stamm und Buchstaben) und `feathers.svg` (Federn) bilden zusammen das Logo, `app-icon.svg` und `apple-touch-icon.png` sind das App-Icon. Die Pfade stammen aus `src/shared/components/wordmark.ts` der App.
+- `_headers` enthält die Sicherheits-Header, die Cloudflare mitschickt. Die Content Security Policy erlaubt Skripte in den Seiten nur über ihre Prüfsumme. Wer eines ändert, trägt die neue Summe ein, sonst schlägt `npm test` fehl.
 
 ## Adressen, die die App benutzt
 

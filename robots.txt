@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kalydon.app/sitemap.xml
+Sitemap: https://pamegym.app/sitemap.xml

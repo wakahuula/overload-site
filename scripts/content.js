@@ -9,7 +9,7 @@ export const LANGS = ['de', 'en'];
 
 export const content = {
   de: {
-    'meta.title': 'KALYDON: Krafttraining-App und Trainingstagebuch für Android',
+    'meta.title': 'Páme: Krafttraining-App und Trainingstagebuch für Android',
     'meta.description':
       'Kostenlose Krafttraining-App mit automatischer Steigerung, Pausentimer, Scheibenrechner und Trainingsplänen. Für Android, offline, ohne Konto und Werbung.',
     skip: 'Zum Inhalt springen',
@@ -29,7 +29,7 @@ export const content = {
     'hero.title1': 'Stärker,',
     'hero.title2': 'Stück für Stück.',
     'hero.lead':
-      'KALYDON ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
+      'Páme ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
     'hero.cta': 'Bei Google Play installieren',
     'hero.web': 'Im Browser öffnen',
     'hero.note': 'Kostenlos für Android und im Browser, ohne Konto und ohne Werbung.',
@@ -95,11 +95,11 @@ export const content = {
 
     'plans.title': 'Nimm einen fertigen Plan oder bau deinen eigenen',
     'plans.lead':
-      'Neun Pläne sind von KALYDON, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.',
-    'plans.name1': 'Kalydon Fundament',
-    'plans.name2': 'Kalydon Aufbau',
-    'plans.name4': 'Kalydon Gipfel',
-    'plans.name7': 'Kalydon Heimspiel',
+      'Neun Pläne sind von Páme, drei davon kommen ohne Langhantel aus. Im Builder legst du Übungen, Supersätze und Deload-Wochen selbst fest.',
+    'plans.name1': 'Páme Fundament',
+    'plans.name2': 'Páme Aufbau',
+    'plans.name4': 'Páme Gipfel',
+    'plans.name7': 'Páme Heimspiel',
     'plans.home7': 'Ohne Geräte, 3 Tage pro Woche',
     'plans.level1': 'Einsteiger, 3 Tage pro Woche',
     'plans.level2': 'Einsteiger bis Mittel, 4 Tage pro Woche',
@@ -109,9 +109,9 @@ export const content = {
     'plans.linkHref': 'de/help/plans/',
     'plans.aiTitle': 'Plan von deiner KI',
     'plans.aiText':
-      'KALYDON schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.',
+      'Páme schreibt dir einen Prompt für einen KI-Assistenten. Die Antwort fügst du in der App wieder ein.',
     'plans.aiLink': 'Plan-Format ansehen',
-    'plans.shotAlt': 'Planliste der App mit dem aktiven Plan Kalydon Aufbau',
+    'plans.shotAlt': 'Planliste der App mit dem aktiven Plan Páme Aufbau',
 
     'analysis.title': 'Sieh, was sich tut',
     'analysis.lead':
@@ -133,7 +133,7 @@ export const content = {
 
     'data.title': 'Dein Training bleibt bei dir',
     'data.lead':
-      'KALYDON speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.',
+      'Páme speichert alles auf deinem Gerät und läuft ohne Internet. Es gibt kein Konto, keine Werbung und kein Tracking.',
     'data.importTitle': 'Umziehen',
     'data.importText':
       'Deinen Verlauf aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp importierst du als Datei.',
@@ -147,12 +147,12 @@ export const content = {
     'data.privacyLink': 'Datenschutzerklärung lesen',
 
     'faq.title': 'Häufige Fragen',
-    'faq.q1': 'Ist KALYDON kostenlos?',
+    'faq.q1': 'Ist Páme kostenlos?',
     'faq.a1':
       'Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.',
-    'faq.q2': 'Gibt es KALYDON für das iPhone?',
+    'faq.q2': 'Gibt es Páme für das iPhone?',
     'faq.a2':
-      'Zurzeit nicht. Du kannst KALYDON aber im Browser öffnen. Trainings, die du dort einträgst, sind nur in diesem Browser gespeichert.',
+      'Zurzeit nicht. Du kannst Páme aber im Browser öffnen. Trainings, die du dort einträgst, sind nur in diesem Browser gespeichert.',
     'faq.q3': 'Brauche ich im Studio Internet?',
     'faq.a3':
       'Nein. In der Android-App laufen Training, Statistik und Export offline. Die Webapp braucht zum Öffnen Internet.',
@@ -162,12 +162,12 @@ export const content = {
     'faq.q5': 'Welche Sprachen gibt es?',
     'faq.a5': 'Deutsch und Englisch.',
     'faq.q6': 'Kann ich meine Trainings aus Hevy oder Strong mitnehmen?',
-    'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in KALYDON. Das geht auch mit JEFIT, FitNotes und Boostcamp.',
+    'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in Páme. Das geht auch mit JEFIT, FitNotes und Boostcamp.',
     'faq.q7': 'Was heißt Progressive Overload?',
-    'faq.a7': 'Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. KALYDON rechnet diese Schritte nach der Regel deines Plans aus.',
+    'faq.a7': 'Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. Páme rechnet diese Schritte nach der Regel deines Plans aus.',
 
     'download.title': 'Bereit für die nächste Einheit?',
-    'download.lead': 'Installiere KALYDON, wähl einen Plan und leg los.',
+    'download.lead': 'Installiere Páme, wähl einen Plan und leg los.',
 
     'footer.privacy': 'Datenschutzerklärung',
     'footer.privacyHref': 'de/privacy/',
@@ -180,7 +180,7 @@ export const content = {
   },
 
   en: {
-    'meta.title': 'KALYDON: workout tracker and gym log for Android',
+    'meta.title': 'Páme: workout tracker and gym log for Android',
     'meta.description':
       'Free workout tracker with automatic progression, rest timer, plate calculator and training plans. For Android, offline, no account and no ads.',
     skip: 'Skip to content',
@@ -200,7 +200,7 @@ export const content = {
     'hero.title1': 'Stronger,',
     'hero.title2': 'step by step.',
     'hero.lead':
-      'KALYDON is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
+      'Páme is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
     'hero.cta': 'Get it on Google Play',
     'hero.web': 'Open in browser',
     'hero.note': 'Free for Android and in the browser, with no account and no ads.',
@@ -262,11 +262,11 @@ export const content = {
 
     'plans.title': 'Pick a ready-made plan or build your own',
     'plans.lead':
-      'Nine plans are by KALYDON, and three of them need no barbell. In the builder you set exercises, supersets and deload weeks yourself.',
-    'plans.name1': 'Kalydon Foundation',
-    'plans.name2': 'Kalydon Build',
-    'plans.name4': 'Kalydon Summit',
-    'plans.name7': 'Kalydon Home Game',
+      'Nine plans are by Páme, and three of them need no barbell. In the builder you set exercises, supersets and deload weeks yourself.',
+    'plans.name1': 'Páme Foundation',
+    'plans.name2': 'Páme Build',
+    'plans.name4': 'Páme Summit',
+    'plans.name7': 'Páme Home Game',
     'plans.home7': 'No equipment, 3 days a week',
     'plans.level1': 'Beginner, 3 days a week',
     'plans.level2': 'Beginner to intermediate, 4 days a week',
@@ -276,9 +276,9 @@ export const content = {
     'plans.linkHref': 'help/plans/',
     'plans.aiTitle': 'A plan from your AI',
     'plans.aiText':
-      'KALYDON writes a prompt for an AI assistant. You paste the answer back into the app.',
+      'Páme writes a prompt for an AI assistant. You paste the answer back into the app.',
     'plans.aiLink': 'See the plan format',
-    'plans.shotAlt': 'Plan list of the app with Kalydon Build as the active plan',
+    'plans.shotAlt': 'Plan list of the app with Páme Build as the active plan',
 
     'analysis.title': 'See what changes',
     'analysis.lead':
@@ -300,7 +300,7 @@ export const content = {
 
     'data.title': 'Your training stays with you',
     'data.lead':
-      'KALYDON stores everything on your device and runs without internet. There is no account, no advertising and no tracking.',
+      'Páme stores everything on your device and runs without internet. There is no account, no advertising and no tracking.',
     'data.importTitle': 'Move in',
     'data.importText':
       'You import your history from Strong, Hevy, JEFIT, FitNotes or Boostcamp as a file.',
@@ -314,12 +314,12 @@ export const content = {
     'data.privacyLink': 'Read the privacy policy',
 
     'faq.title': 'Common questions',
-    'faq.q1': 'Is KALYDON free?',
+    'faq.q1': 'Is Páme free?',
     'faq.a1':
       'Yes. Training, plans and export are free. Only extras such as sync or advanced analysis might cost money later.',
     'faq.q2': 'Is there an iPhone version?',
     'faq.a2':
-      'Not at the moment, but you can open KALYDON in your browser. Workouts you log there are saved only in that browser.',
+      'Not at the moment, but you can open Páme in your browser. Workouts you log there are saved only in that browser.',
     'faq.q3': 'Do I need internet at the gym?',
     'faq.a3':
       'No. In the Android app, training, statistics and export run offline. The web app needs internet to open.',
@@ -329,12 +329,12 @@ export const content = {
     'faq.q5': 'Which languages are there?',
     'faq.a5': 'German and English.',
     'faq.q6': 'Can I bring my workouts from Hevy or Strong?',
-    'faq.a6': 'Yes. You export them there as a file and open the file in KALYDON. This also works with JEFIT, FitNotes and Boostcamp.',
+    'faq.a6': 'Yes. You export them there as a file and open the file in Páme. This also works with JEFIT, FitNotes and Boostcamp.',
     'faq.q7': 'What does progressive overload mean?',
-    'faq.a7': 'You raise the load bit by bit, with more weight, more reps or more sets. KALYDON works out these steps with the rule of your plan.',
+    'faq.a7': 'You raise the load bit by bit, with more weight, more reps or more sets. Páme works out these steps with the rule of your plan.',
 
     'download.title': 'Ready for your next session?',
-    'download.lead': 'Install KALYDON, pick a plan and start.',
+    'download.lead': 'Install Páme, pick a plan and start.',
 
     'footer.privacy': 'Privacy policy',
     'footer.privacyHref': 'privacy/',

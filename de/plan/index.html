@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plan-Format kalydon-plan v1 · KALYDON</title>
-    <meta name="description" content="Wie KALYDON Trainingspläne als JSON liest: Aufbau, Felder, Grenzen, Beispiel und JSON-Schema." />
+    <title>Plan-Format pame-plan v1 · Páme</title>
+    <meta name="description" content="Wie Páme Trainingspläne als JSON liest: Aufbau, Felder, Grenzen, Beispiel und JSON-Schema." />
     <meta name="color-scheme" content="dark light" />
-    <link rel="canonical" href="https://kalydon.app/de/plan/" />
-    <link rel="alternate" hreflang="de" href="https://kalydon.app/de/plan/" />
-    <link rel="alternate" hreflang="en" href="https://kalydon.app/plan/" />
-    <link rel="alternate" type="application/schema+json" href="https://kalydon.app/plan/v1.schema.json" />
+    <link rel="canonical" href="https://pamegym.app/de/plan/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <link rel="alternate" type="application/schema+json" href="https://pamegym.app/plan/v1.schema.json" />
     <link rel="icon" type="image/png" href="../../favicon.png" />
     <link rel="stylesheet" href="../../styles/tokens.css" />
     <link rel="stylesheet" href="../../styles/doc.css" />
@@ -17,12 +17,12 @@
   <body>
     <main class="doc">
       <nav class="doc-top">
-        <a class="logo" href="../" aria-label="Kalydon, zur Startseite"><span>KALYDON</span></a>
+        <a class="logo" href="../" aria-label="Páme, zur Startseite"><span>Páme</span></a>
         <a href="../../plan/" hreflang="en" lang="en">English</a>
       </nav>
-<h1>Plan-Format kalydon-plan v1</h1>
-<p>KALYDON liest Trainingspläne als JSON. So kommt ein Plan in die App: als Datei, die jemand aus KALYDON geteilt hat (<code>Name.kalydon.json</code>), oder als eingefügter Text, etwa die Antwort einer KI. KALYDON enthält keine KI und schickt nichts weg.</p>
-<p>In der App unter <strong>Pläne › Import › Mit KI planen</strong> entsteht eine Anweisung für die eigene KI. Die Antwort kommt über <strong>Plan einfügen</strong> zurück. KALYDON prüft jedes Feld und zeigt vor dem Speichern, was ankommt.</p>
+<h1>Plan-Format pame-plan v1</h1>
+<p>Páme liest Trainingspläne als JSON. So kommt ein Plan in die App: als Datei, die jemand aus Páme geteilt hat (<code>Name.pame.json</code>), oder als eingefügter Text, etwa die Antwort einer KI. Páme enthält keine KI und schickt nichts weg.</p>
+<p>In der App unter <strong>Pläne › Import › Mit KI planen</strong> entsteht eine Anweisung für die eigene KI. Die Antwort kommt über <strong>Plan einfügen</strong> zurück. Páme prüft jedes Feld und zeigt vor dem Speichern, was ankommt.</p>
 <p>Maschinenlesbar: <a href="../../plan/v1.schema.json">JSON-Schema (Draft 2020-12)</a>.</p>
 
 <h2>Aufbau</h2>
@@ -31,7 +31,7 @@
 <h2>Oberste Ebene</h2>
 <div class="table-scroll"><table>
 <tr><th>Feld</th><th>Regel</th></tr>
-<tr><td><code>format</code></td><td>Pflicht, genau <code>"kalydon-plan"</code></td></tr>
+<tr><td><code>format</code></td><td>Pflicht, genau <code>"pame-plan"</code></td></tr>
 <tr><td><code>version</code></td><td>Pflicht, genau <code>1</code>. Eine höhere Version lehnt die App mit Hinweis auf ein Update ab.</td></tr>
 <tr><td><code>name</code></td><td>Pflicht, 1 bis 80 Zeichen</td></tr>
 <tr><td><code>description</code></td><td>optional, bis 500 Zeichen</td></tr>
@@ -43,12 +43,12 @@
 <tr><td><code>weeks</code></td><td>Pflicht, 1 bis 52 Wochen</td></tr>
 <tr><td><code>repeat</code></td><td>optional, 1 bis 12, Standard 1. Wochen gesamt (<code>weeks</code> mal <code>repeat</code>) höchstens 52.</td></tr>
 </table></div>
-<p>Nur in Plänen, die KALYDON selbst teilt: <code>origin</code> (Herkunft für Update und Duplikat), <code>photo</code> (Data-URI, JPEG, PNG oder WebP) und <code>customExercises</code> (eigene Übungen ohne Katalog-Slug).</p>
+<p>Nur in Plänen, die Páme selbst teilt: <code>origin</code> (Herkunft für Update und Duplikat), <code>photo</code> (Data-URI, JPEG, PNG oder WebP) und <code>customExercises</code> (eigene Übungen ohne Katalog-Slug).</p>
 
 <h2>Übung</h2>
 <div class="table-scroll"><table>
 <tr><th>Feld</th><th>Regel</th></tr>
-<tr><td><code>exercise</code></td><td>Pflicht. Slug aus dem Katalog der App, etwa <code>bench-press</code>, oder ein Name. Unbekannte Namen legt KALYDON als eigene Übung an und markiert sie in der Vorschau.</td></tr>
+<tr><td><code>exercise</code></td><td>Pflicht. Slug aus dem Katalog der App, etwa <code>bench-press</code>, oder ein Name. Unbekannte Namen legt Páme als eigene Übung an und markiert sie in der Vorschau.</td></tr>
 <tr><td><code>sets</code></td><td>Pflicht. Ganze Zahl 1 bis 20 oder eine Liste von 1 bis 20 Sätzen, jeder mit eigener Vorgabe: <code>reps</code> (Pflicht, Zahl oder <code>[min, max]</code>), dazu höchstens eins von <code>percentTM</code> und <code>rpe</code>, und <code>amrap</code>. Ein AMRAP-Satz kann <code>drivesProgression: true</code> tragen, höchstens einer je Übung: Seine Wiederholungen wählen dann die Stufe der Regel <code>amrap</code>. Mit Liste entfallen <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code> sowie <code>percentTM</code> und <code>rpe</code> unter <code>load</code>. Körpergewichts-, Zeit- und Distanzübungen nehmen den ersten Satz für alle.</td></tr>
 <tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>bei <code>sets</code> als Zahl genau eins davon. Ganze Zahl oder <code>[min, max]</code>. Wiederholungen 1 bis 100, Sekunden 1 bis 3600, Meter 1 bis 10000.</td></tr>
 <tr><td><code>rest</code></td><td>Pause in Sekunden, 0 bis 900, Standard 120</td></tr>
@@ -80,9 +80,9 @@
 <h2>Woche</h2>
 <p>Jede Woche hat <code>days</code> mit 1 bis 7 Einträgen: ein Workout-Schlüssel oder <code>null</code> für einen Ruhetag. <code>"deload": true</code> markiert eine Entlastungswoche.</p>
 
-<h2>Wie KALYDON prüft</h2>
+<h2>Wie Páme prüft</h2>
 <ul>
-<li>Text bis 2 MB. Steht etwas vor oder nach dem JSON, nimmt KALYDON den ersten Codeblock oder den Abschnitt von der ersten <code>{</code> bis zur letzten <code>}</code>.</li>
+<li>Text bis 2 MB. Steht etwas vor oder nach dem JSON, nimmt Páme den ersten Codeblock oder den Abschnitt von der ersten <code>{</code> bis zur letzten <code>}</code>.</li>
 <li>Unbekannte Felder sind Fehler, keine stillen Auslassungen. Sonst fiele nicht auf, dass etwa <code>"weight_kg"</code> statt <code>"load"</code> steht.</li>
 <li>Querprüfungen: Jeder Schlüssel in <code>days</code> steht unter <code>workouts</code>, jedes Workout kommt in mindestens einer Woche vor, der Plan hat mindestens einen Trainingstag.</li>
 <li>Fehler kommen gesammelt mit Pfad, zum Beispiel <code>workouts.upper.exercises[2].sets: muss eine ganze Zahl von 1 bis 20 sein (gefunden: "4-5")</code>. „Fehler kopieren“ gibt sie samt kurzer Bitte an die KI zurück.</li>
@@ -90,7 +90,7 @@
 
 <h2>Beispiel</h2>
 <pre><code>{
-  &quot;format&quot;: &quot;kalydon-plan&quot;,
+  &quot;format&quot;: &quot;pame-plan&quot;,
   &quot;version&quot;: 1,
   &quot;name&quot;: &quot;Ganzkörper A/B&quot;,
   &quot;level&quot;: &quot;beginner&quot;,

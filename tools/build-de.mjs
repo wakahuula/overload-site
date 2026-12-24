@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 import { content } from '../scripts/content.js';
 
-const SITE = 'https://kalydon.app/';
+const SITE = 'https://pamegym.app/';
 
 const escape = (text) =>
   text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

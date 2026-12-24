@@ -3,7 +3,7 @@
 import { initLangLinks } from './i18n.js';
 import { initProgressionDemo } from './progression-demo.js';
 
-const THEME_KEY = 'kalydon-theme';
+const THEME_KEY = 'pame-theme';
 const root = document.documentElement;
 const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 

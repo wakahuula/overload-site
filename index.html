@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>KALYDON: workout tracker and gym log for Android</title>
+    <title>Páme: workout tracker and gym log for Android</title>
     <meta name="description" content="Free workout tracker with automatic progression, rest timer, plate calculator and training plans. For Android, offline, no account and no ads." />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" href="https://kalydon.app/" />
-    <link rel="alternate" hreflang="de" href="https://kalydon.app/de/" />
-    <link rel="alternate" hreflang="en" href="https://kalydon.app/" />
-    <link rel="alternate" hreflang="x-default" href="https://kalydon.app/" />
+    <link rel="canonical" href="https://pamegym.app/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="KALYDON: workout tracker and gym log for Android" />
+    <meta property="og:title" content="Páme: workout tracker and gym log for Android" />
     <meta property="og:description" content="Free workout tracker with automatic progression, rest timer, plate calculator and training plans. For Android, offline, no account and no ads." />
-    <meta property="og:url" content="https://kalydon.app/" />
-    <meta property="og:image" content="https://kalydon.app/images/og.jpg" />
+    <meta property="og:url" content="https://pamegym.app/" />
+    <meta property="og:image" content="https://pamegym.app/images/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_US" />
@@ -35,7 +35,7 @@
       (function () {
         var lang = new URLSearchParams(location.search).get('lang');
         try {
-          lang = lang || localStorage.getItem('kalydon-lang');
+          lang = lang || localStorage.getItem('pame-lang');
         } catch (error) {
           /* Speicher gesperrt: es gilt die Adresse. */
         }
@@ -50,7 +50,7 @@
         var root = document.documentElement;
         root.classList.add('js');
         try {
-          var theme = localStorage.getItem('kalydon-theme');
+          var theme = localStorage.getItem('pame-theme');
           if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
         } catch (error) {
           /* Speicher gesperrt: es gilt das System. */
@@ -67,11 +67,11 @@
       {
         "@context": "https://schema.org",
         "@type": "MobileApplication",
-        "name": "KALYDON",
+        "name": "Páme",
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Android 7.0",
-        "url": "https://kalydon.app/",
-        "image": "https://kalydon.app/images/og.jpg",
+        "url": "https://pamegym.app/",
+        "image": "https://pamegym.app/images/og.jpg",
         "description": "Free workout tracker with automatic progression, rest timer, plate calculator and training plans. For Android, offline, no account and no ads.",
         "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
@@ -89,7 +89,7 @@
 
     <header class="nav" data-nav>
       <div class="wrap">
-        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
 
         <div class="nav-menu" id="nav-menu">
           <nav class="nav-links">
@@ -129,10 +129,10 @@
               <span data-i18n="hero.title1">Stronger,</span>
               <span data-i18n="hero.title2">step by step.</span>
             </h1>
-            <p class="lead" data-i18n="hero.lead">KALYDON is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.</p>
+            <p class="lead" data-i18n="hero.lead">Páme is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.</p>
             <div class="actions">
               <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Get it on Google Play</a>
-              <a class="btn btn-large" href="https://web.kalydon.app/" data-i18n="hero.web">Open in browser</a>
+              <a class="btn btn-large" href="https://web.pamegym.app/" data-i18n="hero.web">Open in browser</a>
             </div>
             <p class="note" data-i18n="hero.note">Free for Android and in the browser, with no account and no ads.</p>
           </div>
@@ -157,7 +157,7 @@
 
           <div class="panel prog" data-prog-demo>
             <div class="group prog-plans" role="group" aria-label="Plan" data-i18n-attr="aria-label:prog.planLabel">
-              <button type="button" data-prog-plan="foundation" aria-pressed="true" data-i18n="plans.name1">Kalydon Foundation</button>
+              <button type="button" data-prog-plan="foundation" aria-pressed="true" data-i18n="plans.name1">Páme Foundation</button>
               <button type="button" data-prog-plan="gzclp" aria-pressed="false">GZCLP</button>
               <button type="button" data-prog-plan="icf" aria-pressed="false">Ice Cream Fitness</button>
               <button type="button" data-prog-plan="ppl" aria-pressed="false">Metallicadpa PPL</button>
@@ -211,26 +211,26 @@
       <section class="section plans" id="plans">
         <div class="wrap split">
           <div class="phone">
-            <img src="images/plans-en-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Plan list of the app with Kalydon Build as the active plan" data-i18n-attr="alt:plans.shotAlt" />
+            <img src="images/plans-en-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Plan list of the app with Páme Build as the active plan" data-i18n-attr="alt:plans.shotAlt" />
           </div>
           <div>
             <h2 data-i18n="plans.title">Pick a ready-made plan or build your own</h2>
-            <p class="lead" data-i18n="plans.lead">Nine plans are by KALYDON, and three of them need no barbell. In the builder you set exercises, supersets and deload weeks yourself.</p>
+            <p class="lead" data-i18n="plans.lead">Nine plans are by Páme, and three of them need no barbell. In the builder you set exercises, supersets and deload weeks yourself.</p>
             <ul class="list plan-list">
               <li>
-                <strong data-i18n="plans.name1">Kalydon Foundation</strong>
+                <strong data-i18n="plans.name1">Páme Foundation</strong>
                 <span class="note" data-i18n="plans.level1">Beginner, 3 days a week</span>
               </li>
               <li>
-                <strong data-i18n="plans.name2">Kalydon Build</strong>
+                <strong data-i18n="plans.name2">Páme Build</strong>
                 <span class="note" data-i18n="plans.level2">Beginner to intermediate, 4 days a week</span>
               </li>
               <li>
-                <strong data-i18n="plans.name4">Kalydon Summit</strong>
+                <strong data-i18n="plans.name4">Páme Summit</strong>
                 <span class="note" data-i18n="plans.level4">Advanced, 4 days a week</span>
               </li>
               <li>
-                <strong data-i18n="plans.name7">Kalydon Home Game</strong>
+                <strong data-i18n="plans.name7">Páme Home Game</strong>
                 <span class="note" data-i18n="plans.home7">No equipment, 3 days a week</span>
               </li>
             </ul>
@@ -238,7 +238,7 @@
             <a class="link" href="help/plans/" data-i18n="plans.link" data-i18n-attr="href:plans.linkHref">Compare all plans</a>
             <div class="ai">
               <h3 data-i18n="plans.aiTitle">A plan from your AI</h3>
-              <p data-i18n="plans.aiText">KALYDON writes a prompt for an AI assistant. You paste the answer back into the app.</p>
+              <p data-i18n="plans.aiText">Páme writes a prompt for an AI assistant. You paste the answer back into the app.</p>
               <a class="link" href="plan/" data-i18n="plans.aiLink" data-i18n-attr="href:footer.planHref">See the plan format</a>
             </div>
           </div>
@@ -297,7 +297,7 @@
         <div class="wrap split">
           <div>
             <h2 data-i18n="data.title">Your training stays with you</h2>
-            <p class="lead" data-i18n="data.lead">KALYDON stores everything on your device and runs without internet. There is no account, no advertising and no tracking.</p>
+            <p class="lead" data-i18n="data.lead">Páme stores everything on your device and runs without internet. There is no account, no advertising and no tracking.</p>
             <a class="link" href="help/import-export/" data-i18n="data.moveLink" data-i18n-attr="href:data.moveHref">Bring your workouts from another app</a>
             <a class="link" href="privacy/" data-i18n="data.privacyLink" data-i18n-attr="href:footer.privacyHref">Read the privacy policy</a>
           </div>
@@ -324,7 +324,7 @@
           <div class="list">
             <details>
               <summary>
-                <span data-i18n="faq.q1">Is KALYDON free?</span>
+                <span data-i18n="faq.q1">Is Páme free?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
               <p data-i18n="faq.a1">Yes. Training, plans and export are free. Only extras such as sync or advanced analysis might cost money later.</p>
@@ -334,7 +334,7 @@
                 <span data-i18n="faq.q2">Is there an iPhone version?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p><span data-i18n="faq.a2">Not at the moment, but you can open KALYDON in your browser. Workouts you log there are saved only in that browser.</span> <a class="link" href="https://web.kalydon.app/" data-i18n="hero.web">Open in browser</a></p>
+              <p><span data-i18n="faq.a2">Not at the moment, but you can open Páme in your browser. Workouts you log there are saved only in that browser.</span> <a class="link" href="https://web.pamegym.app/" data-i18n="hero.web">Open in browser</a></p>
             </details>
             <details>
               <summary>
@@ -362,14 +362,14 @@
                 <span data-i18n="faq.q6">Can I bring my workouts from Hevy or Strong?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p data-i18n="faq.a6">Yes. You export them there as a file and open the file in KALYDON. This also works with JEFIT, FitNotes and Boostcamp.</p>
+              <p data-i18n="faq.a6">Yes. You export them there as a file and open the file in Páme. This also works with JEFIT, FitNotes and Boostcamp.</p>
             </details>
             <details>
               <summary>
                 <span data-i18n="faq.q7">What does progressive overload mean?</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
               </summary>
-              <p data-i18n="faq.a7">You raise the load bit by bit, with more weight, more reps or more sets. KALYDON works out these steps with the rule of your plan.</p>
+              <p data-i18n="faq.a7">You raise the load bit by bit, with more weight, more reps or more sets. Páme works out these steps with the rule of your plan.</p>
             </details>
           </div>
         </div>
@@ -380,10 +380,10 @@
           <div class="download-panel">
             <div>
               <h2 data-i18n="download.title">Ready for your next session?</h2>
-              <p class="lead" data-i18n="download.lead">Install KALYDON, pick a plan and start.</p>
+              <p class="lead" data-i18n="download.lead">Install Páme, pick a plan and start.</p>
               <div class="actions">
                 <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload" data-i18n="hero.cta">Get it on Google Play</a>
-                <a class="btn btn-large btn-outline" href="https://web.kalydon.app/" data-i18n="hero.web">Open in browser</a>
+                <a class="btn btn-large btn-outline" href="https://web.pamegym.app/" data-i18n="hero.web">Open in browser</a>
               </div>
             </div>
             <img class="app-icon" src="images/app-icon.svg" width="360" height="360" loading="lazy" alt="" />
@@ -394,9 +394,9 @@
 
     <footer class="footer">
       <div class="wrap">
-        <a class="logo" href="#top" aria-label="Kalydon"><span>KALYDON</span></a>
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
         <nav>
-          <a href="https://web.kalydon.app/" data-i18n="footer.web">Web app</a>
+          <a href="https://web.pamegym.app/" data-i18n="footer.web">Web app</a>
           <a href="help/" data-i18n="footer.help" data-i18n-attr="href:nav.helpHref">Help</a>
           <a href="privacy/" data-i18n="footer.privacy" data-i18n-attr="href:footer.privacyHref">Privacy policy</a>
           <a href="plan/" data-i18n="footer.plan" data-i18n-attr="href:footer.planHref">Plan format</a>
