@@ -2,7 +2,17 @@
 
 Die Website zur Android-App Páme: https://pamegym.app/
 
-Cloudflare Workers liefert die Dateien bei jedem Merge auf `main` direkt aus dem Repo aus. `wrangler.jsonc` legt Projektname und Domains fest. Eine Datei, die nicht auf die Website gehört, kommt in `.assetsignore`. Es gibt keine Abhängigkeiten. Erzeugt werden nur `de/index.html` und `el/index.html`, beide liegen fertig im Repo.
+Cloudflare Workers liefert die Dateien direkt aus dem Branch `release` aus. Ein Merge auf `main` ändert die Website nicht. `wrangler.jsonc` legt Projektname und Domains fest. Eine Datei, die nicht auf die Website gehört, kommt in `.assetsignore`. Es gibt keine Abhängigkeiten. Erzeugt werden nur `de/index.html` und `el/index.html`, beide liegen fertig im Repo.
+
+## Veröffentlichen
+
+Den gewünschten Commit von `main` auf `release` pushen, danach ist er online:
+
+```
+git push origin <Commit>:release
+```
+
+Beschreibt eine Änderung etwas Neues in der App, erst veröffentlichen, wenn die App-Version draußen ist.
 
 ## Lokal ansehen und testen
 

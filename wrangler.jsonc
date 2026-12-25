@@ -1,5 +1,5 @@
-// Website auf Cloudflare Workers, nur statische Dateien. Cloudflare liefert bei jedem Merge auf main
-// das Repo aus, ohne Build. `name` ist der Projektname bei Cloudflare. Was nicht auf die Website
+// Website auf Cloudflare Workers, nur statische Dateien. Cloudflare liefert den Branch release
+// aus, ohne Build. `name` ist der Projektname bei Cloudflare. Was nicht auf die Website
 // gehört, steht in `.assetsignore`.
 {
   "name": "pame-site",
