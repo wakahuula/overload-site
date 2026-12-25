@@ -3,199 +3,595 @@
   <url>
     <loc>https://pamegym.app/de/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
   </url>
   <url>
     <loc>https://pamegym.app/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
   </url>
   <url>
     <loc>https://pamegym.app/de/help/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
   </url>
   <url>
     <loc>https://pamegym.app/help/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/" />
   </url>
   <url>
     <loc>https://pamegym.app/de/help/getting-started/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/getting-started/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
     <loc>https://pamegym.app/help/getting-started/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
-    <loc>https://pamegym.app/de/help/workouts/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <loc>https://pamegym.app/el/help/getting-started/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
-    <loc>https://pamegym.app/el/help/workouts/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <loc>https://pamegym.app/es/help/getting-started/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
-    <loc>https://pamegym.app/help/workouts/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <loc>https://pamegym.app/pt/help/getting-started/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
-    <loc>https://pamegym.app/de/help/progression/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/progression/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/help/progression/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/de/help/plans/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/plans/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/help/plans/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/de/help/plate-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/plate-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/help/plate-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/de/help/statistics/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/statistics/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/help/statistics/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <loc>https://pamegym.app/fr/help/getting-started/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/getting-started/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/getting-started/" />
   </url>
   <url>
     <loc>https://pamegym.app/de/help/import-export/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/help/import-export/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
   </url>
   <url>
     <loc>https://pamegym.app/help/import-export/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/import-export/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/import-export/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/import-export/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/import-export/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/import-export/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/import-export/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/plans/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plans/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plans/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/plate-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/progression/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/progression/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/progression/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/statistics/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/help/workouts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/workouts/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/workouts/" />
   </url>
   <url>
     <loc>https://pamegym.app/de/plan/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/plan/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
   </url>
   <url>
     <loc>https://pamegym.app/plan/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/plan/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/plan/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/plan/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/plan/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
   </url>
   <url>
     <loc>https://pamegym.app/de/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
-  </url>
-  <url>
-    <loc>https://pamegym.app/el/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
     <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
   </url>
   <url>
     <loc>https://pamegym.app/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
-    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/privacy/" />
   </url>
 </urlset>

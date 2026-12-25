@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculateur de disques pour barre et haltères · Páme</title>
+    <meta name="description" content="Le calculateur de disques de Páme montre quels disques mettre de chaque côté de la barre, en kg ou lbs, avec tes propres disques." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/fr/help/plate-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/help/plate-calculator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Calculateur de disques pour barre et haltères · Páme" />
+    <meta property="og:description" content="Le calculateur de disques de Páme montre quels disques mettre de chaque côté de la barre, en kg ou lbs, avec tes propres disques." />
+    <meta property="og:url" content="https://pamegym.app/fr/help/plate-calculator/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-fr.jpg" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../../../favicon.png" />
+    <link rel="stylesheet" href="../../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../../styles/controls.css" />
+    <link rel="stylesheet" href="../../../styles/doc.css" />
+    <link rel="stylesheet" href="../../../styles/lang-menu.css" />
+    <script type="module" src="../../../scripts/lang-menu.js"></script>
+    <script type="module">import { initPlateDemo } from '../../../scripts/plate-demo.js'; initPlateDemo();</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/fr/"},{"@type":"ListItem","position":2,"name":"Aide","item":"https://pamegym.app/fr/help/"},{"@type":"ListItem","position":3,"name":"Calculateur de disques","item":"https://pamegym.app/fr/help/plate-calculator/"}]}</script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../../" aria-label="Páme, retour à l’accueil"><span>Páme</span></a>
+        <div class="doc-links"><a href="../">Aide</a><details class="lang-menu"><summary aria-label="Langue: Français">Français</summary><div class="lang-menu-list"><a href="../../../de/help/plate-calculator/" hreflang="de" lang="de">Deutsch</a><a href="../../../help/plate-calculator/" hreflang="en" lang="en">English</a><a href="../../../el/help/plate-calculator/" hreflang="el" lang="el">Ελληνικά</a><a href="../../../es/help/plate-calculator/" hreflang="es" lang="es">Español</a><a href="../../../pt/help/plate-calculator/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="./" hreflang="fr" lang="fr" aria-current="true">Français</a></div></details></div>
+      </nav>
+<h1>Calculateur de disques</h1>
+<p>Le calculateur de disques montre quels disques mettre de chaque côté. Pendant la séance, c’est affiché juste à côté de la charge. Pour d’autres charges, ouvre le calculateur de disques dans les réglages et saisis la charge cible.</p>
+<h2>Exemple&nbsp;: 100 kg</h2>
+<p>La barre pèse 20 kg, il reste donc 80 kg pour les disques. Ça fait 40 kg par côté&nbsp;: un disque de 25 kg et un de 15 kg.</p>
+<div class="calculator" data-plate-demo hidden>
+<div class="calculator-head">
+<span class="big-num" data-demo-value></span>
+<div class="group" role="group" aria-label="Unité">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div class="demo-bar" data-demo-bar></div>
+<p data-demo-plates role="status"></p>
+<div class="range-row">
+<button class="icon-btn" type="button" data-demo-minus aria-label="Diminuer la charge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+<input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Charge sur la barre" />
+<button class="icon-btn" type="button" data-demo-plus aria-label="Augmenter la charge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg></button>
+</div>
+</div>
+<h2>Couleurs</h2>
+<p>Les couleurs suivent le code de la fédération de force athlétique IPF.</p>
+<div class="table-scroll"><table>
+<tr><th>Disque</th><th>Couleur</th></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-25)"></span>25 kg</td><td>Rouge</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-20)"></span>20 kg</td><td>Bleu</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-15)"></span>15 kg</td><td>Jaune</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-10)"></span>10 kg</td><td>Vert</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-5)"></span>5 kg</td><td>Blanc</td></tr>
+</table></div>
+<h2>Tes disques et ta barre</h2>
+<p>Dans les réglages, sous <strong>Poids et disques</strong>, tu trouves&nbsp;:</p>
+<ul>
+<li><strong>Mes disques</strong> indique les disques que tu as.</li>
+<li><strong>Poids de la barre</strong> sert si ta barre ne pèse pas 20 kg.</li>
+<li><strong>Unité</strong> permet de choisir entre kg et lbs. En lbs, l’appli calcule aussi avec des disques en livres.</li>
+</ul>
+<p>Si tes disques ne permettent pas d’obtenir exactement une charge, l’appli indique la plus proche possible.</p>
+<h2>Haltères à disques</h2>
+<p>Dans les réglages, renseigne le <strong>Poids de la poignée d’haltère</strong>, colliers compris. L’appli affiche alors les disques aussi pour les exercices avec haltères. La charge saisie vaut pour un haltère. Avec des haltères fixes, laisse le réglage sur <strong>Aucune</strong>.</p>
+<nav class="pager" aria-label="Aide">
+<a href="../plans/" rel="prev"><span>Précédent</span>Programmes d’entraînement</a>
+<a href="../statistics/" rel="next"><span>Suivant</span>Statistiques et records</a>
+</nav>
+<p><a class="doc-btn" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Installer sur Google Play</a></p>
+    </main>
+  </body>
+</html>

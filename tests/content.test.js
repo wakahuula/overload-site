@@ -20,7 +20,8 @@ test('kein Text ist leer', () => {
 test('keine Gedankenstriche, Platzhalter oder erfundenen Store-Behauptungen', () => {
   const forbidden = [
     /[\u2014\u2013]/,
-    /TODO|TBD|Lorem/i,
+    /\bTODO\b/,
+    /\b(TBD|Lorem)\b/i,
     /App Store|\u2605|4\.\d|Million/i,
   ];
   for (const lang of LANGS) {
