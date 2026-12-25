@@ -1,6 +1,6 @@
 name: Tests
 
-# Vor dem Merge, denn ein Merge auf main veröffentlicht die Website sofort.
+# Vor dem Merge, denn aus main wird die Website veröffentlicht (Branch release).
 on:
   pull_request:
   workflow_dispatch:
