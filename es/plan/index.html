@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formato de plan pame-plan v1 · Páme</title>
+    <meta name="description" content="Cómo lee Páme los planes de entrenamiento en JSON: estructura, campos, límites, ejemplo y JSON Schema." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/es/plan/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/plan/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/plan/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/plan/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/plan/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/plan/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/plan/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/plan/" />
+    <link rel="alternate" type="application/schema+json" href="https://pamegym.app/plan/v1.schema.json" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../styles/doc.css" />
+    <link rel="stylesheet" href="../../styles/lang-menu.css" />
+    <script type="module" src="../../scripts/lang-menu.js"></script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../" aria-label="Páme, ir al inicio"><span>Páme</span></a>
+        <div class="doc-links"><details class="lang-menu"><summary aria-label="Idioma: Español">Español</summary><div class="lang-menu-list"><a href="../../de/plan/" hreflang="de" lang="de">Deutsch</a><a href="../../plan/" hreflang="en" lang="en">English</a><a href="../../el/plan/" hreflang="el" lang="el">Ελληνικά</a><a href="./" hreflang="es" lang="es" aria-current="true">Español</a><a href="../../pt/plan/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../../fr/plan/" hreflang="fr" lang="fr">Français</a></div></details></div>
+      </nav>
+<h1>Formato de plan pame-plan v1</h1>
+<p>Páme lee los planes de entrenamiento como JSON. Así llega un plan a la app: como archivo que alguien ha compartido desde Páme (<code>Name.pame.json</code>) o como texto pegado, por ejemplo la respuesta de una IA. Páme no incluye ninguna IA y no envía nada.</p>
+<p>En la app, en <strong>Planes › Importar › Planificar con IA</strong>, se crean unas instrucciones para tu propia IA. La respuesta vuelve con <strong>Pegar plan</strong>. Páme revisa cada campo y muestra antes de guardar lo que llega.</p>
+<p>Legible por máquinas: <a href="../../plan/v1.schema.json">JSON Schema (Draft 2020-12)</a>.</p>
+
+<h2>Estructura</h2>
+<p>Cada entrenamiento aparece una sola vez bajo una clave en <code>workouts</code>. Las semanas de <code>weeks</code> son listas de días que apuntan a esas claves. <code>null</code> es un día de descanso. Si la secuencia de semanas se repite, se escribe una vez y <code>repeat</code> indica cuántas veces se recorre. Así un plan de doce semanas sigue siendo corto y las semanas pueden ser distintas.</p>
+
+<h2>Nivel superior</h2>
+<div class="table-scroll"><table>
+<tr><th>Campo</th><th>Regla</th></tr>
+<tr><td><code>format</code></td><td>obligatorio, exactamente <code>"pame-plan"</code></td></tr>
+<tr><td><code>version</code></td><td>obligatorio, exactamente <code>1</code>. La app rechaza una versión superior e indica que hace falta actualizar.</td></tr>
+<tr><td><code>name</code></td><td>obligatorio, de 1 a 80 caracteres</td></tr>
+<tr><td><code>description</code></td><td>opcional, hasta 500 caracteres</td></tr>
+<tr><td><code>author</code></td><td>opcional, hasta 80 caracteres</td></tr>
+<tr><td><code>style</code></td><td>opcional: <code>bodybuilding</code>, <code>powerbuilding</code>, <code>powerlifting</code>, <code>strongman</code>, <code>crossfit</code>, <code>calisthenics</code>, <code>general_fitness</code></td></tr>
+<tr><td><code>level</code></td><td>opcional: <code>beginner</code>, <code>intermediate</code>, <code>advanced</code></td></tr>
+<tr><td><code>unit</code></td><td>opcional, <code>kg</code> o <code>lbs</code>, por defecto <code>kg</code>. Se aplica a todos los pesos del plan.</td></tr>
+<tr><td><code>workouts</code></td><td>obligatorio, de 1 a 364 entrenamientos. Claves de 1 a 32 caracteres formadas por <code>a-z</code>, <code>0-9</code>, <code>_</code> y <code>-</code>. Cada entrenamiento tiene <code>name</code> y <code>exercises</code> (de 1 a 20 ejercicios).</td></tr>
+<tr><td><code>weeks</code></td><td>obligatorio, de 1 a 52 semanas</td></tr>
+<tr><td><code>repeat</code></td><td>opcional, de 1 a 12, por defecto 1. Total de semanas (<code>weeks</code> por <code>repeat</code>), como máximo 52.</td></tr>
+</table></div>
+<p>Solo en los planes que comparte la propia Páme: <code>origin</code> (procedencia para actualizaciones y duplicados), <code>photo</code> (Data URI, JPEG, PNG o WebP) y <code>customExercises</code> (ejercicios propios sin slug del catálogo).</p>
+
+<h2>Ejercicio</h2>
+<div class="table-scroll"><table>
+<tr><th>Campo</th><th>Regla</th></tr>
+<tr><td><code>exercise</code></td><td>obligatorio. Slug del catálogo de la app, por ejemplo <code>bench-press</code>, o un nombre. Los nombres desconocidos los crea Páme como ejercicio propio y los marca en la vista previa.</td></tr>
+<tr><td><code>sets</code></td><td>obligatorio. Número entero de 1 a 20 o una lista de 1 a 20 series, cada una con su objetivo: <code>reps</code> (obligatorio, número o <code>[min, max]</code>), además como máximo uno de <code>percentTM</code> y <code>rpe</code>, y <code>amrap</code>. Una serie AMRAP puede llevar <code>drivesProgression: true</code>, como máximo una por ejercicio: sus repeticiones eligen entonces el escalón de la regla <code>amrap</code>. Con una lista se omiten <code>reps</code>, <code>seconds</code>, <code>meters</code>, <code>amrapLast</code>, así como <code>percentTM</code> y <code>rpe</code> dentro de <code>load</code>. Los ejercicios de peso corporal, tiempo y distancia usan la primera serie para todas.</td></tr>
+<tr><td><code>reps</code> / <code>seconds</code> / <code>meters</code></td><td>si <code>sets</code> es un número, exactamente uno de ellos. Número entero o <code>[min, max]</code>. Repeticiones de 1 a 100, segundos de 1 a 3600, metros de 1 a 10000.</td></tr>
+<tr><td><code>rest</code></td><td>descanso en segundos, de 0 a 900, por defecto 120</td></tr>
+<tr><td><code>load</code></td><td>opcional, exactamente uno de: <code>weight</code> (en <code>unit</code>), <code>percentTM</code> (de 1 a 120, porcentaje del training max, solo con <code>reps</code>), <code>rpe</code> (de 5 a 10 en pasos de medio punto)</td></tr>
+<tr><td><code>progression</code></td><td>opcional, ver abajo</td></tr>
+<tr><td><code>amrapLast</code></td><td>opcional, <code>true</code>: en la última serie, todas las repeticiones posibles</td></tr>
+<tr><td><code>tmFrom</code></td><td>opcional, un ejercicio como en <code>exercise</code>. Los porcentajes se calculan sobre el training max de ese ejercicio, por ejemplo el peso muerto sumo sobre el peso muerto. Solo junto con <code>percentTM</code>.</td></tr>
+<tr><td><code>superset</code></td><td>opcional, etiqueta de hasta 8 caracteres. La misma etiqueta significa superserie.</td></tr>
+<tr><td><code>notes</code></td><td>opcional, hasta 500 caracteres</td></tr>
+<tr><td><code>tier</code></td><td>opcional, <code>"T1"</code>, <code>"T2"</code> o <code>"T3"</code>: rango en el plan como en GZCLP. Sin él, la app no muestra insignia.</td></tr>
+</table></div>
+
+<h2>Progresión</h2>
+<p><code>progression</code> tiene una regla <code>rule</code> y sus parámetros. Los incrementos de peso se expresan en la unidad del plan.</p>
+<div class="table-scroll"><table>
+<tr><th>Regla</th><th>Parámetros</th></tr>
+<tr><td><code>linear</code></td><td><code>step</code>: más peso tras cada entrenamiento completado. Opcional <code>ladder</code>, de 1 a 5 escalones <code>{"sets", "reps"}</code> tras el esquema del ejercicio: un fallo lleva al siguiente escalón con el mismo peso. Tras el último escalón se vuelve al esquema, con <code>resetPercent</code> (porcentaje del último peso) o <code>resetStep</code> (último peso del primer escalón más un incremento). Solo con <code>sets</code> como número y <code>reps</code> (GZCLP). Sin <code>ladder</code>, opcional <code>resetAfter</code>: tras ese número de fallos seguidos el peso baja a <code>resetPercent</code>; antes se mantiene (Ice Cream Fitness). O <code>workPercent</code>: la posición usa ese porcentaje del peso de trabajo del ejercicio y no sube por sí misma, por ejemplo 90 en el día ligero. Sin <code>ladder</code> ni <code>workPercent</code>, opcional <code>startStep</code> con <code>startSessions</code>: esos primeros entrenamientos completados suben <code>startStep</code> y después <code>step</code> (Starting Strength).</td></tr>
+<tr><td><code>double</code></td><td><code>upperReps</code>, <code>step</code>: primero repeticiones hasta <code>upperReps</code>, después más peso</td></tr>
+<tr><td><code>amrap</code></td><td><code>step</code>: subida según la última serie con todas las repeticiones posibles. O <code>tiers</code>, de 1 a 10 escalones <code>{"minReps", "step"}</code>: a partir de <code>minReps</code> repeticiones en la serie abierta, el training max sube <code>step</code>; por debajo se mantiene (nSuns).</td></tr>
+<tr><td><code>rpe</code></td><td><code>targetRpe</code>, <code>tolerance</code></td></tr>
+<tr><td><code>rir</code></td><td><code>targetRir</code>, <code>tolerance</code></td></tr>
+<tr><td><code>percentage</code></td><td><code>stepPercent</code>, <code>percentBase</code> (<code>tm</code> o <code>weight</code>), solo con <code>reps</code></td></tr>
+<tr><td><code>cycle</code></td><td><code>cycleSteps</code>, <code>cycleReps</code>: un valor por semana del ciclo</td></tr>
+<tr><td><code>time</code></td><td><code>stepSeconds</code>, <code>maxSeconds</code></td></tr>
+<tr><td><code>distance</code></td><td><code>stepDistance</code>, <code>maxDistance</code></td></tr>
+<tr><td><code>none</code></td><td>sin subida</td></tr>
+</table></div>
+
+<h2>Semana</h2>
+<p>Cada semana tiene <code>days</code> con 1 a 7 entradas: una clave de entrenamiento o <code>null</code> para un día de descanso. <code>"deload": true</code> marca una semana de descarga.</p>
+
+<h2>Cómo revisa Páme</h2>
+<ul>
+<li>Texto de hasta 2 MB. Si hay algo antes o después del JSON, Páme toma el primer bloque de código o el tramo desde la primera <code>{</code> hasta la última <code>}</code>.</li>
+<li>Los campos desconocidos son errores, no omisiones silenciosas. Si no, no se notaría que, por ejemplo, pone <code>"weight_kg"</code> en vez de <code>"load"</code>.</li>
+<li>Comprobaciones cruzadas: cada clave de <code>days</code> está en <code>workouts</code>, cada entrenamiento aparece en al menos una semana y el plan tiene al menos un día de entrenamiento.</li>
+<li>Los errores llegan juntos con su ruta, por ejemplo <code>workouts.upper.exercises[2].sets: debe ser un número entero de 1 a 20 (encontrado: "4-5")</code>. «Copiar errores» los devuelve con una breve petición para la IA.</li>
+</ul>
+
+<h2>Ejemplo</h2>
+<pre><code>{
+  &quot;format&quot;: &quot;pame-plan&quot;,
+  &quot;version&quot;: 1,
+  &quot;name&quot;: &quot;Cuerpo completo A/B&quot;,
+  &quot;level&quot;: &quot;beginner&quot;,
+  &quot;unit&quot;: &quot;kg&quot;,
+  &quot;workouts&quot;: {
+    &quot;a&quot;: {
+      &quot;name&quot;: &quot;Cuerpo completo A&quot;,
+      &quot;exercises&quot;: [
+        {
+          &quot;exercise&quot;: &quot;squat&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: 5,
+          &quot;rest&quot;: 180,
+          &quot;load&quot;: {
+            &quot;weight&quot;: 60
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;linear&quot;,
+            &quot;step&quot;: 2.5
+          }
+        },
+        {
+          &quot;exercise&quot;: &quot;bench-press&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            8,
+            10
+          ],
+          &quot;rest&quot;: 120,
+          &quot;load&quot;: {
+            &quot;rpe&quot;: 8
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;double&quot;,
+            &quot;upperReps&quot;: 10,
+            &quot;step&quot;: 2.5
+          }
+        },
+        {
+          &quot;exercise&quot;: &quot;plank&quot;,
+          &quot;sets&quot;: 3,
+          &quot;seconds&quot;: 45,
+          &quot;rest&quot;: 60
+        }
+      ]
+    },
+    &quot;b&quot;: {
+      &quot;name&quot;: &quot;Cuerpo completo B&quot;,
+      &quot;exercises&quot;: [
+        {
+          &quot;exercise&quot;: &quot;deadlift&quot;,
+          &quot;sets&quot;: 1,
+          &quot;reps&quot;: 5,
+          &quot;rest&quot;: 180,
+          &quot;load&quot;: {
+            &quot;weight&quot;: 80
+          },
+          &quot;progression&quot;: {
+            &quot;rule&quot;: &quot;linear&quot;,
+            &quot;step&quot;: 5
+          },
+          &quot;amrapLast&quot;: true
+        },
+        {
+          &quot;exercise&quot;: &quot;pull-up&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            5,
+            8
+          ],
+          &quot;rest&quot;: 120,
+          &quot;superset&quot;: &quot;A&quot;
+        },
+        {
+          &quot;exercise&quot;: &quot;overhead-press&quot;,
+          &quot;sets&quot;: 3,
+          &quot;reps&quot;: [
+            8,
+            10
+          ],
+          &quot;rest&quot;: 120,
+          &quot;superset&quot;: &quot;A&quot;
+        }
+      ]
+    }
+  },
+  &quot;weeks&quot;: [
+    {
+      &quot;days&quot;: [
+        &quot;a&quot;,
+        null,
+        &quot;b&quot;,
+        null,
+        &quot;a&quot;,
+        null,
+        null
+      ]
+    },
+    {
+      &quot;days&quot;: [
+        &quot;b&quot;,
+        null,
+        &quot;a&quot;,
+        null,
+        &quot;b&quot;,
+        null,
+        null
+      ]
+    }
+  ],
+  &quot;repeat&quot;: 2
+}</code></pre>
+    </main>
+  </body>
+</html>

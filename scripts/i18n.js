@@ -1,5 +1,5 @@
 /**
- * Texte für die Demos. Jede Sprache hat ihre eigene Seite (`/`, `/de/` und `/el/`), die
+ * Texte für die Demos. Jede Sprache hat ihre eigene Seite (`/`, `/de/` und so weiter), die
  * Sprache steht im `lang` des Dokuments. Die Texte im HTML sind fest, nur was
  * die Demos schreiben, kommt zur Laufzeit von hier.
  */
@@ -23,7 +23,7 @@ export function t(key, vars = {}) {
 /**
  * Merkt sich die gewählte Sprache. Die englische Seite leitet beim nächsten
  * Besuch danach weiter (Skript im <head>). Von allein leitet sie nicht weiter:
- * Wer Englisch will, soll trotz deutschem oder griechischem Browser dort bleiben können.
+ * Wer Englisch will, soll trotz anderssprachigem Browser dort bleiben können.
  */
 export function initLangLinks() {
   let stored = null;

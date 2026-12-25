@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { TRANSLATIONS, renderPage, withLangMenu } from '../tools/build-langs.mjs';
+import { TRANSLATIONS, englishPages, renderPage, renderSitemap, withLangLinks } from '../tools/build-langs.mjs';
 
 const SITE = 'https://pamegym.app/';
 const root = new URL('../', import.meta.url);
@@ -30,10 +30,10 @@ test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mj
   }
 });
 
-test('jede Seite hat das aktuelle Sprachmenue mit allen Sprachen', () => {
+test('jede Seite hat das aktuelle Sprachmenue und hreflang fuer alle Sprachen', () => {
   for (const [url, html] of pages) {
     const file = `${url.slice(SITE.length)}index.html`;
-    assert.equal(html, withLangMenu(html, file), url);
+    assert.equal(html, withLangLinks(html, file), url);
     const menu = first(html, /<details class="lang-menu">([\s\S]*?)<\/details>/);
     const targets = [...menu.matchAll(/href="([^"]+)" hreflang="(\w+)"/g)].map((m) => [m[2], new URL(m[1], url).href]);
     const { 'x-default': _, ...expected } = alternates(html);
@@ -43,12 +43,10 @@ test('jede Seite hat das aktuelle Sprachmenue mit allen Sprachen', () => {
 
 test('die Adressen, die die App benutzt, liegen im Repo', () => {
   for (const path of [
-    'privacy/index.html',
-    'de/privacy/index.html',
-    'el/privacy/index.html',
-    'plan/index.html',
-    'de/plan/index.html',
-    'el/plan/index.html',
+    ...['', ...TRANSLATIONS.map((lang) => `${lang}/`)].flatMap((folder) => [
+      `${folder}privacy/index.html`,
+      `${folder}plan/index.html`,
+    ]),
     'plan/exercises.txt',
     'plan/v1.schema.json',
   ]) {
@@ -90,7 +88,7 @@ test('Titel und Beschreibung gibt es auf jeder Seite, jede nur einmal', () => {
   const titles = new Set();
   const descriptions = new Set();
   for (const [url, html] of pages) {
-    const title = first(html, /<title>([^<]+)<\/title>/);
+    const title = first(html, /<title>([^<]+)<\/title>/)?.replaceAll('&nbsp;', ' ');
     const description = first(html, /<meta name="description" content="([^"]+)"/);
     assert.ok(title && title.length <= 65, `${url}: Titel fehlt oder ist zu lang`);
     assert.ok(description && description.length <= 160, `${url}: Beschreibung fehlt oder ist zu lang`);
@@ -138,7 +136,8 @@ test('das Vorschaubild gibt es in der Sprache der Seite', () => {
   }
 });
 
-test('sitemap.xml nennt genau die vorhandenen Seiten', () => {
+test('sitemap.xml ist aktuell und nennt genau die vorhandenen Seiten', () => {
+  assert.equal(read('sitemap.xml'), renderSitemap(englishPages()));
   const listed = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual(listed.sort(), [...pages.keys()].sort());
 });

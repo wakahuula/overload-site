@@ -1,0 +1,401 @@
+<!doctype html>
+<!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Páme : appli de musculation et carnet d’entraînement Android</title>
+    <meta name="description" content="Appli de musculation gratuite avec progression automatique, minuteur de repos, calcul des disques et programmes. Android, hors ligne, sans compte ni pub." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12151e" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://pamegym.app/fr/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Páme : appli de musculation et carnet d’entraînement Android" />
+    <meta property="og:description" content="Appli de musculation gratuite avec progression automatique, minuteur de repos, calcul des disques et programmes. Android, hors ligne, sans compte ni pub." />
+    <meta property="og:url" content="https://pamegym.app/fr/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-fr.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="el_GR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="preload" href="../fonts/Figtree-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script>
+      // Das gewählte Farbschema vor dem ersten Bild setzen, damit nichts aufblitzt.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        try {
+          var theme = localStorage.getItem('pame-theme');
+          if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+        } catch (error) {
+          /* Speicher gesperrt: es gilt das System. */
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/controls.css" />
+    <link rel="stylesheet" href="../styles/lang-menu.css" />
+    <link rel="stylesheet" href="../styles/site.css" />
+    <link rel="stylesheet" href="../styles/nav-compact.css" media="(max-width: 1159px)" />
+    <script type="module" src="../scripts/lang-menu.js"></script>
+    <script type="module" src="../scripts/site.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Páme",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android 7.0",
+        "url": "https://pamegym.app/fr/",
+        "image": "https://pamegym.app/images/og-fr.jpg",
+        "description": "Appli de musculation gratuite avec progression automatique, minuteur de repos, calcul des disques et programmes. Android, hors ligne, sans compte ni pub.",
+        "installUrl": "https://play.google.com/store/apps/details?id=de.stoupas.overload",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "inLanguage": ["de", "en", "el", "es", "pt-BR", "fr"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+
+    <header class="nav" data-nav>
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
+
+        <div class="nav-menu" id="nav-menu">
+          <nav class="nav-links">
+            <a href="#training">Séance</a>
+            <a href="#plans">Programmes</a>
+            <a href="#analysis">Stats</a>
+            <a href="#data">Tes données</a>
+            <a href="#faq">Questions</a>
+            <a href="help/">Aide</a>
+          </nav>
+          <div class="nav-prefs">
+            <details class="lang-menu"><summary aria-label="Langue: Français">Français</summary><div class="lang-menu-list"><a href="../de/" hreflang="de" lang="de" data-lang-option="de">Deutsch</a><a href="../" hreflang="en" lang="en" data-lang-option="en">English</a><a href="../el/" hreflang="el" lang="el" data-lang-option="el">Ελληνικά</a><a href="../es/" hreflang="es" lang="es" data-lang-option="es">Español</a><a href="../pt/" hreflang="pt" lang="pt" data-lang-option="pt">Português (Brasil)</a><a href="./" hreflang="fr" lang="fr" data-lang-option="fr" aria-current="true">Français</a></div></details>
+            <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Thème sombre">
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" /></svg>
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Installer</a>
+          <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div>
+            <h1>
+              <span>Plus fort,</span>
+              <span>petit à petit.</span>
+            </h1>
+            <p class="lead">Páme est une appli de musculation avec carnet d’entraînement. Tu valides tes séries, l’appli calcule la charge à mettre sur la barre la prochaine fois.</p>
+            <div class="actions">
+              <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Installer sur Google Play</a>
+              <a class="btn btn-large" href="https://web.pamegym.app/">Ouvrir dans le navigateur</a>
+            </div>
+            <p class="note">Gratuit sur Android et dans le navigateur, sans compte et sans publicité.</p>
+          </div>
+
+          <div class="hero-stage">
+            <svg class="hero-blob" viewBox="0 0 300 300" aria-hidden="true"><path d="M288.9 150.0L286.0 161.9L282.2 173.3L277.8 184.2L272.7 194.6L267.1 204.6L261.1 214.1L254.6 223.2L247.7 232.0L240.3 240.3L232.4 248.2L223.9 255.5L214.8 262.2L205.1 268.2L194.9 273.3L184.1 277.4L173.0 280.5L161.6 282.5L150.0 283.3L138.4 282.9L126.8 281.5L115.5 278.9L104.4 275.4L93.6 270.9L83.2 265.7L73.2 259.6L63.7 252.9L54.5 245.5L45.9 237.4L37.8 228.6L30.2 219.1L23.4 209.0L17.5 198.2L12.5 186.8L8.7 174.9L6.2 162.6L5.1 150.0L5.5 137.4L7.5 124.9L11.0 112.8L16.1 101.2L22.4 90.5L30.0 80.7L38.5 71.9L47.8 64.2L57.6 57.6L67.7 51.9L78.0 47.1L88.2 43.0L98.5 39.6L108.7 36.5L118.9 33.8L129.1 31.3L139.4 29.0L150.0 27.1L160.9 25.5L172.1 24.4L183.8 24.0L195.7 24.6L207.7 26.2L219.8 29.1L231.7 33.4L243.0 39.1L253.7 46.3L263.3 54.9L271.7 64.8L278.7 75.7L284.2 87.4L288.1 99.7L290.4 112.4L291.2 125.1L290.7 137.7Z" /></svg>
+            <div class="phone">
+              <img src="../images/today-fr-light.webp" width="780" height="1688" data-shot="today" alt="Écran d’accueil de l’appli : prochaine séance Bas volume, semaine 5 sur 12, avec six exercices" />
+            </div>
+            <img class="hero-figure" src="../images/climb.webp" width="1120" height="1120" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section progress" id="progression">
+        <div class="wrap">
+          <h2>
+            <span>Un peu plus à chaque fois.</span>
+            <span>Et quand ça ne passe pas ?</span>
+          </h2>
+          <p class="lead">Après chaque développé couché réussi, ces quatre programmes ajoutent 2,5 kg. Quand tu échoues, chacun réagit à sa façon.</p>
+
+          <div class="panel prog" data-prog-demo>
+            <div class="group prog-plans" role="group" aria-label="Programme">
+              <button type="button" data-prog-plan="foundation" aria-pressed="true">Páme Fondations</button>
+              <button type="button" data-prog-plan="gzclp" aria-pressed="false">GZCLP</button>
+              <button type="button" data-prog-plan="icf" aria-pressed="false">Ice Cream Fitness</button>
+              <button type="button" data-prog-plan="ppl" aria-pressed="false">Metallicadpa PPL</button>
+            </div>
+            <p class="prog-rule" data-prog-rule></p>
+            <div class="track" data-prog-track>
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline data-prog-line /></svg>
+              <ol data-prog-sessions aria-label="Séances"></ol>
+            </div>
+            <div class="prog-next">
+              <p class="big-num"><span data-prog-weight></span> <span class="prog-scheme" data-prog-scheme></span></p>
+              <p class="prog-event" data-prog-event role="status"></p>
+              <div class="demo-buttons">
+                <button class="btn btn-primary" type="button" data-prog-success>Réussi</button>
+                <button class="btn" type="button" data-prog-fail>Raté</button>
+                <button class="btn btn-quiet" type="button" data-prog-reset>Recommencer</button>
+              </div>
+            </div>
+          </div>
+
+          <ul class="list prog-facts">
+            <li>Après la séance, tu vois dans quelle série il t’a manqué des répétitions, et combien.</li>
+            <li>Sauter un exercice ne compte pas comme un échec.</li>
+            <li>GZCLP additionne les répétitions de toutes les séries. Une grosse dernière série compense une série faible.</li>
+            <li>Si ton programme n’a pas de règle pour les échecs, c’est toi qui décides de garder ou de baisser la charge.</li>
+          </ul>
+          <a class="link" href="help/progression/">Toutes les règles de progression expliquées</a>
+        </div>
+      </section>
+
+      <section class="section" id="training">
+        <div class="wrap split">
+          <div>
+            <h2>Ta prochaine série est déjà prête</h2>
+            <p class="lead">La charge et les répétitions sont remplies. Un appui valide la série, puis le repos démarre.</p>
+            <ul class="list">
+              <li>La dernière séance s’affiche directement sur l’exercice.</li>
+              <li>Le minuteur de repos te prévient aussi quand l’appli est en arrière-plan.</li>
+              <li>En superset, l’appli passe d’elle-même d’un exercice à l’autre.</li>
+              <li>Elle détecte un record dès que tu valides la série.</li>
+              <li><a class="link" href="help/plate-calculator/">À côté de la charge s’affichent les disques par côté.</a></li>
+            </ul>
+            <a class="link" href="help/workouts/">Comment se déroule une séance</a>
+          </div>
+          <div class="phone">
+            <img src="../images/logger-fr-light.webp" width="780" height="1688" loading="lazy" data-shot="logger" alt="Séance en cours : développé couché avec quatre séries, dont deux faites, et le minuteur de repos en dessous" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="wrap split">
+          <div class="phone">
+            <img src="../images/plans-fr-light.webp" width="780" height="1688" loading="lazy" data-shot="plans" alt="Liste des programmes de l’appli avec le programme actif Páme Construction" />
+          </div>
+          <div>
+            <h2>Prends un programme tout fait ou crée le tien</h2>
+            <p class="lead">Neuf programmes sont signés Páme, dont trois sans barre. Dans l’éditeur, tu choisis toi-même les exercices, les supersets et les semaines de deload.</p>
+            <ul class="list plan-list">
+              <li>
+                <strong>Páme Fondations</strong>
+                <span class="note">Débutant, 3 jours par semaine</span>
+              </li>
+              <li>
+                <strong>Páme Construction</strong>
+                <span class="note">Débutant à intermédiaire, 4 jours par semaine</span>
+              </li>
+              <li>
+                <strong>Páme Sommet</strong>
+                <span class="note">Avancé, 4 jours par semaine</span>
+              </li>
+              <li>
+                <strong>Páme À domicile</strong>
+                <span class="note">Sans matériel, 3 jours par semaine</span>
+              </li>
+            </ul>
+            <p class="note plans-more">Aussi inclus : GZCLP, nSuns, Ice Cream Fitness, deux programmes PPL et le Dumbbell Stopgap.</p>
+            <a class="link" href="help/plans/">Comparer tous les programmes</a>
+            <div class="ai">
+              <h3>Un programme de ton IA</h3>
+              <p>Páme rédige une consigne pour un assistant IA. Tu colles ensuite la réponse dans l’appli.</p>
+              <a class="link" href="plan/">Voir le format des programmes</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="analysis">
+        <div class="wrap">
+          <div class="analysis-panel">
+            <div class="analysis-copy">
+              <h2>Suis tes progrès</h2>
+              <p class="lead">Pour chaque exercice, tu vois ton 1RM estimé au fil du temps. S’y ajoutent tes records, un calendrier et le bilan de la semaine.</p>
+              <p class="lead">L’appli compte tes séries par muscle et compare la poussée et le tirage.</p>
+              <a class="link" href="help/statistics/">Comment lire les statistiques</a>
+              <p class="note">Toutes les captures de l’appli montrent des données d’exemple.</p>
+            </div>
+            <div class="analysis-phones">
+              <div class="phone">
+                <img src="../images/stats-fr-light.webp" width="780" height="1688" loading="lazy" data-shot="stats" alt="Statistiques du squat : courbe du 1RM estimé sur trois mois" />
+              </div>
+              <div class="phone">
+                <img src="../images/muscles-fr-light.webp" width="780" height="1688" loading="lazy" data-shot="muscles" alt="Séries par groupe musculaire cette semaine et rapport entre poussée et tirage" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section extras" id="extras">
+        <div class="wrap">
+          <h2>Autres fonctions</h2>
+          <ul class="list extras-list">
+            <li>
+              <h3>Séance libre sans programme</h3>
+            </li>
+            <li>
+              <h3>Séries d’échauffement calculées à partir de la charge de travail</h3>
+            </li>
+            <li>
+              <h3>Cardio avec durée, distance et allure</h3>
+            </li>
+            <li>
+              <h3>Figure 3D animée pour 272 exercices</h3>
+            </li>
+            <li>
+              <h3>Cinq widgets pour l’écran d’accueil</h3>
+            </li>
+            <li>
+              <h3>Médailles sur quatre niveaux</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section data" id="data">
+        <div class="wrap split">
+          <div>
+            <h2>Ton entraînement reste chez toi</h2>
+            <p class="lead">Páme enregistre tout sur ton appareil et fonctionne sans Internet. Pas de compte, pas de publicité, pas de suivi.</p>
+            <a class="link" href="help/import-export/">Reprendre les séances d’une autre appli</a>
+            <a class="link" href="privacy/">Lire la politique de confidentialité</a>
+          </div>
+          <ul class="list data-list">
+            <li>
+              <h3>Changer d’appli</h3>
+              <p>Tu importes ton historique de Strong, Hevy, JEFIT, FitNotes ou Boostcamp sous forme de fichier.</p>
+            </li>
+            <li>
+              <h3>Emporter</h3>
+              <p>Tu exportes tes séances en CSV, ou tout ensemble dans une sauvegarde JSON.</p>
+            </li>
+            <li>
+              <h3>Sauvegarder</h3>
+              <p>Si la sauvegarde Android est activée, une copie se trouve dans ton compte Google. Nous n’y avons pas accès.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="wrap split">
+          <h2>Questions fréquentes</h2>
+          <div class="list">
+            <details>
+              <summary>
+                <span>Páme est-elle gratuite ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Oui. Les séances, les programmes et l’export sont gratuits. Plus tard, seules des fonctions en plus comme la synchronisation ou une analyse avancée pourraient être payantes.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Páme existe-t-elle sur iPhone ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p><span>Pas pour le moment. Tu peux toutefois ouvrir Páme dans le navigateur. Les séances que tu y notes restent enregistrées uniquement dans ce navigateur.</span> <a class="link" href="https://web.pamegym.app/">Ouvrir dans le navigateur</a></p>
+            </details>
+            <details>
+              <summary>
+                <span>Faut-il Internet à la salle ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Non. Dans l’appli Android, les séances, les statistiques et l’export fonctionnent hors ligne. La version web a besoin d’Internet pour s’ouvrir.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Puis-je m’entraîner en livres ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Oui. Tu passes en livres, et l’appli calcule aussi avec des disques en livres. Elle affiche les distances en mètres ou en pieds.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Quelles langues sont disponibles ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Allemand, anglais, grec, espagnol, portugais (Brésil) et français.</p>
+            </details>
+            <details>
+              <summary>
+                <span>Puis-je récupérer mes séances de Hevy ou Strong ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Oui. Tu les exportes dans un fichier, puis tu ouvres ce fichier dans Páme. Ça marche aussi avec JEFIT, FitNotes et Boostcamp.</p>
+            </details>
+            <details>
+              <summary>
+                <span>C’est quoi la surcharge progressive ?</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </summary>
+              <p>Tu augmentes la charge de travail petit à petit, avec plus de poids, plus de répétitions ou plus de séries. Páme calcule ces étapes selon la règle de ton programme.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="wrap">
+          <div class="download-panel">
+            <div>
+              <h2>Prêt pour la prochaine séance ?</h2>
+              <p class="lead">Installe Páme, choisis un programme et lance-toi.</p>
+              <div class="actions">
+                <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Installer sur Google Play</a>
+                <a class="btn btn-large btn-outline" href="https://web.pamegym.app/">Ouvrir dans le navigateur</a>
+              </div>
+            </div>
+            <img class="app-icon" src="../images/app-icon.svg" width="360" height="360" loading="lazy" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <a class="logo" href="#top" aria-label="Páme"><span>Páme</span></a>
+        <nav>
+          <a href="https://web.pamegym.app/">Version web</a>
+          <a href="help/">Aide</a>
+          <a href="privacy/">Politique de confidentialité</a>
+          <a href="plan/">Format des programmes</a>
+        </nav>
+        <p>
+          <span>Ce site ne dépose aucun cookie et ne charge aucun traqueur.</span>
+          <span>Google Play est une marque de Google LLC.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

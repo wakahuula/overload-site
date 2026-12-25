@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculadora de discos para barra y mancuernas · Páme</title>
+    <meta name="description" content="La calculadora de discos de Páme muestra qué discos poner en cada lado de la barra, en kg o lbs y con tus propios discos." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/es/help/plate-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/plate-calculator/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/help/plate-calculator/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/help/plate-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/help/plate-calculator/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/help/plate-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/help/plate-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/help/plate-calculator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Calculadora de discos para barra y mancuernas · Páme" />
+    <meta property="og:description" content="La calculadora de discos de Páme muestra qué discos poner en cada lado de la barra, en kg o lbs y con tus propios discos." />
+    <meta property="og:url" content="https://pamegym.app/es/help/plate-calculator/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-es.jpg" />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../../../favicon.png" />
+    <link rel="stylesheet" href="../../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../../styles/controls.css" />
+    <link rel="stylesheet" href="../../../styles/doc.css" />
+    <link rel="stylesheet" href="../../../styles/lang-menu.css" />
+    <script type="module" src="../../../scripts/lang-menu.js"></script>
+    <script type="module">import { initPlateDemo } from '../../../scripts/plate-demo.js'; initPlateDemo();</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/es/"},{"@type":"ListItem","position":2,"name":"Ayuda","item":"https://pamegym.app/es/help/"},{"@type":"ListItem","position":3,"name":"Calculadora de discos","item":"https://pamegym.app/es/help/plate-calculator/"}]}</script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../../" aria-label="Páme, ir al inicio"><span>Páme</span></a>
+        <div class="doc-links"><a href="../">Ayuda</a><details class="lang-menu"><summary aria-label="Idioma: Español">Español</summary><div class="lang-menu-list"><a href="../../../de/help/plate-calculator/" hreflang="de" lang="de">Deutsch</a><a href="../../../help/plate-calculator/" hreflang="en" lang="en">English</a><a href="../../../el/help/plate-calculator/" hreflang="el" lang="el">Ελληνικά</a><a href="./" hreflang="es" lang="es" aria-current="true">Español</a><a href="../../../pt/help/plate-calculator/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../../../fr/help/plate-calculator/" hreflang="fr" lang="fr">Français</a></div></details></div>
+      </nav>
+<h1>Calculadora de discos</h1>
+<p>La calculadora de discos muestra qué discos poner en cada lado. Durante el entrenamiento aparece junto al peso. Para otros pesos, abre la calculadora de discos en los ajustes y escribe el peso objetivo.</p>
+<h2>Ejemplo: 100 kg</h2>
+<p>La barra pesa 20 kg, así que quedan 80 kg para los discos. Son 40 kg por lado: uno de 25 y uno de 15.</p>
+<div class="calculator" data-plate-demo hidden>
+<div class="calculator-head">
+<span class="big-num" data-demo-value></span>
+<div class="group" role="group" aria-label="Unidad">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div class="demo-bar" data-demo-bar></div>
+<p data-demo-plates role="status"></p>
+<div class="range-row">
+<button class="icon-btn" type="button" data-demo-minus aria-label="Bajar el peso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+<input class="range" type="range" min="20" max="220" step="2.5" value="100" data-demo-range aria-label="Peso en la barra" />
+<button class="icon-btn" type="button" data-demo-plus aria-label="Subir el peso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg></button>
+</div>
+</div>
+<h2>Colores</h2>
+<p>Los colores siguen el código de la federación de powerlifting IPF.</p>
+<div class="table-scroll"><table>
+<tr><th>Disco</th><th>Color</th></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-25)"></span>25 kg</td><td>Rojo</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-20)"></span>20 kg</td><td>Azul</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-15)"></span>15 kg</td><td>Amarillo</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-10)"></span>10 kg</td><td>Verde</td></tr>
+<tr><td><span class="plate" style="--plate: var(--plate-5)"></span>5 kg</td><td>Blanco</td></tr>
+</table></div>
+<h2>Tus discos y tu barra</h2>
+<p>En los ajustes, en <strong>Pesos y discos</strong>, están estas opciones:</p>
+<ul>
+<li><strong>Discos disponibles</strong> define qué discos tienes.</li>
+<li><strong>Peso de la barra</strong> lo necesitas si tu barra no pesa 20 kg.</li>
+<li><strong>Unidad</strong> cambia entre kg y lbs. Con lbs, la app calcula también con discos en libras.</li>
+</ul>
+<p>Si un peso no se puede cargar exacto con tus discos, la app indica el más cercano que sí.</p>
+<h2>Mancuernas de discos</h2>
+<p>En los ajustes, configura el <strong>Peso del mango de mancuerna</strong>, cierres incluidos. Así la app muestra los discos también en los ejercicios con mancuernas. El peso anotado es el de una mancuerna. Con mancuernas fijas, deja la opción en <strong>Ninguno</strong>.</p>
+<nav class="pager" aria-label="Ayuda">
+<a href="../plans/" rel="prev"><span>Anterior</span>Planes de entrenamiento</a>
+<a href="../statistics/" rel="next"><span>Siguiente</span>Estadísticas y récords</a>
+</nav>
+<p><a class="doc-btn" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Instalar en Google Play</a></p>
+    </main>
+  </body>
+</html>

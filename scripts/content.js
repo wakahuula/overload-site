@@ -1,13 +1,20 @@
 /**
- * Inhalt der Website in drei Sprachen. `de` ist die Referenz, `en` und `el` müssen dieselbe
+ * Inhalt der Website in allen Sprachen. `de` ist die Referenz, die anderen müssen dieselbe
  * Schlüsselmenge tragen (tests/content.test.js erzwingt das). Aussagen nur, wenn
  * die veröffentlichte App sie erfüllt: Quelle sind der Eintrag bei Google Play
- * und das README der App. Griechische Begriffe und Plannamen stammen aus `el.ts` und
- * `templateText.ts` der App.
+ * und das README der App. Begriffe und Plannamen stammen aus den Sprachdateien der App
+ * (`src/shared/i18n/`, `templateText*.ts`).
  */
 
 /** Name jeder Sprache in der Sprache selbst, in der Reihenfolge des Sprachmenüs. */
-export const LANG_NAMES = { de: 'Deutsch', en: 'English', el: 'Ελληνικά' };
+export const LANG_NAMES = {
+  de: 'Deutsch',
+  en: 'English',
+  el: 'Ελληνικά',
+  es: 'Español',
+  pt: 'Português (Brasil)',
+  fr: 'Français',
+};
 
 export const LANGS = Object.keys(LANG_NAMES);
 
@@ -165,7 +172,7 @@ export const content = {
     'faq.a4':
       'Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.',
     'faq.q5': 'Welche Sprachen gibt es?',
-    'faq.a5': 'Deutsch, Englisch und Griechisch.',
+    'faq.a5': 'Deutsch, Englisch, Griechisch, Spanisch, Portugiesisch (Brasilien) und Französisch.',
     'faq.q6': 'Kann ich meine Trainings aus Hevy oder Strong mitnehmen?',
     'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in Páme. Das geht auch mit JEFIT, FitNotes und Boostcamp.',
     'faq.q7': 'Was heißt Progressive Overload?',
@@ -333,7 +340,7 @@ export const content = {
     'faq.a4':
       'Yes. Switch to pounds and the app also works with pound plates. It shows distances in metres or feet.',
     'faq.q5': 'Which languages are there?',
-    'faq.a5': 'German, English and Greek.',
+    'faq.a5': 'German, English, Greek, Spanish, Portuguese (Brazil) and French.',
     'faq.q6': 'Can I bring my workouts from Hevy or Strong?',
     'faq.a6': 'Yes. You export them there as a file and open the file in Páme. This also works with JEFIT, FitNotes and Boostcamp.',
     'faq.q7': 'What does progressive overload mean?',
@@ -509,7 +516,7 @@ export const content = {
     'faq.a4':
       'Ναι. Αν αλλάξεις τη μονάδα σε λίβρες, η εφαρμογή υπολογίζει και με δίσκους σε λίβρες. Τις αποστάσεις τις δείχνει σε μέτρα ή πόδια.',
     'faq.q5': 'Ποιες γλώσσες υπάρχουν;',
-    'faq.a5': 'Ελληνικά, αγγλικά και γερμανικά.',
+    'faq.a5': 'Ελληνικά, αγγλικά, γερμανικά, ισπανικά, πορτογαλικά (Βραζιλίας) και γαλλικά.',
     'faq.q6': 'Μπορώ να φέρω τις προπονήσεις μου από το Hevy ή το Strong;',
     'faq.a6':
       'Ναι. Τις εξάγεις από εκεί ως αρχείο και ανοίγεις το αρχείο στο Páme. Το ίδιο ισχύει για JEFIT, FitNotes και Boostcamp.',
@@ -528,5 +535,518 @@ export const content = {
     'footer.web': 'Εφαρμογή web',
     'footer.note': 'Η σελίδα δεν χρησιμοποιεί cookies και δεν φορτώνει εργαλεία παρακολούθησης.',
     'footer.trademark': 'Το Google Play είναι εμπορικό σήμα της Google LLC.',
+  },
+  es: {
+    'meta.title': 'Páme: app de gimnasio y diario de entrenamiento para Android',
+    'meta.description':
+      'App gratis de fuerza para el gimnasio: progresión automática, descansos, calculadora de discos y planes. Android, sin conexión, sin cuenta ni anuncios.',
+    skip: 'Ir al contenido',
+
+    'nav.training': 'Entreno',
+    'nav.plans': 'Planes',
+    'nav.analysis': 'Estadísticas',
+    'nav.data': 'Tus datos',
+    'nav.faq': 'Preguntas',
+    'nav.help': 'Ayuda',
+    'nav.helpHref': 'es/help/',
+    'nav.install': 'Instalar',
+    'nav.menuLabel': 'Menú',
+    'nav.themeLabel': 'Tema oscuro',
+    'nav.langLabel': 'Idioma',
+
+    'hero.title1': 'Más fuerte,',
+    'hero.title2': 'paso a paso.',
+    'hero.lead':
+      'Páme es una app de entrenamiento de fuerza con diario incluido. Confirmas tus series y la app calcula cuánto poner en la barra la próxima vez.',
+    'hero.cta': 'Instalar en Google Play',
+    'hero.web': 'Abrir en el navegador',
+    'hero.note': 'Gratis para Android y en el navegador, sin cuenta y sin anuncios.',
+    'og.subtitle': 'Diario de entrenamiento para Android',
+    'hero.shotAlt':
+      'Inicio de la app: próximo entrenamiento Inferior volumen, semana 5 de 12, con seis ejercicios',
+
+    'training.title': 'Tu próxima serie ya está preparada',
+    'training.lead':
+      'El peso y las repeticiones vienen rellenos. Un toque confirma la serie y empieza el descanso.',
+    'training.item1': 'Tu última sesión aparece junto al ejercicio.',
+    'training.item2': 'El temporizador de descanso te avisa aunque la app esté en segundo plano.',
+    'training.item3': 'En una superserie, la app alterna sola entre los ejercicios.',
+    'training.item4': 'Detecta un récord en cuanto confirmas la serie.',
+    'training.plates': 'Junto al peso ves los discos de cada lado.',
+    'training.platesHref': 'es/help/plate-calculator/',
+    'training.link': 'Así va un entrenamiento',
+    'training.linkHref': 'es/help/workouts/',
+    'training.shotAlt':
+      'Entrenamiento en curso: press de banca con cuatro series, dos hechas, y debajo el descanso',
+
+    'demo.perSide': 'Por lado: {plates}',
+    'demo.barOnly': 'Solo la barra',
+
+    'prog.title1': 'Cada vez un poco más.',
+    'prog.title2': '¿Y si un día no sale?',
+    'prog.lead':
+      'Cada vez que completas el press de banca, estos cuatro planes suman 2,5\u00A0kg. Si no lo consigues, cada uno reacciona distinto.',
+    'prog.planLabel': 'Plan',
+    'prog.sessions': 'Sesiones',
+    'prog.rule.foundation':
+      '4×5+ significa cuatro series de cinco repeticiones y, en la última, todas las que puedas. Dos fallos seguidos quitan un 7,5\u00A0% del peso.',
+    'prog.rule.gzclp':
+      'Tras un fallo el peso se mantiene y haces más series con menos repeticiones: primero 5×3+, luego 6×2+ y luego 10×1+. Si tampoco sale 10×1+, vuelves a 5×3+ con un 10\u00A0% menos.',
+    'prog.rule.icf':
+      '5×5 significa cinco series de cinco repeticiones. Dos fallos seguidos quitan un 10\u00A0% del peso.',
+    'prog.rule.ppl':
+      '5×5+ significa cinco series de cinco repeticiones y, en la última, todas las que puedas. Solo tres fallos seguidos quitan un 10\u00A0% del peso.',
+    'prog.point.made': 'Sesión {n}: {weight}, {scheme}, conseguida',
+    'prog.point.missed': 'Sesión {n}: {weight}, {scheme}, no conseguida',
+    'prog.point.next': 'Sesión {n}: {weight}, {scheme}, la siguiente',
+    'prog.success': 'Conseguido',
+    'prog.fail': 'No conseguido',
+    'prog.reset': 'Reiniciar',
+    'prog.link': 'Todas las reglas de progresión',
+    'prog.linkHref': 'es/help/progression/',
+    'prog.event.start': 'Empiezas con {weight} y {scheme}.',
+    'prog.event.increase': 'Conseguido, {step} más. La próxima vez, {weight}.',
+    'prog.event.step': 'El peso se queda en {weight}. Sigues con {scheme}.',
+    'prog.event.hold':
+      'El peso se mantiene. Si vuelves a fallar, baja un {percent}\u00A0%.',
+    'prog.event.holdMore':
+      'El peso se mantiene. Tras {left} fallos seguidos más, baja un {percent}\u00A0%.',
+    'prog.event.reset': 'Otra vez sin conseguirlo: {percent}\u00A0% menos, redondeado hacia abajo a {weight}.',
+    'prog.event.resetLadder':
+      'Otra vez sin conseguirlo: {percent}\u00A0% menos, redondeado a {weight}, y vuelta a {scheme}.',
+    'prog.fact1':
+      'Después del entrenamiento ves en qué serie te faltaron repeticiones y cuántas.',
+    'prog.fact2': 'Si te saltas un ejercicio, no cuenta como fallo.',
+    'prog.fact3':
+      'GZCLP suma las repeticiones de todas las series. Una última serie fuerte compensa una floja.',
+    'prog.fact4':
+      'Si tu plan no tiene regla para los fallos, tú decides si mantienes el peso o lo bajas.',
+
+    'plans.title': 'Elige un plan hecho o crea el tuyo',
+    'plans.lead':
+      'Nueve planes son de Páme y tres de ellos no necesitan barra. En el editor defines tú los ejercicios, las superseries y las semanas de descarga.',
+    'plans.name1': 'Páme Cimientos',
+    'plans.name2': 'Páme Construcción',
+    'plans.name4': 'Páme Cumbre',
+    'plans.name7': 'Páme En casa',
+    'plans.home7': 'Sin equipo, 3 días por semana',
+    'plans.level1': 'Principiante, 3 días por semana',
+    'plans.level2': 'Principiante a intermedio, 4 días por semana',
+    'plans.level4': 'Avanzado, 4 días por semana',
+    'plans.more': 'También: GZCLP, nSuns, Ice Cream Fitness, dos planes PPL y el Dumbbell Stopgap.',
+    'plans.link': 'Comparar todos los planes',
+    'plans.linkHref': 'es/help/plans/',
+    'plans.aiTitle': 'Un plan hecho con tu IA',
+    'plans.aiText':
+      'Páme te escribe las instrucciones para un asistente de IA. Luego pegas su respuesta en la app.',
+    'plans.aiLink': 'Ver el formato de plan',
+    'plans.shotAlt': 'Lista de planes de la app con el plan activo Páme Construcción',
+
+    'analysis.title': 'Mira cómo avanzas',
+    'analysis.lead':
+      'De cada ejercicio ves tu máximo estimado a lo largo del tiempo. Además, tus récords, un calendario y el informe semanal.',
+    'analysis.muscles':
+      'La app cuenta tus series por músculo y compara cuánto empujas y cuánto tiras.',
+    'analysis.link': 'Cómo leer las estadísticas',
+    'analysis.linkHref': 'es/help/statistics/',
+    'analysis.statsAlt': 'Estadísticas de sentadilla: evolución del máximo estimado en tres meses',
+    'analysis.musclesAlt': 'Series por grupo muscular de esta semana y la relación entre empuje y tirón',
+    'analysis.note': 'Todas las capturas de la app muestran datos de ejemplo.',
+    'extras.title': 'Más funciones',
+    'extras.freeTitle': 'Entrenamiento libre sin plan',
+    'extras.warmupTitle': 'Series de calentamiento según el peso de trabajo',
+    'extras.cardioTitle': 'Cardio con tiempo, distancia y ritmo',
+    'extras.figureTitle': 'Figura 3D animada para 272 ejercicios',
+    'extras.widgetTitle': 'Cinco widgets para la pantalla de inicio',
+    'extras.medalTitle': 'Medallas de cuatro niveles',
+
+    'data.title': 'Tus entrenamientos se quedan contigo',
+    'data.lead':
+      'Páme guarda todo en tu dispositivo y funciona sin internet. No hay cuenta, ni anuncios, ni rastreo.',
+    'data.importTitle': 'Trae tu historial',
+    'data.importText':
+      'Importas como archivo tu historial de Strong, Hevy, JEFIT, FitNotes o Boostcamp.',
+    'data.exportTitle': 'Llévatelo',
+    'data.exportText': 'Exportas tus entrenamientos en CSV o todo junto como copia de seguridad en JSON.',
+    'data.backupTitle': 'Copia de seguridad',
+    'data.backupText':
+      'Si la copia de seguridad de Android está activada, hay una copia en tu cuenta de Google. Nosotros no la vemos.',
+    'data.moveLink': 'Traer entrenamientos de otra app',
+    'data.moveHref': 'es/help/import-export/',
+    'data.privacyLink': 'Leer la política de privacidad',
+
+    'faq.title': 'Preguntas frecuentes',
+    'faq.q1': '¿Páme es gratis?',
+    'faq.a1':
+      'Sí. Entrenar, usar planes y exportar es gratis. Más adelante, como mucho, podrían costar dinero funciones extra como la sincronización o un análisis ampliado.',
+    'faq.q2': '¿Hay Páme para iPhone?',
+    'faq.a2':
+      'Por ahora no. Pero puedes abrir Páme en el navegador. Los entrenamientos que anotes ahí se guardan solo en ese navegador.',
+    'faq.q3': '¿Necesito internet en el gimnasio?',
+    'faq.a3':
+      'No. En la app de Android, los entrenamientos, las estadísticas y la exportación funcionan sin conexión. La versión web necesita internet para abrirse.',
+    'faq.q4': '¿Puedo entrenar en libras?',
+    'faq.a4':
+      'Sí. Cambias a libras y la app calcula también con discos en libras. Las distancias las muestra en metros o pies.',
+    'faq.q5': '¿En qué idiomas está?',
+    'faq.a5': 'Alemán, inglés, griego, español, portugués (Brasil) y francés.',
+    'faq.q6': '¿Puedo traer mis entrenamientos de Hevy o Strong?',
+    'faq.a6': 'Sí. Allí los exportas como archivo y abres el archivo en Páme. También funciona con JEFIT, FitNotes y Boostcamp.',
+    'faq.q7': '¿Qué es la sobrecarga progresiva?',
+    'faq.a7': 'Subes la carga poco a poco, con más peso, más repeticiones o más series. Páme calcula esos pasos según la regla de tu plan.',
+
+    'download.title': '¿Listo para la próxima sesión?',
+    'download.lead': 'Instala Páme, elige un plan y empieza.',
+
+    'footer.privacy': 'Política de privacidad',
+    'footer.privacyHref': 'es/privacy/',
+    'footer.plan': 'Formato de plan',
+    'footer.planHref': 'es/plan/',
+    'footer.help': 'Ayuda',
+    'footer.web': 'Versión web',
+    'footer.note': 'Esta página no usa cookies ni carga rastreadores.',
+    'footer.trademark': 'Google Play es una marca de Google LLC.',
+  },
+  pt: {
+    'meta.title': 'Páme: app de musculação e diário de treino para Android',
+    'meta.description':
+      'App de academia grátis para musculação: progressão automática, timer de descanso, calculadora de anilhas e planos de treino. Android, offline e sem conta.',
+    skip: 'Ir para o conteúdo',
+
+    'nav.training': 'Treino',
+    'nav.plans': 'Planos',
+    'nav.analysis': 'Estatísticas',
+    'nav.data': 'Seus dados',
+    'nav.faq': 'Dúvidas',
+    'nav.help': 'Ajuda',
+    'nav.helpHref': 'pt/help/',
+    'nav.install': 'Instalar',
+    'nav.menuLabel': 'Menu',
+    'nav.themeLabel': 'Tema escuro',
+    'nav.langLabel': 'Idioma',
+
+    'hero.title1': 'Mais forte,',
+    'hero.title2': 'passo a passo.',
+    'hero.lead':
+      'O Páme é um app de musculação com diário de treino. Você confirma as séries e o app calcula o que vai na barra da próxima vez.',
+    'hero.cta': 'Instalar pelo Google Play',
+    'hero.web': 'Abrir no navegador',
+    'hero.note': 'Grátis no Android e no navegador, sem conta e sem anúncios.',
+    'og.subtitle': 'Registro de treinos para Android',
+    'hero.shotAlt':
+      'Tela inicial do app: próximo treino Inferiores (volume), semana 5 de 12, com seis exercícios',
+
+    'training.title': 'Sua próxima série já está pronta',
+    'training.lead':
+      'Peso e repetições já vêm preenchidos. Um toque confirma a série e o descanso começa.',
+    'training.item1': 'O último treino aparece junto do exercício.',
+    'training.item2': 'O timer de descanso avisa mesmo com o app em segundo plano.',
+    'training.item3': 'No superset, o app alterna sozinho entre os exercícios.',
+    'training.item4': 'Ele reconhece um recorde assim que você confirma a série.',
+    'training.plates': 'Ao lado do peso aparecem as anilhas de cada lado.',
+    'training.platesHref': 'pt/help/plate-calculator/',
+    'training.link': 'Como funciona um treino',
+    'training.linkHref': 'pt/help/workouts/',
+    'training.shotAlt':
+      'Treino em andamento: supino reto com quatro séries, duas já feitas, com o timer de descanso embaixo',
+
+    'demo.perSide': 'Por lado: {plates}',
+    'demo.barOnly': 'Só a barra',
+
+    'prog.title1': 'Um pouco mais a cada vez.',
+    'prog.title2': 'E quando não dá certo?',
+    'prog.lead':
+      'Depois de cada supino reto concluído, estes quatro planos somam 2,5\u00A0kg. Se você não consegue, cada um reage de um jeito.',
+    'prog.planLabel': 'Plano',
+    'prog.sessions': 'Treinos',
+    'prog.rule.foundation':
+      '4×5+ são quatro séries de cinco repetições, fazendo na última o máximo possível. Duas falhas seguidas tiram 7,5% do peso.',
+    'prog.rule.gzclp':
+      'Depois de uma falha, o peso se mantém e você faz mais séries com menos repetições: primeiro 5×3+, depois 6×2+, depois 10×1+. Se o 10×1+ também não der certo, você volta para 5×3+ com 10% a menos.',
+    'prog.rule.icf':
+      '5×5 são cinco séries de cinco repetições. Duas falhas seguidas tiram 10% do peso.',
+    'prog.rule.ppl':
+      '5×5+ são cinco séries de cinco repetições, fazendo na última o máximo possível. Só três falhas seguidas tiram 10% do peso.',
+    'prog.point.made': 'Treino {n}: {weight}, {scheme}, concluído',
+    'prog.point.missed': 'Treino {n}: {weight}, {scheme}, não concluído',
+    'prog.point.next': 'Treino {n}: {weight}, {scheme}, o próximo',
+    'prog.success': 'Consegui',
+    'prog.fail': 'Não consegui',
+    'prog.reset': 'Recomeçar',
+    'prog.link': 'Todas as regras de progressão explicadas',
+    'prog.linkHref': 'pt/help/progression/',
+    'prog.event.start': 'Você começa com {weight} e {scheme}.',
+    'prog.event.increase': 'Conseguiu, {step} a mais. Na próxima vez, {weight}.',
+    'prog.event.step': 'O peso continua em {weight}. Agora é {scheme}.',
+    'prog.event.hold':
+      'O peso se mantém. Se você não conseguir de novo, ele cai {percent}%.',
+    'prog.event.holdMore':
+      'O peso se mantém. Com mais {left} falhas seguidas, ele cai {percent}%.',
+    'prog.event.reset': 'Não deu de novo: {percent}% a menos, arredondado para baixo para {weight}.',
+    'prog.event.resetLadder':
+      'Não deu de novo: {percent}% a menos, arredondado para {weight}, e de volta para {scheme}.',
+    'prog.fact1':
+      'Depois do treino, você vê em qual série faltaram repetições e quantas.',
+    'prog.fact2': 'Pular um exercício não conta como falha.',
+    'prog.fact3':
+      'O GZCLP soma as repetições de todas as séries. Uma última série forte compensa uma fraca.',
+    'prog.fact4':
+      'Se o seu plano não tem regra para falhas, você decide se mantém ou baixa o peso.',
+
+    'plans.title': 'Use um plano pronto ou monte o seu',
+    'plans.lead':
+      'Nove planos são do Páme, três deles dispensam a barra. No editor, você define exercícios, supersets e semanas de deload.',
+    'plans.name1': 'Páme Base',
+    'plans.name2': 'Páme Construção',
+    'plans.name4': 'Páme Cume',
+    'plans.name7': 'Páme Em casa',
+    'plans.home7': 'Sem equipamento, 3 dias por semana',
+    'plans.level1': 'Iniciante, 3 dias por semana',
+    'plans.level2': 'Iniciante a intermediário, 4 dias por semana',
+    'plans.level4': 'Avançado, 4 dias por semana',
+    'plans.more': 'Também tem: GZCLP, nSuns, Ice Cream Fitness, dois planos PPL e o Dumbbell Stopgap.',
+    'plans.link': 'Compare todos os planos',
+    'plans.linkHref': 'pt/help/plans/',
+    'plans.aiTitle': 'Plano feito pela sua IA',
+    'plans.aiText':
+      'O Páme escreve um prompt para um assistente de IA. Você cola a resposta de volta no app.',
+    'plans.aiLink': 'Ver o formato de plano',
+    'plans.shotAlt': 'Lista de planos do app com o plano ativo Páme Construção',
+
+    'analysis.title': 'Veja sua evolução',
+    'analysis.lead':
+      'Em cada exercício, você vê seu máximo estimado ao longo do tempo. Também há seus recordes, um calendário e o relatório semanal.',
+    'analysis.muscles':
+      'O app conta suas séries por músculo e compara o quanto você empurra e puxa.',
+    'analysis.link': 'Como ler as estatísticas',
+    'analysis.linkHref': 'pt/help/statistics/',
+    'analysis.statsAlt': 'Estatísticas do agachamento: evolução do máximo estimado em três meses',
+    'analysis.musclesAlt': 'Séries por grupo muscular nesta semana e proporção entre empurrar e puxar',
+    'analysis.note': 'Todas as imagens do app mostram dados de exemplo.',
+    'extras.title': 'Outras funções',
+    'extras.freeTitle': 'Treino livre sem plano',
+    'extras.warmupTitle': 'Séries de aquecimento a partir do peso de trabalho',
+    'extras.cardioTitle': 'Cardio com tempo, distância e ritmo',
+    'extras.figureTitle': 'Figura 3D animada para 272 exercícios',
+    'extras.widgetTitle': 'Cinco widgets para a tela inicial',
+    'extras.medalTitle': 'Medalhas em quatro níveis',
+
+    'data.title': 'Seu treino fica com você',
+    'data.lead':
+      'O Páme salva tudo no seu aparelho e funciona sem internet. Não há conta, anúncios nem rastreamento.',
+    'data.importTitle': 'Mudar de app',
+    'data.importText':
+      'Importe como arquivo seu histórico do Strong, Hevy, JEFIT, FitNotes ou Boostcamp.',
+    'data.exportTitle': 'Levar com você',
+    'data.exportText': 'Exporte seus treinos em CSV ou tudo junto como backup em JSON.',
+    'data.backupTitle': 'Fazer backup',
+    'data.backupText':
+      'Com o backup do Android ativado, há uma cópia na sua Conta do Google. Nós não temos acesso a ela.',
+    'data.moveLink': 'Trazer treinos de outro app',
+    'data.moveHref': 'pt/help/import-export/',
+    'data.privacyLink': 'Ler a política de privacidade',
+
+    'faq.title': 'Perguntas frequentes',
+    'faq.q1': 'O Páme é grátis?',
+    'faq.a1':
+      'Sim. Treino, planos e exportação são grátis. No futuro, no máximo recursos extras, como sincronização ou análises avançadas, poderão ser pagos.',
+    'faq.q2': 'Tem Páme para iPhone?',
+    'faq.a2':
+      'No momento, não. Mas você pode abrir o Páme no navegador. Os treinos registrados ali ficam salvos só nesse navegador.',
+    'faq.q3': 'Preciso de internet na academia?',
+    'faq.a3':
+      'Não. No app para Android, treino, estatísticas e exportação funcionam offline. O app web precisa de internet para abrir.',
+    'faq.q4': 'Posso treinar em libras?',
+    'faq.a4':
+      'Sim. Mude para libras e o app também calcula com anilhas em libras. As distâncias aparecem em metros ou pés.',
+    'faq.q5': 'Quais idiomas estão disponíveis?',
+    'faq.a5': 'Alemão, inglês, grego, espanhol, português (Brasil) e francês.',
+    'faq.q6': 'Posso trazer meus treinos do Hevy ou do Strong?',
+    'faq.a6': 'Sim. Exporte os treinos como arquivo nesses apps e abra o arquivo no Páme. Também funciona com JEFIT, FitNotes e Boostcamp.',
+    'faq.q7': 'O que é sobrecarga progressiva?',
+    'faq.a7': 'É aumentar o esforço aos poucos, com mais peso, mais repetições ou mais séries. O Páme calcula esses passos de acordo com a regra do seu plano.',
+
+    'download.title': 'Pronto para o próximo treino?',
+    'download.lead': 'Instale o Páme, escolha um plano e comece.',
+
+    'footer.privacy': 'Política de privacidade',
+    'footer.privacyHref': 'pt/privacy/',
+    'footer.plan': 'Formato de plano',
+    'footer.planHref': 'pt/plan/',
+    'footer.help': 'Ajuda',
+    'footer.web': 'App web',
+    'footer.note': 'Este site não usa cookies e não carrega rastreadores.',
+    'footer.trademark': 'Google Play é uma marca da Google LLC.',
+  },
+  fr: {
+    'meta.title': 'Páme\u00A0: appli de musculation et carnet d’entraînement Android',
+    'meta.description':
+      'Appli de musculation gratuite avec progression automatique, minuteur de repos, calcul des disques et programmes. Android, hors ligne, sans compte ni pub.',
+    skip: 'Aller au contenu',
+
+    'nav.training': 'Séance',
+    'nav.plans': 'Programmes',
+    'nav.analysis': 'Stats',
+    'nav.data': 'Tes données',
+    'nav.faq': 'Questions',
+    'nav.help': 'Aide',
+    'nav.helpHref': 'fr/help/',
+    'nav.install': 'Installer',
+    'nav.menuLabel': 'Menu',
+    'nav.themeLabel': 'Thème sombre',
+    'nav.langLabel': 'Langue',
+
+    'hero.title1': 'Plus fort,',
+    'hero.title2': 'petit à petit.',
+    'hero.lead':
+      'Páme est une appli de musculation avec carnet d’entraînement. Tu valides tes séries, l’appli calcule la charge à mettre sur la barre la prochaine fois.',
+    'hero.cta': 'Installer sur Google Play',
+    'hero.web': 'Ouvrir dans le navigateur',
+    'hero.note': 'Gratuit sur Android et dans le navigateur, sans compte et sans publicité.',
+    'og.subtitle': 'Carnet de musculation pour Android',
+    'hero.shotAlt':
+      'Écran d’accueil de l’appli\u00A0: prochaine séance Bas volume, semaine 5 sur 12, avec six exercices',
+
+    'training.title': 'Ta prochaine série est déjà prête',
+    'training.lead':
+      'La charge et les répétitions sont remplies. Un appui valide la série, puis le repos démarre.',
+    'training.item1': 'La dernière séance s’affiche directement sur l’exercice.',
+    'training.item2': 'Le minuteur de repos te prévient aussi quand l’appli est en arrière-plan.',
+    'training.item3': 'En superset, l’appli passe d’elle-même d’un exercice à l’autre.',
+    'training.item4': 'Elle détecte un record dès que tu valides la série.',
+    'training.plates': 'À côté de la charge s’affichent les disques par côté.',
+    'training.platesHref': 'fr/help/plate-calculator/',
+    'training.link': 'Comment se déroule une séance',
+    'training.linkHref': 'fr/help/workouts/',
+    'training.shotAlt':
+      'Séance en cours\u00A0: développé couché avec quatre séries, dont deux faites, et le minuteur de repos en dessous',
+
+    'demo.perSide': 'Par côté\u00A0: {plates}',
+    'demo.barOnly': 'La barre seule',
+
+    'prog.title1': 'Un peu plus à chaque fois.',
+    'prog.title2': 'Et quand ça ne passe pas\u00A0?',
+    'prog.lead':
+      'Après chaque développé couché réussi, ces quatre programmes ajoutent 2,5\u00A0kg. Quand tu échoues, chacun réagit à sa façon.',
+    'prog.planLabel': 'Programme',
+    'prog.sessions': 'Séances',
+    'prog.rule.foundation':
+      '4×5+ veut dire quatre séries de cinq répétitions, avec autant de reps que possible à la dernière. Deux échecs d’affilée retirent 7,5\u00A0% de la charge.',
+    'prog.rule.gzclp':
+      'Après un échec, la charge reste la même et tu fais plus de séries avec moins de répétitions\u00A0: d’abord 5×3+, puis 6×2+, puis 10×1+. Si 10×1+ ne passe pas non plus, tu reviens à 5×3+ avec 10\u00A0% de moins.',
+    'prog.rule.icf':
+      '5×5 veut dire cinq séries de cinq répétitions. Deux échecs d’affilée retirent 10\u00A0% de la charge.',
+    'prog.rule.ppl':
+      '5×5+ veut dire cinq séries de cinq répétitions, avec autant de reps que possible à la dernière. Il faut trois échecs d’affilée pour retirer 10\u00A0% de la charge.',
+    'prog.point.made': 'Séance {n}\u00A0: {weight}, {scheme}, réussie',
+    'prog.point.missed': 'Séance {n}\u00A0: {weight}, {scheme}, ratée',
+    'prog.point.next': 'Séance {n}\u00A0: {weight}, {scheme}, à venir',
+    'prog.success': 'Réussi',
+    'prog.fail': 'Raté',
+    'prog.reset': 'Recommencer',
+    'prog.link': 'Toutes les règles de progression expliquées',
+    'prog.linkHref': 'fr/help/progression/',
+    'prog.event.start': 'Tu commences avec {weight} et {scheme}.',
+    'prog.event.increase': 'Réussi, {step} de plus. La prochaine fois, {weight}.',
+    'prog.event.step': 'La charge reste à {weight}. On continue avec {scheme}.',
+    'prog.event.hold':
+      'La charge reste la même. Si tu échoues encore, elle baisse de {percent}\u00A0%.',
+    'prog.event.holdMore':
+      'La charge reste la même. Encore {left} échecs d’affilée et elle baisse de {percent}\u00A0%.',
+    'prog.event.reset': 'Encore raté\u00A0: {percent}\u00A0% de moins, arrondi vers le bas à {weight}.',
+    'prog.event.resetLadder':
+      'Encore raté\u00A0: {percent}\u00A0% de moins, arrondi à {weight}, et retour à {scheme}.',
+    'prog.fact1':
+      'Après la séance, tu vois dans quelle série il t’a manqué des répétitions, et combien.',
+    'prog.fact2': 'Sauter un exercice ne compte pas comme un échec.',
+    'prog.fact3':
+      'GZCLP additionne les répétitions de toutes les séries. Une grosse dernière série compense une série faible.',
+    'prog.fact4':
+      'Si ton programme n’a pas de règle pour les échecs, c’est toi qui décides de garder ou de baisser la charge.',
+
+    'plans.title': 'Prends un programme tout fait ou crée le tien',
+    'plans.lead':
+      'Neuf programmes sont signés Páme, dont trois sans barre. Dans l’éditeur, tu choisis toi-même les exercices, les supersets et les semaines de deload.',
+    'plans.name1': 'Páme Fondations',
+    'plans.name2': 'Páme Construction',
+    'plans.name4': 'Páme Sommet',
+    'plans.name7': 'Páme À domicile',
+    'plans.home7': 'Sans matériel, 3 jours par semaine',
+    'plans.level1': 'Débutant, 3 jours par semaine',
+    'plans.level2': 'Débutant à intermédiaire, 4 jours par semaine',
+    'plans.level4': 'Avancé, 4 jours par semaine',
+    'plans.more': 'Aussi inclus\u00A0: GZCLP, nSuns, Ice Cream Fitness, deux programmes PPL et le Dumbbell Stopgap.',
+    'plans.link': 'Comparer tous les programmes',
+    'plans.linkHref': 'fr/help/plans/',
+    'plans.aiTitle': 'Un programme de ton IA',
+    'plans.aiText':
+      'Páme rédige une consigne pour un assistant IA. Tu colles ensuite la réponse dans l’appli.',
+    'plans.aiLink': 'Voir le format des programmes',
+    'plans.shotAlt': 'Liste des programmes de l’appli avec le programme actif Páme Construction',
+
+    'analysis.title': 'Suis tes progrès',
+    'analysis.lead':
+      'Pour chaque exercice, tu vois ton 1RM estimé au fil du temps. S’y ajoutent tes records, un calendrier et le bilan de la semaine.',
+    'analysis.muscles':
+      'L’appli compte tes séries par muscle et compare la poussée et le tirage.',
+    'analysis.link': 'Comment lire les statistiques',
+    'analysis.linkHref': 'fr/help/statistics/',
+    'analysis.statsAlt': 'Statistiques du squat\u00A0: courbe du 1RM estimé sur trois mois',
+    'analysis.musclesAlt': 'Séries par groupe musculaire cette semaine et rapport entre poussée et tirage',
+    'analysis.note': 'Toutes les captures de l’appli montrent des données d’exemple.',
+    'extras.title': 'Autres fonctions',
+    'extras.freeTitle': 'Séance libre sans programme',
+    'extras.warmupTitle': 'Séries d’échauffement calculées à partir de la charge de travail',
+    'extras.cardioTitle': 'Cardio avec durée, distance et allure',
+    'extras.figureTitle': 'Figure 3D animée pour 272 exercices',
+    'extras.widgetTitle': 'Cinq widgets pour l’écran d’accueil',
+    'extras.medalTitle': 'Médailles sur quatre niveaux',
+
+    'data.title': 'Ton entraînement reste chez toi',
+    'data.lead':
+      'Páme enregistre tout sur ton appareil et fonctionne sans Internet. Pas de compte, pas de publicité, pas de suivi.',
+    'data.importTitle': 'Changer d’appli',
+    'data.importText':
+      'Tu importes ton historique de Strong, Hevy, JEFIT, FitNotes ou Boostcamp sous forme de fichier.',
+    'data.exportTitle': 'Emporter',
+    'data.exportText': 'Tu exportes tes séances en CSV, ou tout ensemble dans une sauvegarde JSON.',
+    'data.backupTitle': 'Sauvegarder',
+    'data.backupText':
+      'Si la sauvegarde Android est activée, une copie se trouve dans ton compte Google. Nous n’y avons pas accès.',
+    'data.moveLink': 'Reprendre les séances d’une autre appli',
+    'data.moveHref': 'fr/help/import-export/',
+    'data.privacyLink': 'Lire la politique de confidentialité',
+
+    'faq.title': 'Questions fréquentes',
+    'faq.q1': 'Páme est-elle gratuite\u00A0?',
+    'faq.a1':
+      'Oui. Les séances, les programmes et l’export sont gratuits. Plus tard, seules des fonctions en plus comme la synchronisation ou une analyse avancée pourraient être payantes.',
+    'faq.q2': 'Páme existe-t-elle sur iPhone\u00A0?',
+    'faq.a2':
+      'Pas pour le moment. Tu peux toutefois ouvrir Páme dans le navigateur. Les séances que tu y notes restent enregistrées uniquement dans ce navigateur.',
+    'faq.q3': 'Faut-il Internet à la salle\u00A0?',
+    'faq.a3':
+      'Non. Dans l’appli Android, les séances, les statistiques et l’export fonctionnent hors ligne. La version web a besoin d’Internet pour s’ouvrir.',
+    'faq.q4': 'Puis-je m’entraîner en livres\u00A0?',
+    'faq.a4':
+      'Oui. Tu passes en livres, et l’appli calcule aussi avec des disques en livres. Elle affiche les distances en mètres ou en pieds.',
+    'faq.q5': 'Quelles langues sont disponibles\u00A0?',
+    'faq.a5': 'Allemand, anglais, grec, espagnol, portugais (Brésil) et français.',
+    'faq.q6': 'Puis-je récupérer mes séances de Hevy ou Strong\u00A0?',
+    'faq.a6': 'Oui. Tu les exportes dans un fichier, puis tu ouvres ce fichier dans Páme. Ça marche aussi avec JEFIT, FitNotes et Boostcamp.',
+    'faq.q7': 'C’est quoi la surcharge progressive\u00A0?',
+    'faq.a7': 'Tu augmentes la charge de travail petit à petit, avec plus de poids, plus de répétitions ou plus de séries. Páme calcule ces étapes selon la règle de ton programme.',
+
+    'download.title': 'Prêt pour la prochaine séance\u00A0?',
+    'download.lead': 'Installe Páme, choisis un programme et lance-toi.',
+
+    'footer.privacy': 'Politique de confidentialité',
+    'footer.privacyHref': 'fr/privacy/',
+    'footer.plan': 'Format des programmes',
+    'footer.planHref': 'fr/plan/',
+    'footer.help': 'Aide',
+    'footer.web': 'Version web',
+    'footer.note': 'Ce site ne dépose aucun cookie et ne charge aucun traqueur.',
+    'footer.trademark': 'Google Play est une marque de Google LLC.',
   },
 };

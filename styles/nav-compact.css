@@ -1,6 +1,6 @@
 /**
  * Kopfzeile mit Menüknopf. Ab welcher Breite sie gilt, steht am <link> der Startseiten:
- * Griechische Wörter sind länger und brauchen das Menü früher (`NAV_BREAKPOINTS` in
+ * Manche Sprachen haben längere Wörter und brauchen das Menü früher (`NAV_BREAKPOINTS` in
  * `tools/build-langs.mjs`).
  */
 

@@ -3,10 +3,14 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+import { LANGS } from '../scripts/content.js';
+
 const read = (path) => readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), 'utf8');
 
 const schema = JSON.parse(read('plan/v1.schema.json'));
-const pages = { de: read('de/plan/index.html'), el: read('el/plan/index.html'), en: read('plan/index.html') };
+const pages = Object.fromEntries(
+  LANGS.map((lang) => [lang, read(lang === 'en' ? 'plan/index.html' : `${lang}/plan/index.html`)]),
+);
 
 /** Das Beispiel steht HTML-escaped im einzigen <pre>-Block der Seite. */
 function example(html) {
@@ -45,6 +49,10 @@ for (const [lang, html] of Object.entries(pages)) {
       assertFields(entry, week, 'Woche');
       for (const day of entry.days) assert.ok(day === null || day in plan.workouts, `Training fehlt: ${day}`);
     }
+  });
+
+  test(`${lang}: der Seitenkopf verweist auf das JSON-Schema`, () => {
+    assert.match(html, /<link rel="alternate" type="application\/schema\+json" href="https:\/\/pamegym\.app\/plan\/v1\.schema\.json" \/>/);
   });
 
   test(`${lang}: nennt jede Progressionsregel des Schemas`, () => {
