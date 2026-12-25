@@ -37,6 +37,7 @@ export const content = {
     'hero.cta': 'Bei Google Play installieren',
     'hero.web': 'Im Browser öffnen',
     'hero.note': 'Kostenlos für Android und im Browser, ohne Konto und ohne Werbung.',
+    'og.subtitle': 'Trainings-Tracker für Android',
     'hero.shotAlt':
       'Startseite der App: nächstes Training Unterkörper Volumen, Woche 5 von 12, mit sechs Übungen',
 
@@ -208,6 +209,7 @@ export const content = {
     'hero.cta': 'Get it on Google Play',
     'hero.web': 'Open in browser',
     'hero.note': 'Free for Android and in the browser, with no account and no ads.',
+    'og.subtitle': 'Workout tracker for Android',
     'hero.shotAlt':
       'Home screen of the app: the next lower body workout, week 5 of 12, with six exercises',
 
@@ -374,6 +376,7 @@ export const content = {
     'hero.cta': 'Λήψη από το Google Play',
     'hero.web': 'Άνοιγμα στον περιηγητή',
     'hero.note': 'Δωρεάν για Android και στον περιηγητή, χωρίς λογαριασμό και χωρίς διαφημίσεις.',
+    'og.subtitle': 'Ημερολόγιο προπόνησης για Android',
     'hero.shotAlt':
       'Αρχική οθόνη της εφαρμογής: η επόμενη προπόνηση για το κάτω μέρος του σώματος, εβδομάδα 5 από 12, με έξι ασκήσεις',
 
