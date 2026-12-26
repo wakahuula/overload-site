@@ -887,23 +887,32 @@
     },
     "muscles": {
       "type": "array",
-      "maxItems": 14,
+      "maxItems": 21,
       "items": {
+        "description": "\"shoulders\" and \"back\" are former names. Use the delts and upper_back or lower_back instead.",
         "enum": [
           "chest",
-          "back",
-          "shoulders",
+          "upper_back",
+          "lower_back",
+          "front_delts",
+          "side_delts",
+          "rear_delts",
           "biceps",
           "triceps",
           "forearms",
           "abs",
+          "obliques",
           "quads",
           "hamstrings",
           "glutes",
+          "adductors",
+          "abductors",
           "calves",
           "traps",
           "lats",
-          "full_body"
+          "full_body",
+          "shoulders",
+          "back"
         ]
       }
     }

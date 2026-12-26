@@ -38,52 +38,52 @@ Full description and JSON Schema: https://pamegym.app/plan/
 
 One line each: value, name | muscles, the primary ones first | equipment.
 
-- `bench-press` Bench Press | chest, shoulders, triceps | barbell, bench, rack
-- `squat` Squat | quads, glutes, hamstrings | barbell, rack
-- `deadlift` Deadlift | back, hamstrings, glutes, traps | barbell
-- `overhead-press` Overhead Press | shoulders, triceps, chest | barbell, rack
-- `barbell-row` Barbell Row | back, lats, biceps, forearms | barbell
-- `pull-up` Pull-up | lats, back, biceps, forearms | pullupBar
-- `incline-dumbbell-press` Incline Dumbbell Press | chest, shoulders, triceps | dumbbell, inclineBench
-- `romanian-deadlift` Romanian Deadlift | hamstrings, glutes, back | barbell
+- `bench-press` Bench Press | chest, front_delts, triceps | barbell, bench, rack
+- `squat` Squat | quads, glutes, hamstrings, lower_back | barbell, rack
+- `deadlift` Deadlift | lower_back, hamstrings, glutes, traps | barbell
+- `overhead-press` Overhead Press | front_delts, side_delts, triceps, chest | barbell, rack
+- `barbell-row` Barbell Row | upper_back, lats, biceps, forearms, rear_delts | barbell
+- `pull-up` Pull-up | lats, upper_back, biceps, forearms, rear_delts | pullupBar
+- `incline-dumbbell-press` Incline Dumbbell Press | chest, front_delts, triceps | dumbbell, inclineBench
+- `romanian-deadlift` Romanian Deadlift | hamstrings, glutes, lower_back | barbell
 - `leg-press` Leg Press | quads, glutes, hamstrings | legPress
 - `bicep-curl` Bicep Curl | biceps, forearms | dumbbell
 - `tricep-pushdown` Tricep Pushdown | triceps | cable
-- `lateral-raise` Lateral Raise | shoulders | dumbbell
-- `cable-row` Seated Cable Row | back, lats, biceps, forearms | cable
-- `dip` Dip | triceps, chest, shoulders | dipBar
-- `face-pull` Face Pull | shoulders, traps, back | cable
-- `dumbbell-row` Dumbbell Bent Over Row | back, lats, biceps | dumbbell
-- `plank` (time) Plank | abs, glutes | bodyweight
-- `dead-hang` (time) Dead Hang | forearms, lats, shoulders | pullupBar
-- `farmer-carry` (time) Farmer Carry | forearms, traps, abs | dumbbell
-- `incline-bench-press` Incline Bench Press | chest, shoulders, triceps | barbell, inclineBench, rack
-- `dumbbell-bench-press` Dumbbell Bench Press | chest, triceps, shoulders | dumbbell, bench
-- `decline-bench-press` Decline Bench Press | chest, triceps, shoulders | barbell, bench, rack
-- `machine-chest-press` Machine Chest Press | chest, triceps, shoulders | machine
-- `pec-deck` Pec Deck | chest, shoulders | machine
-- `cable-fly` Cable Fly | chest, shoulders | cable
-- `push-up` Push-up | chest, triceps, abs | none
+- `lateral-raise` Lateral Raise | side_delts, front_delts | dumbbell
+- `cable-row` Seated Cable Row | upper_back, lats, lower_back, biceps, forearms, rear_delts | cable
+- `dip` Dip | triceps, chest, front_delts | dipBar
+- `face-pull` Face Pull | rear_delts, upper_back, traps | cable
+- `dumbbell-row` Dumbbell Bent Over Row | upper_back, lats, biceps, rear_delts | dumbbell
+- `plank` (time) Plank | abs, obliques, glutes | bodyweight
+- `dead-hang` (time) Dead Hang | forearms, lats, abs | pullupBar
+- `farmer-carry` (time) Farmer Carry | forearms, traps, abs, obliques | dumbbell
+- `incline-bench-press` Incline Bench Press | chest, front_delts, triceps | barbell, inclineBench, rack
+- `dumbbell-bench-press` Dumbbell Bench Press | chest, triceps, front_delts | dumbbell, bench
+- `decline-bench-press` Decline Bench Press | chest, triceps, front_delts | barbell, bench, rack
+- `machine-chest-press` Machine Chest Press | chest, triceps, front_delts | machine
+- `pec-deck` Pec Deck | chest, front_delts | machine
+- `cable-fly` Cable Fly | chest, front_delts | cable
+- `push-up` Push-up | chest, triceps, abs, front_delts | none
 - `weighted-push-up` Weighted Push-up | chest, triceps, abs | none
-- `seated-dumbbell-press` Dumbbell Seated Shoulder Press | shoulders, triceps | dumbbell, bench
-- `arnold-press` Arnold Press | shoulders, triceps | dumbbell
-- `cable-lateral-raise` Cable Lateral Raise | shoulders, traps | cable
-- `front-raise` Front Raise | shoulders, chest | dumbbell
-- `rear-delt-fly` Rear Delt Fly | shoulders, traps | dumbbell
-- `reverse-pec-deck` Reverse Pec Deck | shoulders, traps | machine
-- `upright-row` Upright Row | shoulders, traps, biceps | barbell
-- `t-bar-row` T-Bar Row | back, biceps, shoulders | machine
-- `one-arm-dumbbell-row` One-Arm Dumbbell Row | back, biceps | dumbbell
-- `chest-supported-row` Chest Supported Row | back, biceps, shoulders | machine
-- `machine-row` Machine Row | back, biceps | machine
-- `lat-pulldown` Lat Pulldown | lats, biceps | cable
-- `close-grip-lat-pulldown` Close-Grip Lat Pulldown | lats, biceps | cable
-- `straight-arm-pulldown` Straight-Arm Pulldown | lats, abs | cable
-- `assisted-pull-up` Assisted Pull-up | lats, biceps | machine
-- `weighted-pull-up` Weighted Pull-up | lats, biceps | pullupBar
-- `chin-up` Chin-up | biceps, lats | pullupBar
-- `shrug` Barbell Shrug | traps, forearms | barbell
-- `front-squat` Front Squat | quads, abs, glutes | barbell
+- `seated-dumbbell-press` Dumbbell Seated Shoulder Press | front_delts, side_delts, triceps | dumbbell, bench
+- `arnold-press` Arnold Press | front_delts, side_delts, triceps | dumbbell
+- `cable-lateral-raise` Cable Lateral Raise | side_delts, front_delts, traps | cable
+- `front-raise` Front Raise | front_delts, side_delts, chest | dumbbell
+- `rear-delt-fly` Rear Delt Fly | rear_delts, upper_back, traps | dumbbell
+- `reverse-pec-deck` Reverse Pec Deck | rear_delts, upper_back, traps | machine
+- `upright-row` Upright Row | side_delts, front_delts, traps, biceps | barbell
+- `t-bar-row` T-Bar Row | upper_back, lower_back, biceps, rear_delts | machine
+- `one-arm-dumbbell-row` One-Arm Dumbbell Row | upper_back, biceps, rear_delts | dumbbell
+- `chest-supported-row` Chest Supported Row | upper_back, biceps, rear_delts | machine
+- `machine-row` Machine Row | upper_back, biceps, rear_delts | machine
+- `lat-pulldown` Lat Pulldown | lats, biceps, rear_delts, upper_back | cable
+- `close-grip-lat-pulldown` Close-Grip Lat Pulldown | lats, biceps, rear_delts, upper_back | cable
+- `straight-arm-pulldown` Straight-Arm Pulldown | lats, abs, rear_delts | cable
+- `assisted-pull-up` Assisted Pull-up | lats, biceps, rear_delts, upper_back | machine
+- `weighted-pull-up` Weighted Pull-up | lats, biceps, rear_delts, upper_back | pullupBar
+- `chin-up` Chin-up | biceps, lats, upper_back | pullupBar
+- `shrug` Barbell Shrug | traps, forearms, upper_back | barbell
+- `front-squat` Front Squat | quads, abs, glutes, lower_back | barbell
 - `hack-squat` Hack Squat | quads, glutes | machine
 - `bulgarian-split-squat` Bulgarian Split Squat | quads, glutes, abs | dumbbell, bench
 - `walking-lunge` Walking Lunge | quads, glutes, hamstrings | dumbbell
@@ -93,7 +93,7 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `seated-leg-curl` Seated Leg Curl | hamstrings, calves | machine
 - `hip-thrust` Hip Thrust | glutes, hamstrings | barbell, bench
 - `glute-bridge` Glute Bridge | glutes, hamstrings | none
-- `good-morning` Good Morning | hamstrings, glutes, back | barbell
+- `good-morning` Good Morning | hamstrings, glutes, lower_back | barbell
 - `standing-calf-raise` Standing Calf Raise | calves | machine
 - `seated-calf-raise` Seated Calf Raise | calves | machine
 - `hammer-curl` Hammer Curl | biceps, forearms | dumbbell
@@ -101,83 +101,83 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `cable-curl` Cable Curl | biceps, forearms | cable
 - `reverse-curl` Reverse Curl | forearms, biceps | barbell
 - `wrist-curl` Wrist Curl | forearms | barbell
-- `overhead-tricep-extension` Overhead Tricep Extension | triceps, shoulders | cable
-- `skull-crusher` Skull Crusher | triceps, shoulders | barbell
-- `close-grip-bench-press` Close-Grip Bench Press | triceps, chest, shoulders | barbell, bench, rack
-- `assisted-dip` Assisted Dip | triceps, chest | machine
-- `side-plank` (time) Side Plank | abs, shoulders | none
+- `overhead-tricep-extension` Overhead Tricep Extension | triceps, front_delts | cable
+- `skull-crusher` Skull Crusher | triceps | barbell
+- `close-grip-bench-press` Close-Grip Bench Press | triceps, chest, front_delts | barbell, bench, rack
+- `assisted-dip` Assisted Dip | triceps, chest, front_delts | machine
+- `side-plank` (time) Side Plank | obliques, abs, glutes, abductors | none
 - `hanging-leg-raise` Hanging Leg Raise | abs, forearms | pullupBar
 - `cable-crunch` Cable Crunch | abs | cable
-- `ab-wheel` Ab Wheel Rollout | abs, shoulders | none
+- `ab-wheel` Ab Wheel Rollout | abs, obliques, front_delts, lats | none
 - `running` (distance) Running | quads | none
 - `walking` (distance) Walking | quads | none
 - `cycling` (distance) Cycling | quads | none
-- `rowing` (distance) Rowing | back, quads | none
+- `rowing` (distance) Rowing | upper_back, lats, quads, lower_back, glutes | none
 - `stair-climber` (time) Stair Climber | quads | none
-- `dumbbell-fly` Dumbbell Fly | chest, shoulders | dumbbell, bench
-- `incline-cable-fly` Incline Cable Fly | chest, shoulders | cable
-- `decline-dumbbell-press` Decline Dumbbell Press | chest, triceps, shoulders | dumbbell, bench
-- `smith-machine-bench-press` Smith Machine Bench Press | chest, triceps, shoulders | machine
-- `landmine-press` Landmine Press | shoulders, chest, triceps | barbell
-- `chest-dip` Chest Dip | chest, triceps, shoulders | dipBar
-- `weighted-dip` Weighted Dip | triceps, chest, shoulders | dipBar
-- `machine-shoulder-press` Machine Shoulder Press | shoulders, triceps | machine
-- `standing-dumbbell-press` Standing Dumbbell Press | shoulders, triceps, abs | dumbbell
-- `push-press` Push Press | shoulders, triceps, quads | barbell
-- `machine-lateral-raise` Machine Lateral Raise | shoulders, traps | machine
-- `cable-front-raise` Cable Front Raise | shoulders, chest | cable
-- `plate-front-raise` Plate Front Raise | shoulders, chest | plate
-- `cable-rear-delt-fly` Cable Rear Delt Fly | shoulders, traps | cable
-- `pendlay-row` Pendlay Row | back, biceps, shoulders | barbell
-- `inverted-row` Inverted Row | back, biceps, abs | none
-- `meadows-row` Meadows Row | back, biceps, shoulders | barbell
-- `single-arm-cable-row` Single-Arm Cable Row | back, biceps, shoulders | cable
+- `dumbbell-fly` Dumbbell Fly | chest, front_delts | dumbbell, bench
+- `incline-cable-fly` Incline Cable Fly | chest, front_delts | cable
+- `decline-dumbbell-press` Decline Dumbbell Press | chest, triceps, front_delts | dumbbell, bench
+- `smith-machine-bench-press` Smith Machine Bench Press | chest, triceps, front_delts | machine
+- `landmine-press` Landmine Press | front_delts, chest, triceps | barbell
+- `chest-dip` Chest Dip | chest, triceps, front_delts | dipBar
+- `weighted-dip` Weighted Dip | triceps, chest, front_delts | dipBar
+- `machine-shoulder-press` Machine Shoulder Press | front_delts, side_delts, triceps | machine
+- `standing-dumbbell-press` Standing Dumbbell Press | front_delts, side_delts, triceps, abs | dumbbell
+- `push-press` Push Press | front_delts, side_delts, triceps, quads | barbell
+- `machine-lateral-raise` Machine Lateral Raise | front_delts, side_delts, traps | machine
+- `cable-front-raise` Cable Front Raise | front_delts, side_delts, chest | cable
+- `plate-front-raise` Plate Front Raise | front_delts, side_delts, chest | plate
+- `cable-rear-delt-fly` Cable Rear Delt Fly | rear_delts, upper_back, traps | cable
+- `pendlay-row` Pendlay Row | upper_back, lower_back, biceps, rear_delts | barbell
+- `inverted-row` Inverted Row | upper_back, biceps, abs, rear_delts | none
+- `meadows-row` Meadows Row | upper_back, biceps, rear_delts | barbell
+- `single-arm-cable-row` Single-Arm Cable Row | upper_back, biceps, rear_delts | cable
 - `wide-grip-lat-pulldown` Wide-Grip Lat Pulldown | lats, biceps | cable
-- `neutral-grip-pull-up` Neutral-Grip Pull-up | lats, biceps, abs | pullupBar
-- `assisted-chin-up` Assisted Chin-up | biceps, lats | machine
+- `neutral-grip-pull-up` Neutral-Grip Pull-up | lats, upper_back, biceps, abs | pullupBar
+- `assisted-chin-up` Assisted Chin-up | biceps, lats, upper_back, rear_delts | machine
 - `weighted-chin-up` Weighted Chin-up | biceps, lats | pullupBar
-- `rack-pull` Rack Pull | back, glutes, hamstrings | barbell
-- `back-extension` Back Extension | back, glutes, hamstrings | none
-- `dumbbell-shrug` Dumbbell Shrug | traps, forearms | dumbbell
-- `goblet-squat` Goblet Squat | quads, glutes, abs | dumbbell
-- `smith-machine-squat` Smith Machine Squat | quads, glutes, abs | machine
+- `rack-pull` Rack Pull | lower_back, glutes, hamstrings | barbell
+- `back-extension` Back Extension | lower_back, glutes, hamstrings | none
+- `dumbbell-shrug` Dumbbell Shrug | traps, forearms, upper_back | dumbbell
+- `goblet-squat` Goblet Squat | quads, glutes, abs, adductors | dumbbell
+- `smith-machine-squat` Smith Machine Squat | quads, glutes, abs, lower_back | machine
 - `belt-squat` Belt Squat | quads, glutes | machine
-- `sumo-deadlift` Sumo Deadlift | hamstrings, glutes, quads | barbell
-- `trap-bar-deadlift` Trap Bar Deadlift | hamstrings, quads, forearms | barbell
+- `sumo-deadlift` Sumo Deadlift | hamstrings, glutes, adductors, quads, lower_back | barbell
+- `trap-bar-deadlift` Trap Bar Deadlift | hamstrings, quads, forearms, lower_back | barbell
 - `lying-leg-curl` Lying Leg Curl | hamstrings, calves | machine
 - `nordic-hamstring-curl` Nordic Hamstring Curl | hamstrings, glutes, calves | none
-- `single-leg-romanian-deadlift` Single-Leg Romanian Deadlift | hamstrings, glutes, abs | dumbbell
+- `single-leg-romanian-deadlift` Single-Leg Romanian Deadlift | hamstrings, glutes, abductors, lower_back, abs | dumbbell
 - `reverse-lunge` Reverse Lunge | quads, glutes, hamstrings | dumbbell
 - `split-squat` Split Squat | quads, glutes, abs | dumbbell
 - `cable-kickback` Cable Glute Kickback | glutes, hamstrings | cable
-- `hip-abduction-machine` Hip Abduction Machine | glutes, abs | machine
-- `single-leg-glute-bridge` Single-Leg Glute Bridge | glutes, hamstrings | none
+- `hip-abduction-machine` Hip Abduction Machine | abductors, glutes | machine
+- `single-leg-glute-bridge` Single-Leg Glute Bridge | glutes, hamstrings, lower_back | none
 - `barbell-glute-bridge` Barbell Glute Bridge | glutes, hamstrings, abs | barbell
 - `dumbbell-glute-bridge` Dumbbell Glute Bridge | glutes, hamstrings, abs | dumbbell
 - `dumbbell-hip-thrust` Dumbbell Hip Thrust | glutes, hamstrings | dumbbell, bench
 - `smith-machine-hip-thrust` Smith Machine Hip Thrust | glutes, hamstrings, abs | machine
-- `smith-machine-romanian-deadlift` Smith Machine Romanian Deadlift | hamstrings, glutes, back | machine
-- `dumbbell-romanian-deadlift` Dumbbell Romanian Deadlift | hamstrings, glutes, back | dumbbell
-- `kettlebell-romanian-deadlift` Kettlebell Romanian Deadlift | hamstrings, glutes, back | kettlebell
-- `cable-pull-through` Cable Pull-Through | glutes, hamstrings, back | cable
+- `smith-machine-romanian-deadlift` Smith Machine Romanian Deadlift | hamstrings, glutes, lower_back | machine
+- `dumbbell-romanian-deadlift` Dumbbell Romanian Deadlift | hamstrings, glutes, lower_back | dumbbell
+- `kettlebell-romanian-deadlift` Kettlebell Romanian Deadlift | hamstrings, glutes, lower_back | kettlebell
+- `cable-pull-through` Cable Pull-Through | glutes, hamstrings, lower_back | cable
 - `machine-glute-kickback` Machine Glute Kickback | glutes, hamstrings | machine
-- `cable-standing-hip-abduction` Cable Standing Hip Abduction | glutes, abs | cable
-- `cable-standing-hip-adduction` Cable Standing Hip Adduction | glutes, abs | cable
-- `hip-adduction-machine` Hip Adduction Machine | glutes, abs | machine
+- `cable-standing-hip-abduction` Cable Standing Hip Abduction | abductors, glutes, abs | cable
+- `cable-standing-hip-adduction` Cable Standing Hip Adduction | adductors, abs | cable
+- `hip-adduction-machine` Hip Adduction Machine | adductors | machine
 - `smith-machine-bulgarian-split-squat` Smith Machine Bulgarian Split Squat | quads, glutes, abs | machine
 - `smith-machine-reverse-lunge` Smith Machine Reverse Lunge | quads, glutes, hamstrings, abs | machine
 - `smith-machine-split-squat` Smith Machine Split Squat | quads, glutes, abs | machine
 - `heel-elevated-goblet-squat` Heel-Elevated Goblet Squat | quads, glutes, abs | dumbbell
-- `dumbbell-sumo-squat` Dumbbell Sumo Squat | glutes, quads, hamstrings | dumbbell
-- `dumbbell-sumo-deadlift` Dumbbell Sumo Deadlift | hamstrings, glutes, quads | dumbbell
+- `dumbbell-sumo-squat` Dumbbell Sumo Squat | glutes, adductors, quads, hamstrings | dumbbell
+- `dumbbell-sumo-deadlift` Dumbbell Sumo Deadlift | hamstrings, glutes, adductors, quads, lower_back | dumbbell
 - `front-foot-elevated-split-squat` Front-Foot Elevated Split Squat | quads, glutes, abs | dumbbell
 - `deficit-reverse-lunge` Deficit Reverse Lunge | glutes, quads, hamstrings, abs | dumbbell
-- `dumbbell-lateral-lunge` Dumbbell Lateral Lunge | quads, glutes, hamstrings | dumbbell
-- `dumbbell-curtsy-lunge` Dumbbell Curtsy Lunge | glutes, quads, hamstrings, abs | dumbbell
+- `dumbbell-lateral-lunge` Dumbbell Lateral Lunge | quads, glutes, adductors, hamstrings | dumbbell
+- `dumbbell-curtsy-lunge` Dumbbell Curtsy Lunge | glutes, quads, abductors, hamstrings, abs | dumbbell
 - `landmine-squat` Landmine Squat | quads, glutes, abs | barbell
-- `kettlebell-swing` Kettlebell Swing | glutes, hamstrings, abs | kettlebell
-- `glute-focused-back-extension` Glute-Focused Back Extension | glutes, hamstrings, back | none
-- `reverse-hyperextension` Reverse Hyperextension | glutes, hamstrings, back | machine
+- `kettlebell-swing` Kettlebell Swing | glutes, hamstrings, abs, lower_back | kettlebell
+- `glute-focused-back-extension` Glute-Focused Back Extension | glutes, hamstrings, lower_back | none
+- `reverse-hyperextension` Reverse Hyperextension | glutes, hamstrings, lower_back | machine
 - `donkey-calf-raise` Donkey Calf Raise | calves | machine
 - `leg-press-calf-raise` Leg Press Calf Raise | calves | machine
 - `wall-sit` (time) Wall Sit | quads, glutes, abs | none
@@ -188,362 +188,362 @@ One line each: value, name | muscles, the primary ones first | equipment.
 - `spider-curl` Spider Curl | biceps, forearms | dumbbell, inclineBench
 - `rope-hammer-curl` Rope Hammer Curl | biceps, forearms | cable
 - `drag-curl` Drag Curl | biceps, forearms | barbell
-- `rope-tricep-pushdown` Rope Tricep Pushdown | triceps, shoulders | cable
-- `dumbbell-skull-crusher` Dumbbell Skull Crusher | triceps, shoulders | dumbbell
-- `dumbbell-overhead-tricep-extension` Dumbbell Overhead Tricep Extension | triceps, shoulders | dumbbell
-- `single-arm-dumbbell-tricep-extension` Single-Arm Dumbbell Overhead Tricep Extension | triceps, shoulders | dumbbell
-- `bench-dip` Bench Dip | triceps, chest, shoulders | bench
-- `tricep-kickback` Tricep Kickback | triceps, shoulders | dumbbell
+- `rope-tricep-pushdown` Rope Tricep Pushdown | triceps | cable
+- `dumbbell-skull-crusher` Dumbbell Skull Crusher | triceps | dumbbell
+- `dumbbell-overhead-tricep-extension` Dumbbell Overhead Tricep Extension | triceps, front_delts | dumbbell
+- `single-arm-dumbbell-tricep-extension` Single-Arm Dumbbell Overhead Tricep Extension | triceps, front_delts | dumbbell
+- `bench-dip` Bench Dip | triceps, chest, front_delts | bench
+- `tricep-kickback` Tricep Kickback | triceps, rear_delts | dumbbell
 - `wrist-extension` Dumbbell Reverse Wrist Curl | forearms | dumbbell
 - `crunch` Crunch | abs | none
 - `reverse-crunch` Reverse Crunch | abs | none
-- `russian-twist` Russian Twist | abs, shoulders | none
-- `bicycle-crunch` Bicycle Crunch | abs, quads | none
-- `mountain-climber` (time) Mountain Climber | abs, shoulders, quads | none
-- `dead-bug` Dead Bug | abs, quads | none
-- `bird-dog` Bird Dog | abs, glutes, shoulders | none
-- `pallof-press` Pallof Press | abs, shoulders | cable
-- `cable-woodchop` Cable Woodchop | abs, shoulders | cable
+- `russian-twist` Russian Twist | obliques, abs | none
+- `bicycle-crunch` Bicycle Crunch | abs, obliques, quads | none
+- `mountain-climber` (time) Mountain Climber | abs, obliques, front_delts, quads | none
+- `dead-bug` Dead Bug | abs, obliques, quads | none
+- `bird-dog` Bird Dog | abs, lower_back, glutes, rear_delts | none
+- `pallof-press` Pallof Press | obliques, abs, glutes | cable
+- `cable-woodchop` Cable Woodchop | obliques, abs, front_delts | cable
 - `hanging-knee-raise` Hanging Knee Raise | abs, forearms | pullupBar
-- `captains-chair-knee-raise` Captain's Chair Knee Raise | abs, shoulders | machine
+- `captains-chair-knee-raise` Captain's Chair Knee Raise | abs | machine
 - `decline-sit-up` Decline Sit-Up | abs, quads | bench
 - `weighted-crunch` Weighted Crunch | abs | plate
-- `weighted-russian-twist` Weighted Russian Twist | abs, shoulders | dumbbell
-- `dumbbell-side-bend` Dumbbell Side Bend | abs, forearms | dumbbell
+- `weighted-russian-twist` Weighted Russian Twist | obliques, abs | dumbbell
+- `dumbbell-side-bend` Dumbbell Side Bend | obliques, abs, forearms, lower_back | dumbbell
 - `elliptical` (distance) Elliptical | quads | none
-- `swimming` (distance) Swimming | back, shoulders | none
-- `jump-rope` (time) Jump Rope | calves, shoulders | none
-- `assault-bike` (distance) Assault Bike | quads, shoulders | none
-- `skierg` (distance) SkiErg | back, triceps, abs | none
+- `swimming` (distance) Swimming | lats, front_delts, rear_delts, upper_back, abs | none
+- `jump-rope` (time) Jump Rope | calves, forearms, front_delts | none
+- `assault-bike` (distance) Assault Bike | quads, glutes, front_delts | none
+- `skierg` (distance) SkiErg | lats, triceps, abs, upper_back | none
 - `hiking` (distance) Hiking | quads, glutes | none
 - `treadmill-incline-walk` (distance) Treadmill Incline Walk | quads, glutes | none
-- `battle-ropes` (time) Battle Ropes | shoulders, abs | none
-- `incline-push-up` Incline Push-up | chest, triceps, shoulders, abs | none
-- `knee-push-up` Knee Push-up | chest, triceps, shoulders, abs | none
-- `wide-push-up` Wide Push-up | chest, shoulders, triceps, abs | none
-- `diamond-push-up` Diamond Push-up | triceps, chest, shoulders, abs | none
-- `decline-push-up` Decline Push-up | chest, shoulders, triceps, abs | none
-- `pike-push-up` Pike Push-up | shoulders, triceps, chest, abs | none
-- `feet-elevated-pike-push-up` Feet-Elevated Pike Push-up | shoulders, triceps, chest, abs | none
-- `archer-push-up` Archer Push-up | chest, triceps, shoulders, abs | none
-- `explosive-push-up` Explosive Push-up | chest, triceps, shoulders, abs | none
-- `hindu-push-up` Hindu Push-up | chest, shoulders, triceps, abs | none
-- `scapular-push-up` Scapular Push-up | traps, chest, shoulders, abs | none
-- `wall-push-up` Wall Push-up | chest, triceps, shoulders | wall
-- `wall-walk` Wall Walk | shoulders, abs, chest, triceps | wall
-- `wall-handstand-push-up` Wall Handstand Push-up | shoulders, triceps, abs, chest | wall
-- `handstand-push-up` Handstand Push-up | shoulders, triceps, abs, chest | none
-- `chair-dip` Chair Dip | triceps, chest, shoulders | chair
-- `doorway-row` Doorway Row | back, biceps, traps, abs | doorway
-- `prone-y-raise` Prone Y Raise | traps, shoulders | none
-- `prone-t-raise` Prone T Raise | traps, shoulders | none
-- `superman` Superman | back, glutes, traps, hamstrings | none
-- `reverse-snow-angel` Reverse Snow Angel | traps, shoulders, back | none
+- `battle-ropes` (time) Battle Ropes | front_delts, side_delts, abs | none
+- `incline-push-up` Incline Push-up | chest, triceps, front_delts, abs | none
+- `knee-push-up` Knee Push-up | chest, triceps, front_delts, abs | none
+- `wide-push-up` Wide Push-up | chest, front_delts, triceps, abs | none
+- `diamond-push-up` Diamond Push-up | triceps, chest, front_delts, abs | none
+- `decline-push-up` Decline Push-up | chest, front_delts, triceps, abs | none
+- `pike-push-up` Pike Push-up | front_delts, side_delts, triceps, chest, abs | none
+- `feet-elevated-pike-push-up` Feet-Elevated Pike Push-up | front_delts, side_delts, triceps, chest, abs | none
+- `archer-push-up` Archer Push-up | chest, triceps, front_delts, abs | none
+- `explosive-push-up` Explosive Push-up | chest, triceps, front_delts, abs | none
+- `hindu-push-up` Hindu Push-up | chest, front_delts, triceps, abs | none
+- `scapular-push-up` Scapular Push-up | traps, chest, front_delts, abs | none
+- `wall-push-up` Wall Push-up | chest, triceps, front_delts | wall
+- `wall-walk` Wall Walk | front_delts, side_delts, abs, chest, triceps | wall
+- `wall-handstand-push-up` Wall Handstand Push-up | front_delts, side_delts, triceps, abs, chest | wall
+- `handstand-push-up` Handstand Push-up | front_delts, side_delts, triceps, abs, chest | none
+- `chair-dip` Chair Dip | triceps, chest, front_delts | chair
+- `doorway-row` Doorway Row | upper_back, biceps, traps, abs | doorway
+- `prone-y-raise` Prone Y Raise | traps, side_delts, rear_delts, upper_back | none
+- `prone-t-raise` Prone T Raise | upper_back, rear_delts, traps | none
+- `superman` Superman | lower_back, glutes, hamstrings, traps | none
+- `reverse-snow-angel` Reverse Snow Angel | upper_back, rear_delts, traps, lower_back | none
 - `active-hang` (time) Active Hang | lats, traps, forearms, abs | pullupBar
-- `scapular-pull-up` Scapular Pull-up | lats, traps, forearms, abs | pullupBar
-- `negative-pull-up` Negative Pull-up | lats, biceps, traps, forearms | pullupBar
-- `commando-pull-up` Commando Pull-up | lats, biceps, traps, abs | pullupBar
-- `l-sit-pull-up` L-Sit Pull-up | lats, biceps, abs, forearms | pullupBar
+- `scapular-pull-up` Scapular Pull-up | lats, traps, forearms, abs, upper_back | pullupBar
+- `negative-pull-up` Negative Pull-up | lats, biceps, traps, forearms, rear_delts, upper_back | pullupBar
+- `commando-pull-up` Commando Pull-up | lats, biceps, traps, abs, upper_back | pullupBar
+- `l-sit-pull-up` L-Sit Pull-up | lats, biceps, upper_back, abs, forearms | pullupBar
 - `towel-pull-up` Towel Pull-up | lats, biceps, forearms, traps | towel
-- `bodyweight-squat` Bodyweight Squat | quads, glutes, hamstrings, abs | none
-- `pistol-squat` Pistol Squat | quads, glutes, hamstrings, abs | none
-- `assisted-pistol-squat` Assisted Pistol Squat | quads, glutes, hamstrings, abs | none
-- `shrimp-squat` Shrimp Squat | quads, glutes, hamstrings, abs | none
-- `cossack-squat` Cossack Squat | quads, glutes, hamstrings, abs | none
+- `bodyweight-squat` Bodyweight Squat | quads, glutes, hamstrings, abs, lower_back | none
+- `pistol-squat` Pistol Squat | quads, glutes, abductors, hamstrings, abs | none
+- `assisted-pistol-squat` Assisted Pistol Squat | quads, glutes, abductors, hamstrings, abs | none
+- `shrimp-squat` Shrimp Squat | quads, glutes, abductors, hamstrings, abs | none
+- `cossack-squat` Cossack Squat | quads, adductors, glutes, hamstrings, abs | none
 - `sissy-squat` Sissy Squat | quads, abs, calves | none
-- `forward-lunge` Bodyweight Lunge | quads, glutes, hamstrings, abs | none
-- `lateral-lunge` Lateral Lunge | quads, glutes, hamstrings, abs | none
-- `curtsy-lunge` Curtsy Lunge | glutes, quads, hamstrings, abs | none
-- `skater-squat` Skater Squat | quads, glutes, hamstrings, abs | none
-- `single-leg-box-squat` Single-Leg Box Squat | quads, glutes, hamstrings, abs | box
-- `step-down` Step-Down | quads, glutes, hamstrings, calves | box
+- `forward-lunge` Bodyweight Lunge | quads, glutes, hamstrings, abs, lower_back | none
+- `lateral-lunge` Lateral Lunge | quads, glutes, adductors, hamstrings, abs | none
+- `curtsy-lunge` Curtsy Lunge | glutes, quads, abductors, hamstrings, abs | none
+- `skater-squat` Skater Squat | quads, glutes, abductors, hamstrings, abs | none
+- `single-leg-box-squat` Single-Leg Box Squat | quads, glutes, abductors, hamstrings, abs | box
+- `step-down` Step-Down | quads, glutes, abductors, hamstrings, calves | box
 - `calf-raise` Bodyweight Calf Raise | calves | none
 - `single-leg-calf-raise` Single-Leg Calf Raise | calves, abs | none
 - `glute-bridge-march` Glute Bridge March | glutes, hamstrings, abs | none
-- `frog-pump` Frog Pump | glutes, hamstrings | none
+- `frog-pump` Frog Pump | glutes, abductors, hamstrings | none
 - `donkey-kick` Donkey Kick | glutes, hamstrings, abs | none
-- `fire-hydrant` Fire Hydrant | glutes, abs | none
-- `clamshell` Clamshell | glutes, abs | none
-- `side-lying-hip-abduction` Side-Lying Hip Abduction | glutes, abs | none
+- `fire-hydrant` Fire Hydrant | abductors, glutes, abs | none
+- `clamshell` Clamshell | abductors, glutes | none
+- `side-lying-hip-abduction` Side-Lying Hip Abduction | abductors, glutes, abs | none
 - `lying-hamstring-walkout` Lying Hamstring Walkout | hamstrings, glutes, abs | none
 - `towel-hamstring-curl` Towel Hamstring Curl | hamstrings, glutes, abs | towel
 - `stability-ball-hamstring-curl` Stability Ball Hamstring Curl | hamstrings, glutes, abs | stabilityBall
-- `banded-lateral-walk` Banded Lateral Walk | glutes, quads, abs | band
-- `banded-monster-walk` Banded Monster Walk | glutes, quads, hamstrings, abs | band
+- `banded-lateral-walk` Banded Lateral Walk | abductors, glutes, quads | band
+- `banded-monster-walk` Banded Monster Walk | abductors, glutes, quads, hamstrings | band
 - `banded-squat` Banded Squat | quads, glutes, hamstrings, abs | band
 - `banded-kickback` Banded Kickback | glutes, hamstrings, abs | band
-- `banded-standing-hip-abduction` Banded Standing Hip Abduction | glutes, abs | band
-- `banded-seated-hip-abduction` Banded Seated Hip Abduction | glutes, abs | band
-- `band-pull-apart` Band Pull-Apart | traps, shoulders | band
-- `banded-face-pull` Banded Face Pull | traps, shoulders | band
-- `banded-row` Banded Row | back, biceps, traps | band
+- `banded-standing-hip-abduction` Banded Standing Hip Abduction | abductors, glutes, abs | band
+- `banded-seated-hip-abduction` Banded Seated Hip Abduction | abductors, glutes | band
+- `band-pull-apart` Band Pull-Apart | rear_delts, upper_back, traps | band
+- `banded-face-pull` Banded Face Pull | rear_delts, upper_back, traps | band
+- `banded-row` Banded Row | upper_back, biceps, traps, rear_delts | band
 - `banded-lat-pulldown` Banded Lat Pulldown | lats, biceps, abs | band
-- `banded-pallof-press` Banded Pallof Press | abs, glutes, shoulders | band
-- `banded-woodchop` Banded Woodchop | abs, shoulders, glutes | band
+- `banded-pallof-press` Banded Pallof Press | obliques, abs, glutes | band
+- `banded-woodchop` Banded Woodchop | obliques, abs, front_delts, glutes | band
 - `hollow-body-hold` (time) Hollow Body Hold | abs, quads | none
 - `hollow-rock` Hollow Rock | abs, quads | none
 - `v-up` V-Up | abs, quads | none
 - `flutter-kick` (time) Flutter Kick | abs, quads | none
 - `lying-leg-raise` Lying Leg Raise | abs, quads | none
 - `toe-touch` Toe Touch Crunch | abs | none
-- `heel-tap` Heel Tap | abs | none
-- `plank-shoulder-tap` Plank Shoulder Tap | abs, shoulders, chest | none
-- `bear-plank` (time) Bear Plank | abs, quads, shoulders | none
-- `bear-crawl` (time) Bear Crawl | abs, shoulders, quads | none
-- `inchworm` Inchworm | abs, shoulders, hamstrings, chest | none
-- `l-sit-hold` (time) L-Sit Hold | abs, triceps, quads, shoulders | none
+- `heel-tap` Heel Tap | obliques, abs | none
+- `plank-shoulder-tap` Plank Shoulder Tap | abs, obliques, front_delts, chest | none
+- `bear-plank` (time) Bear Plank | abs, quads, front_delts | none
+- `bear-crawl` (time) Bear Crawl | abs, front_delts, quads, obliques | none
+- `inchworm` Inchworm | abs, front_delts, hamstrings, chest | none
+- `l-sit-hold` (time) L-Sit Hold | abs, triceps, quads, front_delts | none
 - `seated-knee-tuck` Seated Knee Tuck | abs, quads | none
-- `side-plank-hip-dip` Side Plank Hip Dip | abs, shoulders, glutes | none
-- `copenhagen-plank` (time) Copenhagen Plank | abs, quads, glutes | none
-- `dragon-flag` Dragon Flag | abs, lats, quads | none
-- `burpee` Burpee | quads, chest, shoulders, abs | none
-- `squat-thrust` Squat Thrust | abs, quads, shoulders | none
+- `side-plank-hip-dip` Side Plank Hip Dip | obliques, abs, abductors, glutes | none
+- `copenhagen-plank` (time) Copenhagen Plank | adductors, obliques, abs, glutes | none
+- `dragon-flag` Dragon Flag | abs, lats, quads, lower_back | none
+- `burpee` Burpee | quads, chest, front_delts, abs | none
+- `squat-thrust` Squat Thrust | abs, quads, front_delts | none
 - `high-knees` (time) High Knees | quads, abs | none
-- `jumping-jack` (time) Jumping Jack | quads, shoulders, calves | none
-- `skater-hop` Skater Jump | quads, glutes, calves | none
-- `power-clean` Power Clean | hamstrings, glutes, traps, quads, back, shoulders | barbell
-- `larsen-press` Larsen Press | chest, triceps, shoulders | barbell, bench
-- `incline-cable-chest-press` Incline Cable Chest Press | chest, shoulders, triceps | cable, bench
-- `dumbbell-fly-press` Dumbbell Fly Press | chest, shoulders, triceps | dumbbell, bench
-- `iso-lateral-row` Single-Arm Iso Row | back, lats, biceps | machine
+- `jumping-jack` (time) Jumping Jack | quads, abductors, adductors, side_delts, calves | none
+- `skater-hop` Skater Jump | quads, glutes, abductors, calves | none
+- `power-clean` Power Clean | hamstrings, glutes, traps, quads, upper_back, lower_back, front_delts | barbell
+- `larsen-press` Larsen Press | chest, triceps, front_delts | barbell, bench
+- `incline-cable-chest-press` Incline Cable Chest Press | chest, front_delts, triceps | cable, bench
+- `dumbbell-fly-press` Dumbbell Fly Press | chest, front_delts, triceps | dumbbell, bench
+- `iso-lateral-row` Single-Arm Iso Row | upper_back, lats, biceps, rear_delts | machine
 - `bayesian-curl` Bayesian Curl | biceps, forearms | cable
-- `archer-pull-up` Archer Pull-up | lats, biceps, forearms, shoulders, back | pullupBar
-- `assisted-chest-dip` Assisted Chest Dip | chest, shoulders, triceps, forearms | machine
-- `back-lever` (time) Back Lever | lats, back, shoulders, glutes, abs | pullupBar
-- `band-assisted-pull-up` Band-Assisted Pull-up | lats, biceps, forearms, shoulders, back | band
+- `archer-pull-up` Archer Pull-up | lats, biceps, forearms, rear_delts, upper_back | pullupBar
+- `assisted-chest-dip` Assisted Chest Dip | chest, front_delts, triceps, forearms | machine
+- `back-lever` (time) Back Lever | lats, lower_back, front_delts, glutes, abs | pullupBar
+- `band-assisted-pull-up` Band-Assisted Pull-up | lats, biceps, forearms, rear_delts, upper_back | band
 - `banded-curl` Banded Curl | biceps, forearms | band
-- `banded-deadlift` Banded Deadlift | hamstrings, back, glutes, quads, traps | band
-- `banded-external-rotation` Banded External Rotation | shoulders | band
-- `banded-fly` Banded Fly | chest, shoulders | band
-- `banded-front-raise` Banded Front Raise | shoulders, chest | band
-- `banded-good-morning` Banded Good Morning | hamstrings, glutes, back | band
+- `banded-deadlift` Banded Deadlift | hamstrings, lower_back, glutes, quads, traps | band
+- `banded-external-rotation` Banded External Rotation | rear_delts | band
+- `banded-fly` Banded Fly | chest, front_delts | band
+- `banded-front-raise` Banded Front Raise | front_delts, side_delts, chest | band
+- `banded-good-morning` Banded Good Morning | hamstrings, glutes, lower_back | band
 - `banded-hammer-curl` Banded Hammer Curl | biceps, forearms | band
-- `banded-internal-rotation` Banded Internal Rotation | shoulders, forearms | band
+- `banded-internal-rotation` Banded Internal Rotation | front_delts, chest, forearms | band
 - `banded-kneeling-crunch` Banded Kneeling Crunch | abs | band
-- `banded-lateral-raise` Banded Lateral Raise | shoulders, traps | band
+- `banded-lateral-raise` Banded Lateral Raise | side_delts, front_delts, traps | band
 - `banded-lying-leg-curl` Banded Lying Leg Curl | hamstrings, calves | band
-- `banded-overhead-tricep-extension` Banded Overhead Tricep Extension | triceps, shoulders | band
-- `banded-reverse-fly` Banded Reverse Fly | shoulders, back, traps | band
-- `banded-romanian-deadlift` Banded Romanian Deadlift | hamstrings, glutes, back | band
-- `banded-shrug` Banded Shrug | traps, back | band
-- `banded-standing-chest-press` Banded Chest Press | chest, shoulders, triceps, forearms | band
-- `banded-standing-shoulder-press` Banded Shoulder Press | shoulders, traps, triceps | band
+- `banded-overhead-tricep-extension` Banded Overhead Tricep Extension | triceps, front_delts | band
+- `banded-reverse-fly` Banded Reverse Fly | rear_delts, upper_back, traps | band
+- `banded-romanian-deadlift` Banded Romanian Deadlift | hamstrings, glutes, lower_back | band
+- `banded-shrug` Banded Shrug | traps, upper_back | band
+- `banded-standing-chest-press` Banded Chest Press | chest, front_delts, triceps, forearms | band
+- `banded-standing-shoulder-press` Banded Shoulder Press | front_delts, side_delts, traps, triceps | band
 - `banded-terminal-knee-extension` Banded Terminal Knee Extension | quads | band
 - `banded-tricep-pushdown` Banded Tricep Pushdown | triceps | band
-- `banded-upright-row` Banded Upright Row | shoulders, traps, biceps | band
-- `barbell-bent-over-shrug` Barbell Bent-Over Shrug | traps, forearms, back, abs | barbell
-- `barbell-box-squat` Barbell Box Squat | quads, glutes, back, hamstrings | barbell
-- `barbell-bulgarian-split-squat` Barbell Bulgarian Split Squat | quads, glutes, back, hamstrings | barbell
+- `banded-upright-row` Banded Upright Row | side_delts, front_delts, traps, biceps | band
+- `barbell-bent-over-shrug` Barbell Bent-Over Shrug | traps, forearms, lower_back, abs | barbell
+- `barbell-box-squat` Barbell Box Squat | quads, glutes, lower_back, hamstrings, adductors | barbell
+- `barbell-bulgarian-split-squat` Barbell Bulgarian Split Squat | quads, glutes, lower_back, hamstrings, adductors | barbell
 - `barbell-calf-raise` Barbell Calf Raise | calves | barbell
 - `barbell-curl` Barbell Curl | biceps, forearms | barbell
-- `barbell-front-raise` Barbell Front Raise | shoulders, chest | barbell
-- `barbell-hang-power-snatch` Barbell Hang Power Snatch | glutes, hamstrings, quads, back | barbell
-- `barbell-jm-press` Barbell JM Press | triceps, chest, shoulders, forearms | barbell
-- `barbell-lunge` Barbell Lunge | quads, glutes, back, hamstrings | barbell
-- `barbell-overhead-shrug` Barbell Overhead Shrug | traps, forearms, back, abs | barbell
+- `barbell-front-raise` Barbell Front Raise | front_delts, side_delts, chest | barbell
+- `barbell-hang-power-snatch` Barbell Hang Power Snatch | glutes, hamstrings, quads, lower_back, upper_back, side_delts | barbell
+- `barbell-jm-press` Barbell JM Press | triceps, chest, front_delts, forearms | barbell
+- `barbell-lunge` Barbell Lunge | quads, glutes, lower_back, hamstrings | barbell
+- `barbell-overhead-shrug` Barbell Overhead Shrug | traps, forearms, lower_back, abs | barbell
 - `barbell-overhead-tricep-extension` Barbell Overhead Tricep Extension | triceps | barbell
-- `barbell-power-snatch` Barbell Power Snatch | glutes, hamstrings, quads, back | barbell
+- `barbell-power-snatch` Barbell Power Snatch | glutes, hamstrings, quads, lower_back, upper_back, side_delts | barbell
 - `barbell-preacher-curl` Barbell Preacher Curl | biceps | barbell
 - `barbell-pullover` Barbell Pullover | chest, lats, triceps | barbell
-- `barbell-push-jerk` Barbell Push Jerk | shoulders, triceps, glutes, quads, traps | barbell
-- `barbell-rear-delt-row` Barbell Rear Delt Row | shoulders, lats, back, traps | barbell
-- `barbell-reverse-lunge` Barbell Reverse Lunge | quads, glutes, back, hamstrings | barbell
+- `barbell-push-jerk` Barbell Push Jerk | front_delts, triceps, glutes, quads, traps | barbell
+- `barbell-rear-delt-row` Barbell Rear Delt Row | rear_delts, lats, upper_back, traps | barbell
+- `barbell-reverse-lunge` Barbell Reverse Lunge | quads, glutes, lower_back, hamstrings | barbell
 - `barbell-reverse-wrist-curl-on-bench` Barbell Reverse Wrist Curl | forearms | barbell
 - `barbell-split-squat` Barbell Split Squat | quads, glutes, hamstrings | barbell
-- `barbell-sumo-rack-pull` Barbell Sumo Rack Pull | glutes, hamstrings, quads, back | barbell
+- `barbell-sumo-rack-pull` Barbell Sumo Rack Pull | glutes, hamstrings, quads, adductors, lower_back, upper_back | barbell
 - `barbell-walking-lunge` Barbell Walking Lunge | quads, glutes, hamstrings | barbell
-- `behind-the-back-barbell-shrug` Behind the Back Barbell Shrug | traps, forearms, back | barbell
-- `behind-the-neck-lat-pulldown` Behind-the-Neck Lat Pulldown | lats, shoulders, back, traps | cable
-- `behind-the-neck-press` Behind the Neck Press | shoulders, traps, triceps | barbell
-- `bench-pull` Barbell Seal Row | lats, back, biceps, shoulders, traps | barbell
-- `bent-over-ez-bar-row` Bent-Over EZ-Bar Row | back, lats, biceps, shoulders | barbell
-- `block-pull` Block Pull | glutes, hamstrings, quads, back | barbell
-- `bodyweight-box-squat` Bodyweight Box Squat | quads, glutes, back, hamstrings | box
+- `behind-the-back-barbell-shrug` Behind the Back Barbell Shrug | traps, forearms, upper_back | barbell
+- `behind-the-neck-lat-pulldown` Behind-the-Neck Lat Pulldown | lats, rear_delts, upper_back, traps | cable
+- `behind-the-neck-press` Behind the Neck Press | front_delts, side_delts, traps, triceps | barbell
+- `bench-pull` Barbell Seal Row | lats, upper_back, biceps, rear_delts, traps | barbell
+- `bent-over-ez-bar-row` Bent-Over EZ-Bar Row | upper_back, lats, biceps, rear_delts | barbell
+- `block-pull` Block Pull | glutes, hamstrings, quads, lower_back, upper_back | barbell
+- `bodyweight-box-squat` Bodyweight Box Squat | quads, glutes, lower_back, hamstrings | box
 - `bodyweight-reverse-lunge` Bodyweight Reverse Lunge | quads, glutes, hamstrings | none
 - `bodyweight-split-squat` Bodyweight Split Squat | quads, glutes, hamstrings | none
 - `bodyweight-step-up` Bodyweight Step-Up | quads, glutes, calves, hamstrings | none
 - `bodyweight-walking-lunge` Bodyweight Walking Lunge | quads, glutes, hamstrings | none
 - `box-jump` Box Jump | quads, glutes, calves, hamstrings | box
-- `cable-chest-press` Cable Chest Press | chest, shoulders, triceps | cable
-- `cable-external-rotation` Cable External Rotation | shoulders | cable
-- `cable-internal-rotation` Cable Internal Rotation | shoulders, forearms | cable
+- `cable-chest-press` Cable Chest Press | chest, front_delts, triceps | cable
+- `cable-external-rotation` Cable External Rotation | rear_delts | cable
+- `cable-internal-rotation` Cable Internal Rotation | front_delts, chest, forearms | cable
 - `cable-overhead-curl` Cable Overhead Curl | biceps, forearms | cable
 - `cable-preacher-curl` Cable Preacher Curl | biceps | cable
 - `cable-reverse-curl` Cable Reverse Curl | biceps, forearms | cable
-- `cable-shrug` Cable Shrug | traps, back | cable
-- `cable-side-bend` Cable Side Bend | abs, back | cable
+- `cable-shrug` Cable Shrug | traps, upper_back | cable
+- `cable-side-bend` Cable Side Bend | obliques, abs, lower_back | cable
 - `cable-skull-crusher` Cable Skull Crusher | triceps | cable
-- `cable-tricep-kickback` Cable Tricep Kickback | triceps, shoulders | cable
-- `cable-upright-row` Cable Upright Row | shoulders, traps, biceps | cable
+- `cable-tricep-kickback` Cable Tricep Kickback | triceps, rear_delts | cable
+- `cable-upright-row` Cable Upright Row | side_delts, front_delts, traps, biceps | cable
 - `cable-wrist-curl` Cable Wrist Curl | forearms | cable
-- `cable-y-raise` Cable Y Raise | shoulders, traps | cable
+- `cable-y-raise` Cable Y Raise | side_delts, front_delts, rear_delts, traps | cable
 - `captains-chair-leg-raise` Captain's Chair Leg Raise | abs | machine
-- `chest-supported-dumbbell-row` Chest-Supported Dumbbell Row | back, lats, biceps, shoulders | dumbbell
-- `chest-supported-high-row-with-overhand-grip` Chest-Supported High Row | lats, back, shoulders, biceps | machine
-- `chest-supported-low-row-with-reverse-grip` Chest-Supported Low Row | back, lats, traps, shoulders | machine
-- `clean` Clean | quads, glutes, shoulders, back, hamstrings, traps | barbell
-- `clean-and-jerk` Clean and Jerk | quads, shoulders, glutes, back, traps, triceps | barbell
-- `clean-pull` Clean Pull | glutes, hamstrings, quads, traps | barbell
+- `chest-supported-dumbbell-row` Chest-Supported Dumbbell Row | upper_back, lats, biceps, rear_delts | dumbbell
+- `chest-supported-high-row-with-overhand-grip` Chest-Supported High Row | lats, upper_back, rear_delts, biceps | machine
+- `chest-supported-low-row-with-reverse-grip` Chest-Supported Low Row | upper_back, lats, traps, rear_delts | machine
+- `clean` Clean | quads, glutes, front_delts, lower_back, hamstrings, traps | barbell
+- `clean-and-jerk` Clean and Jerk | quads, front_delts, glutes, lower_back, traps, triceps | barbell
+- `clean-pull` Clean Pull | glutes, hamstrings, quads, lower_back, traps | barbell
 - `close-stance-leg-press` Close-Stance Leg Press | quads, glutes, hamstrings | legPress
 - `cross-body-hammer-curl` Cross Body Hammer Curl | biceps, forearms | dumbbell
-- `deadlift-with-snatch-grip` Deadlift with Snatch Grip | glutes, hamstrings, quads, back | barbell
-- `decline-chest-press` Decline Chest Press | chest, shoulders, triceps, forearms | machine
+- `deadlift-with-snatch-grip` Deadlift with Snatch Grip | glutes, hamstrings, quads, lower_back, upper_back | barbell
+- `decline-chest-press` Decline Chest Press | chest, front_delts, triceps, forearms | machine
 - `decline-crunch` Decline Crunch | abs | bench
-- `deficit-deadlift` Deficit Deadlift | hamstrings, back, glutes, lats, quads, traps | barbell
-- `deficit-push-up` Deficit Push-up | chest, shoulders, triceps | none
-- `double-kettlebell-clean` Kettlebell Clean | hamstrings, glutes, shoulders, back, forearms, traps | kettlebell
-- `double-kettlebell-clean-and-press` Kettlebell Clean and Press | shoulders, glutes, quads, abs, traps, triceps | kettlebell
-- `double-kettlebell-overhead-press` Double Kettlebell Overhead Press | shoulders, triceps, abs, traps | kettlebell
-- `double-kettlebell-row` Double Kettlebell Row | back, lats, biceps, traps | kettlebell
-- `dumbbell-bent-over-row-with-reverse-grip` Dumbbell Bent-Over Row with Reverse Grip | back, lats, biceps, traps | dumbbell
+- `deficit-deadlift` Deficit Deadlift | hamstrings, lower_back, glutes, lats, quads, traps | barbell
+- `deficit-push-up` Deficit Push-up | chest, front_delts, triceps | none
+- `double-kettlebell-clean` Kettlebell Clean | hamstrings, glutes, front_delts, lower_back, forearms, traps | kettlebell
+- `double-kettlebell-clean-and-press` Kettlebell Clean and Press | front_delts, side_delts, glutes, quads, abs, traps, triceps | kettlebell
+- `double-kettlebell-overhead-press` Double Kettlebell Overhead Press | front_delts, triceps, abs, traps | kettlebell
+- `double-kettlebell-row` Double Kettlebell Row | upper_back, lower_back, lats, biceps, traps | kettlebell
+- `dumbbell-bent-over-row-with-reverse-grip` Dumbbell Bent-Over Row with Reverse Grip | upper_back, lower_back, lats, biceps, traps | dumbbell
 - `dumbbell-calf-raise` Dumbbell Calf Raise | calves, forearms | dumbbell
-- `dumbbell-clean` Dumbbell Clean | quads, glutes, shoulders, back, hamstrings, traps | dumbbell
-- `dumbbell-clean-and-press` Dumbbell Clean and Press | quads, shoulders, glutes, back, traps, triceps | dumbbell
-- `dumbbell-curl-and-press` Dumbbell Curl and Press | shoulders, biceps, traps, triceps | dumbbell
-- `dumbbell-deadlift` Dumbbell Deadlift | hamstrings, back, glutes, lats, quads, traps | dumbbell
-- `dumbbell-floor-press` Dumbbell Floor Press | chest, shoulders, triceps | dumbbell
-- `dumbbell-front-squat` Dumbbell Front Squat | quads, glutes, back, hamstrings, abs | dumbbell
-- `dumbbell-incline-reverse-fly` Dumbbell Incline Reverse Fly | shoulders, traps, back | dumbbell
-- `dumbbell-kickstand-deadlift` B-Stance Romanian Deadlift | hamstrings, glutes, back | dumbbell
+- `dumbbell-clean` Dumbbell Clean | quads, glutes, front_delts, lower_back, hamstrings, traps | dumbbell
+- `dumbbell-clean-and-press` Dumbbell Clean and Press | quads, front_delts, glutes, lower_back, traps, triceps | dumbbell
+- `dumbbell-curl-and-press` Dumbbell Curl and Press | front_delts, side_delts, biceps, traps, triceps | dumbbell
+- `dumbbell-deadlift` Dumbbell Deadlift | hamstrings, lower_back, glutes, lats, quads, traps | dumbbell
+- `dumbbell-floor-press` Dumbbell Floor Press | chest, front_delts, triceps | dumbbell
+- `dumbbell-front-squat` Dumbbell Front Squat | quads, glutes, lower_back, hamstrings, abs | dumbbell
+- `dumbbell-incline-reverse-fly` Dumbbell Incline Reverse Fly | rear_delts, side_delts, traps, upper_back | dumbbell
+- `dumbbell-kickstand-deadlift` B-Stance Romanian Deadlift | hamstrings, glutes, lower_back, adductors | dumbbell
 - `dumbbell-lunge` Dumbbell Lunge | quads, glutes, hamstrings | dumbbell
-- `dumbbell-overhead-carry` (time) Dumbbell Overhead Carry | shoulders, abs, back, traps, triceps | dumbbell
+- `dumbbell-overhead-carry` (time) Dumbbell Overhead Carry | front_delts, side_delts, abs, obliques, lower_back, traps, triceps | dumbbell
 - `dumbbell-preacher-curl` Dumbbell Preacher Curl | biceps, forearms | dumbbell
 - `dumbbell-pullover` Dumbbell Pullover | chest, lats, triceps | dumbbell
-- `dumbbell-push-press` Dumbbell Push Press | shoulders, triceps, glutes, quads, traps | dumbbell
+- `dumbbell-push-press` Dumbbell Push Press | front_delts, side_delts, triceps, glutes, quads, traps | dumbbell
 - `dumbbell-reverse-curl` Dumbbell Reverse Curl | biceps, forearms | dumbbell
-- `dumbbell-shoulder-press` Dumbbell Shoulder Press | shoulders, traps, triceps | dumbbell
-- `dumbbell-snatch` Dumbbell Snatch | shoulders, glutes, traps, back, hamstrings, quads | dumbbell
+- `dumbbell-shoulder-press` Dumbbell Shoulder Press | front_delts, side_delts, traps, triceps | dumbbell
+- `dumbbell-snatch` Dumbbell Snatch | front_delts, glutes, traps, lower_back, hamstrings, quads | dumbbell
 - `dumbbell-squat` Dumbbell Squat | quads, glutes, hamstrings | dumbbell
-- `dumbbell-upright-row` Dumbbell Upright Row | shoulders, traps, biceps, back | dumbbell
+- `dumbbell-upright-row` Dumbbell Upright Row | side_delts, front_delts, traps, biceps, upper_back | dumbbell
 - `dumbbell-wrist-curl` Dumbbell Wrist Curl | forearms | dumbbell
-- `ez-bar-bench-press` EZ-Bar Bench Press | chest, shoulders, triceps | barbell
-- `ez-bar-front-raise` EZ-Bar Front Raise | shoulders | barbell
+- `ez-bar-bench-press` EZ-Bar Bench Press | chest, front_delts, triceps | barbell
+- `ez-bar-front-raise` EZ-Bar Front Raise | front_delts | barbell
 - `ez-bar-incline-skull-crusher` EZ-Bar Incline Skull Crusher | triceps, forearms | barbell
 - `ez-bar-overhead-tricep-extension` EZ-Bar Overhead Tricep Extension | triceps | barbell
 - `ez-bar-preacher-curl` EZ-Bar Preacher Curl | biceps | barbell
 - `ez-bar-reverse-curl` EZ-Bar Reverse Curl | biceps, forearms | barbell
-- `ez-bar-reverse-grip-row` EZ Bar Reverse Grip Row | lats, biceps, shoulders, back, traps | barbell
+- `ez-bar-reverse-grip-row` EZ Bar Reverse Grip Row | lats, biceps, rear_delts, upper_back, traps | barbell
 - `ez-bar-reverse-preacher-curl` EZ-Bar Reverse Preacher Curl | biceps, forearms | barbell
-- `ez-bar-romanian-deadlift` EZ-Bar Romanian Deadlift | hamstrings, glutes, back, forearms, traps | barbell
-- `ez-bar-shrug` EZ-Bar Shrug | traps, back | barbell
-- `ez-bar-upright-row` EZ-Bar Upright Row | shoulders, traps, biceps | barbell
-- `flexed-arm-hang` (time) Flexed Arm Hang | lats, biceps, forearms, back, traps | pullupBar
-- `floor-press` Floor Press | chest, shoulders, triceps | barbell
-- `front-lever` (time) Front Lever | lats, shoulders, biceps, back, abs | pullupBar
-- `handstand-hold` (time) Handstand Hold | shoulders, triceps, forearms, abs, traps | none
-- `hang-clean` Hang Clean | quads, glutes, traps, shoulders, back, hamstrings | barbell
-- `hang-power-clean` Hang Power Clean | quads, glutes, traps, back, hamstrings | barbell
-- `hang-snatch` Hang Snatch | quads, glutes, traps, shoulders, back, hamstrings | barbell
-- `high-cable-fly` High Cable Fly | chest, shoulders, biceps, forearms | cable
+- `ez-bar-romanian-deadlift` EZ-Bar Romanian Deadlift | hamstrings, glutes, lower_back, forearms, traps | barbell
+- `ez-bar-shrug` EZ-Bar Shrug | traps, upper_back | barbell
+- `ez-bar-upright-row` EZ-Bar Upright Row | side_delts, front_delts, traps, biceps | barbell
+- `flexed-arm-hang` (time) Flexed Arm Hang | lats, biceps, forearms, upper_back, traps | pullupBar
+- `floor-press` Floor Press | chest, front_delts, triceps | barbell
+- `front-lever` (time) Front Lever | lats, abs, biceps, lower_back, front_delts | pullupBar
+- `handstand-hold` (time) Handstand Hold | front_delts, side_delts, triceps, forearms, abs, traps | none
+- `hang-clean` Hang Clean | quads, glutes, traps, front_delts, lower_back, hamstrings | barbell
+- `hang-power-clean` Hang Power Clean | quads, glutes, traps, lower_back, hamstrings | barbell
+- `hang-snatch` Hang Snatch | quads, glutes, traps, front_delts, lower_back, hamstrings | barbell
+- `high-cable-fly` High Cable Fly | chest, front_delts, biceps, forearms | cable
 - `high-foot-leg-press` High-Foot Leg Press | glutes, hamstrings, quads | legPress
-- `high-plank` (time) High Plank | abs, back | none
+- `high-plank` (time) High Plank | abs, obliques | none
 - `horizontal-leg-press` Horizontal Leg Press | quads, glutes, hamstrings | legPress
-- `human-flag` Human Flag | lats, abs, shoulders, glutes, chest, triceps | none
-- `incline-chest-press` Incline Chest Press | chest, shoulders, triceps, forearms | machine
-- `incline-dumbbell-fly` Incline Dumbbell Fly | chest, shoulders, biceps | dumbbell
+- `human-flag` Human Flag | lats, obliques, abs, front_delts, glutes, chest, triceps | none
+- `incline-chest-press` Incline Chest Press | chest, front_delts, triceps, forearms | machine
+- `incline-dumbbell-fly` Incline Dumbbell Fly | chest, front_delts, biceps | dumbbell
 - `incline-hammer-curl` Incline Hammer Curl | biceps, forearms | dumbbell
-- `incline-lateral-raise` Incline Lateral Raise | shoulders, traps | dumbbell
-- `jefferson-curl` Jefferson Curl | hamstrings, back, glutes | dumbbell
+- `incline-lateral-raise` Incline Lateral Raise | side_delts, front_delts, rear_delts, traps | dumbbell
+- `jefferson-curl` Jefferson Curl | hamstrings, lower_back, glutes | dumbbell
 - `kettlebell-curl` Kettlebell Curl | biceps, forearms | kettlebell
-- `kettlebell-deadlift` Kettlebell Deadlift | hamstrings, back, glutes, forearms, quads | kettlebell
-- `kettlebell-farmers-walk` (time) Kettlebell Farmer's Walk | traps, forearms, back, glutes, quads, abs | kettlebell
-- `kettlebell-floor-press` Kettlebell Floor Press | chest, shoulders, triceps | kettlebell
+- `kettlebell-deadlift` Kettlebell Deadlift | hamstrings, lower_back, glutes, forearms, quads | kettlebell
+- `kettlebell-farmers-walk` (time) Kettlebell Farmer's Walk | traps, forearms, lower_back, glutes, quads, abs | kettlebell
+- `kettlebell-floor-press` Kettlebell Floor Press | chest, front_delts, triceps | kettlebell
 - `kettlebell-forward-lunge` Kettlebell Lunge | glutes, quads, hamstrings | kettlebell
-- `kettlebell-front-squat` Kettlebell Front Squat | quads, glutes, back, hamstrings, abs | kettlebell
+- `kettlebell-front-squat` Kettlebell Front Squat | quads, glutes, lower_back, hamstrings, abs | kettlebell
 - `kettlebell-goblet-squat` Kettlebell Goblet Squat | quads, glutes, hamstrings | kettlebell
-- `kettlebell-halo` Kettlebell Halo | shoulders, traps | kettlebell
-- `kettlebell-overhead-carry` (time) Kettlebell Overhead Carry | shoulders, forearms, abs, back, traps, triceps | kettlebell
+- `kettlebell-halo` Kettlebell Halo | side_delts, front_delts, rear_delts, traps | kettlebell
+- `kettlebell-overhead-carry` (time) Kettlebell Overhead Carry | front_delts, side_delts, forearms, abs, obliques, lower_back, traps, triceps | kettlebell
 - `kettlebell-tibialis-raise` Tibialis Raise | calves | kettlebell
-- `kettlebell-turkish-get-up` Kettlebell Turkish Get-Up | shoulders, glutes, abs, quads, triceps | kettlebell
-- `kettlebell-windmill` Kettlebell Windmill | shoulders, glutes, abs, back, hamstrings | kettlebell
-- `lean-away-lateral-raise` Lean-Away Cable Lateral Raise | shoulders, traps | cable
-- `low-bar-squat` Low Bar Squat | quads, glutes, hamstrings | barbell
-- `low-cable-fly` Low Cable Fly | chest, shoulders, biceps, forearms | cable
+- `kettlebell-turkish-get-up` Kettlebell Turkish Get-Up | front_delts, obliques, abs, glutes, quads, triceps | kettlebell
+- `kettlebell-windmill` Kettlebell Windmill | front_delts, obliques, abs, glutes, lower_back, hamstrings, adductors | kettlebell
+- `lean-away-lateral-raise` Lean-Away Cable Lateral Raise | side_delts, front_delts, rear_delts, traps | cable
+- `low-bar-squat` Low Bar Squat | quads, glutes, hamstrings, lower_back | barbell
+- `low-cable-fly` Low Cable Fly | chest, front_delts, biceps, forearms | cable
 - `lying-dumbbell-curl` Lying Dumbbell Curl | biceps, forearms | dumbbell, bench
-- `machine-back-extension` Machine Back Extension | back, glutes, hamstrings | machine
+- `machine-back-extension` Machine Back Extension | lower_back, glutes, hamstrings | machine
 - `machine-bicep-curl` Machine Bicep Curl | biceps | machine
 - `machine-calf-raise` Machine Calf Raise | calves | machine
-- `machine-deadlift` Machine Deadlift | hamstrings, back, glutes, quads, traps | machine
+- `machine-deadlift` Machine Deadlift | hamstrings, lower_back, glutes, quads, traps | machine
 - `machine-pullover` Machine Pullover | lats, chest, triceps | machine
 - `machine-seated-crunch` Machine Crunch | abs | machine
 - `machine-triceps-extension` Machine Triceps Extension | triceps | machine
-- `muscle-up` Muscle-up | lats, triceps, shoulders, biceps, chest | pullupBar
-- `one-arm-dumbbell-shoulder-press` One Arm Dumbbell Shoulder Press | shoulders, triceps, abs, traps | dumbbell
-- `one-arm-dumbbell-swing` Dumbbell Swing | hamstrings, glutes, back, forearms, shoulders | dumbbell
-- `one-arm-kettlebell-bottoms-up-press` One-Arm Kettlebell Bottoms-Up Press | shoulders, forearms, triceps | kettlebell
-- `one-arm-kettlebell-row` One Arm Kettlebell Row | back, lats, biceps, shoulders, traps | kettlebell
-- `one-arm-kettlebell-shoulder-press` One Arm Kettlebell Shoulder Press | shoulders, abs, traps, triceps | kettlebell
-- `one-arm-kettlebell-swing` One Arm Kettlebell Swing | hamstrings, glutes, shoulders, back, abs | kettlebell
-- `one-arm-lat-pulldown` One-Arm Lat Pulldown | lats, biceps, shoulders, back | cable
-- `one-arm-snatch` Kettlebell Snatch | glutes, hamstrings, quads, back | kettlebell
-- `overhead-squat` Overhead Squat | quads, glutes, back, shoulders, traps | barbell
-- `pause-deadlift` Pause Deadlift | hamstrings, back, glutes, quads, traps | barbell
-- `pause-squat` Pause Squat | quads, glutes, back, hamstrings | barbell
-- `paused-bench-press` Paused Bench Press | chest, shoulders, triceps | barbell
-- `paused-incline-bench-press` Paused Incline Bench Press | chest, shoulders, triceps | barbell
-- `paused-overhead-press` Paused Overhead Press | shoulders, traps, triceps | barbell
-- `planche` (time) Planche | chest, shoulders, triceps | none
-- `planche-lean` (time) Planche Lean | chest, shoulders, abs, triceps | none
-- `plank-push-up` Plank Push-up | abs, triceps, chest, shoulders | none
+- `muscle-up` Muscle-up | lats, triceps, front_delts, biceps, chest | pullupBar
+- `one-arm-dumbbell-shoulder-press` One Arm Dumbbell Shoulder Press | front_delts, side_delts, triceps, obliques, abs, traps | dumbbell
+- `one-arm-dumbbell-swing` Dumbbell Swing | hamstrings, glutes, lower_back, forearms, side_delts | dumbbell
+- `one-arm-kettlebell-bottoms-up-press` One-Arm Kettlebell Bottoms-Up Press | front_delts, side_delts, forearms, triceps | kettlebell
+- `one-arm-kettlebell-row` One Arm Kettlebell Row | upper_back, lats, biceps, rear_delts, traps | kettlebell
+- `one-arm-kettlebell-shoulder-press` One Arm Kettlebell Shoulder Press | front_delts, side_delts, obliques, abs, traps, triceps | kettlebell
+- `one-arm-kettlebell-swing` One Arm Kettlebell Swing | hamstrings, glutes, front_delts, lower_back, abs | kettlebell
+- `one-arm-lat-pulldown` One-Arm Lat Pulldown | lats, biceps, rear_delts, upper_back | cable
+- `one-arm-snatch` Kettlebell Snatch | glutes, hamstrings, quads, lower_back, upper_back, side_delts | kettlebell
+- `overhead-squat` Overhead Squat | quads, glutes, lower_back, side_delts, traps | barbell
+- `pause-deadlift` Pause Deadlift | hamstrings, lower_back, glutes, quads, traps | barbell
+- `pause-squat` Pause Squat | quads, glutes, lower_back, hamstrings | barbell
+- `paused-bench-press` Paused Bench Press | chest, front_delts, triceps | barbell
+- `paused-incline-bench-press` Paused Incline Bench Press | chest, front_delts, triceps | barbell
+- `paused-overhead-press` Paused Overhead Press | front_delts, side_delts, traps, triceps | barbell
+- `planche` (time) Planche | chest, front_delts, triceps | none
+- `planche-lean` (time) Planche Lean | chest, front_delts, abs, triceps | none
+- `plank-push-up` Plank Push-up | abs, triceps, chest, front_delts, obliques | none
 - `plate-loaded-glute-drive` Hip Thrust Machine | glutes, hamstrings, quads | machine
 - `plate-loaded-shrug` Machine Shrug | traps, forearms | machine
 - `plate-pinch` (time) Plate Pinch | forearms, traps | plate
 - `plyo-lunge` Jumping Lunge | quads, glutes, hamstrings | none
 - `preacher-hammer-curl` Preacher Hammer Curl | biceps, forearms | dumbbell
-- `pseudo-planche-push-up` Pseudo Planche Push-up | chest, shoulders, triceps | none
-- `renegade-row` Renegade Row | back, lats, biceps, abs | dumbbell
-- `reverse-grip-bent-over-row` Reverse Grip Bent Over Row | back, lats, biceps, traps | barbell
-- `reverse-grip-cable-row` Reverse-Grip Cable Row | lats, biceps, shoulders, back, traps | cable
-- `reverse-grip-lat-pulldown` Reverse Grip Lat Pulldown | lats, biceps, shoulders, back | cable
+- `pseudo-planche-push-up` Pseudo Planche Push-up | chest, front_delts, triceps | none
+- `renegade-row` Renegade Row | upper_back, lats, biceps, abs, obliques | dumbbell
+- `reverse-grip-bent-over-row` Reverse Grip Bent Over Row | upper_back, lower_back, lats, biceps, traps | barbell
+- `reverse-grip-cable-row` Reverse-Grip Cable Row | lats, biceps, rear_delts, upper_back, traps | cable
+- `reverse-grip-lat-pulldown` Reverse Grip Lat Pulldown | lats, biceps, rear_delts, upper_back | cable
 - `reverse-nordic-curl` Reverse Nordic Curl | quads, abs | none
-- `reverse-plank` (time) Reverse Plank | back, glutes, hamstrings, shoulders, triceps | none
+- `reverse-plank` (time) Reverse Plank | lower_back, glutes, hamstrings, rear_delts, triceps | none
 - `reverse-v-squats` Reverse V-Squat | quads, glutes, hamstrings | machine
 - `rope-climb` Rope Climb | lats, biceps, forearms, abs | none
-- `sandbag-carry` (time) Sandbag Carry | quads, glutes, biceps, back, abs | none
-- `seal-row` EZ-Bar Seal Row | back, lats, traps, shoulders | barbell
-- `seated-barbell-overhead-press` Seated Barbell Overhead Press | shoulders, traps, triceps | barbell
-- `seated-dip-machine` Seated Dip Machine | triceps, shoulders, chest | machine
+- `sandbag-carry` (time) Sandbag Carry | quads, glutes, biceps, lower_back, abs | none
+- `seal-row` EZ-Bar Seal Row | upper_back, lats, traps, rear_delts | barbell
+- `seated-barbell-overhead-press` Seated Barbell Overhead Press | front_delts, side_delts, traps, triceps | barbell
+- `seated-dip-machine` Seated Dip Machine | triceps, front_delts, chest | machine
 - `seated-dumbbell-curl` Seated Dumbbell Curl | biceps, forearms | dumbbell
-- `seated-dumbbell-lateral-raise` Seated Dumbbell Lateral Raise | shoulders, traps | dumbbell
+- `seated-dumbbell-lateral-raise` Seated Dumbbell Lateral Raise | side_delts, front_delts, traps | dumbbell
 - `seated-hammer-curl` Seated Hammer Curl | biceps, forearms | dumbbell
 - `seated-reverse-curl` Seated Reverse Curl | biceps, forearms | dumbbell
-- `side-lying-hip-adduction` Side Lying Hip Adduction | glutes | none
+- `side-lying-hip-adduction` Side Lying Hip Adduction | adductors | none
 - `single-arm-tricep-pushdown` Single Arm Tricep Pushdown | triceps, forearms | cable
 - `single-leg-extension` Single Leg Extension | quads | machine
 - `single-leg-hip-thrust` Single-Leg Hip Thrust | glutes, hamstrings, quads | none
 - `single-leg-press` Single Leg Press | quads, glutes, hamstrings | legPress
 - `sit-up` Sit-Up | abs | none
 - `sled-push` (distance) Sled Push | quads, calves, glutes, hamstrings, abs, triceps | none
-- `sled-row` (distance) Sled Row | lats, biceps, glutes, shoulders, back, traps | none
-- `smith-machine-bent-over-row` Smith Machine Bent Over Row | back, lats, biceps, traps | machine
+- `sled-row` (distance) Sled Row | lats, biceps, glutes, rear_delts, upper_back, traps | none
+- `smith-machine-bent-over-row` Smith Machine Bent Over Row | upper_back, lower_back, lats, biceps, traps | machine
 - `smith-machine-calf-raise` Smith Machine Calf Raise | calves | machine
-- `smith-machine-deadlift` Smith Machine Deadlift | hamstrings, back, glutes, quads, traps | machine
-- `smith-machine-incline-bench-press` Smith Machine Incline Bench Press | chest, shoulders, triceps | machine
-- `smith-machine-jm-press` Smith Machine JM Press | triceps, chest, shoulders, forearms | machine
-- `smith-machine-shoulder-press` Smith Machine Shoulder Press | shoulders, traps, triceps | machine
+- `smith-machine-deadlift` Smith Machine Deadlift | hamstrings, lower_back, glutes, quads, traps | machine
+- `smith-machine-incline-bench-press` Smith Machine Incline Bench Press | chest, front_delts, triceps | machine
+- `smith-machine-jm-press` Smith Machine JM Press | triceps, chest, front_delts, forearms | machine
+- `smith-machine-shoulder-press` Smith Machine Shoulder Press | front_delts, side_delts, traps, triceps | machine
 - `smith-machine-shrug` Smith Machine Shrug | traps, forearms | machine
-- `snatch` Snatch | quads, glutes, traps, back, hamstrings, shoulders | barbell
-- `snatch-pull` Snatch Pull | glutes, hamstrings, quads, traps | barbell
-- `split-jerk` Split Jerk | quads, shoulders, glutes, traps, triceps | barbell
-- `spoto-press` Spoto Press | chest, shoulders, triceps | barbell
+- `snatch` Snatch | quads, glutes, traps, lower_back, hamstrings, side_delts | barbell
+- `snatch-pull` Snatch Pull | glutes, hamstrings, quads, lower_back, traps | barbell
+- `split-jerk` Split Jerk | quads, front_delts, glutes, traps, triceps | barbell
+- `spoto-press` Spoto Press | chest, front_delts, triceps | barbell
 - `sprinting` (distance) Sprinting | quads, glutes, hamstrings | none
 - `stationary-bike` (distance) Stationary Bike | quads, calves, glutes, hamstrings | none
-- `stiff-leg-deadlift` Stiff Leg Deadlift | hamstrings, glutes, back, traps | barbell
+- `stiff-leg-deadlift` Stiff Leg Deadlift | hamstrings, glutes, lower_back, traps | barbell
 - `straight-bar-dip` Straight Bar Dip | chest, triceps | dipBar
-- `suitcase-carry` (time) Suitcase Carry | forearms, abs, back, glutes, quads, traps | kettlebell
-- `sumo-deadlift-high-pull` Sumo Deadlift High Pull | glutes, hamstrings, quads, shoulders | barbell
-- `sumo-squat` Sumo Squat | quads, glutes, back, hamstrings | barbell
-- `supine-windshield-wipers` Windshield Wipers | abs | none
-- `svend-press` Svend Press | chest, shoulders, triceps | plate
-- `thruster` Thruster | quads, shoulders, glutes, traps, triceps | barbell
-- `tire-flip` Tire Flip | glutes, hamstrings, quads, back | none
+- `suitcase-carry` (time) Suitcase Carry | forearms, obliques, abs, lower_back, glutes, quads, traps | kettlebell
+- `sumo-deadlift-high-pull` Sumo Deadlift High Pull | glutes, hamstrings, quads, side_delts, traps | barbell
+- `sumo-squat` Sumo Squat | quads, adductors, glutes, lower_back, hamstrings | barbell
+- `supine-windshield-wipers` Windshield Wipers | abs, obliques | none
+- `svend-press` Svend Press | chest, front_delts, triceps | plate
+- `thruster` Thruster | quads, front_delts, glutes, traps, triceps | barbell
+- `tire-flip` Tire Flip | glutes, hamstrings, quads, lower_back, upper_back | none
 - `toes-to-bar` Toes to Bar | abs, forearms, lats | pullupBar
-- `trap-bar-shrug` Trap Bar Shrug | traps, back | barbell
-- `twister` Torso Rotation Machine | abs | machine
-- `v-bar-lat-pulldown` V-Bar Lat Pulldown | lats, biceps, back, traps | cable
+- `trap-bar-shrug` Trap Bar Shrug | traps, upper_back | barbell
+- `twister` Torso Rotation Machine | obliques, abs | machine
+- `v-bar-lat-pulldown` V-Bar Lat Pulldown | lats, biceps, upper_back, traps | cable
 - `v-bar-tricep-pushdown` V-Bar Tricep Pushdown | triceps | cable
 - `v-squats` V-Squat | quads, glutes, hamstrings | machine
-- `wide-stance-leg-press` Wide-Stance Leg Press | glutes, hamstrings, quads | legPress
-- `wrist-roller` Wrist Roller | forearms, shoulders | plate
-- `zercher-squat` Zercher Squat | quads, glutes, biceps, back, hamstrings | barbell
+- `wide-stance-leg-press` Wide-Stance Leg Press | glutes, adductors, hamstrings, quads | legPress
+- `wrist-roller` Wrist Roller | forearms, front_delts | plate
+- `zercher-squat` Zercher Squat | quads, glutes, biceps, lower_back, hamstrings | barbell
 - `zottman-curl` Zottman Curl | biceps, forearms | dumbbell
