@@ -139,7 +139,7 @@ export const content = {
     'extras.freeTitle': 'Freies Training ohne Plan',
     'extras.warmupTitle': 'Aufwärmsätze aus dem Arbeitsgewicht',
     'extras.cardioTitle': 'Ausdauer mit Zeit, Strecke und Tempo',
-    'extras.figureTitle': 'Bewegte 3D-Figur für 272 Übungen',
+    'extras.figureTitle': 'Bewegte 3D-Figur für 392 Übungen',
     'extras.widgetTitle': 'Fünf Widgets für den Startbildschirm',
     'extras.medalTitle': 'Medaillen in vier Stufen',
 
@@ -307,7 +307,7 @@ export const content = {
     'extras.freeTitle': 'Free workouts without a plan',
     'extras.warmupTitle': 'Warm-up sets from your working weight',
     'extras.cardioTitle': 'Cardio with time, distance and pace',
-    'extras.figureTitle': 'Animated 3D figure for 272 exercises',
+    'extras.figureTitle': 'Animated 3D figure for 392 exercises',
     'extras.widgetTitle': 'Five home screen widgets',
     'extras.medalTitle': 'Medals in four tiers',
 
@@ -482,7 +482,7 @@ export const content = {
     'extras.freeTitle': 'Ελεύθερη προπόνηση χωρίς πρόγραμμα',
     'extras.warmupTitle': 'Σετ προθέρμανσης με βάση το βάρος εργασίας',
     'extras.cardioTitle': 'Αερόβια με χρόνο, απόσταση και ρυθμό',
-    'extras.figureTitle': 'Κινούμενη τρισδιάστατη φιγούρα για 272 ασκήσεις',
+    'extras.figureTitle': 'Κινούμενη τρισδιάστατη φιγούρα για 392 ασκήσεις',
     'extras.widgetTitle': 'Πέντε widget για την αρχική οθόνη',
     'extras.medalTitle': 'Μετάλλια σε τέσσερις βαθμίδες',
 
@@ -656,7 +656,7 @@ export const content = {
     'extras.freeTitle': 'Entrenamiento libre sin plan',
     'extras.warmupTitle': 'Series de calentamiento según el peso de trabajo',
     'extras.cardioTitle': 'Cardio con tiempo, distancia y ritmo',
-    'extras.figureTitle': 'Figura 3D animada para 272 ejercicios',
+    'extras.figureTitle': 'Figura 3D animada para 392 ejercicios',
     'extras.widgetTitle': 'Cinco widgets para la pantalla de inicio',
     'extras.medalTitle': 'Medallas de cuatro niveles',
 
@@ -827,7 +827,7 @@ export const content = {
     'extras.freeTitle': 'Treino livre sem plano',
     'extras.warmupTitle': 'Séries de aquecimento a partir do peso de trabalho',
     'extras.cardioTitle': 'Cardio com tempo, distância e ritmo',
-    'extras.figureTitle': 'Figura 3D animada para 272 exercícios',
+    'extras.figureTitle': 'Figura 3D animada para 392 exercícios',
     'extras.widgetTitle': 'Cinco widgets para a tela inicial',
     'extras.medalTitle': 'Medalhas em quatro níveis',
 
@@ -998,7 +998,7 @@ export const content = {
     'extras.freeTitle': 'Séance libre sans programme',
     'extras.warmupTitle': 'Séries d’échauffement calculées à partir de la charge de travail',
     'extras.cardioTitle': 'Cardio avec durée, distance et allure',
-    'extras.figureTitle': 'Figure 3D animée pour 272 exercices',
+    'extras.figureTitle': 'Figure 3D animée pour 392 exercices',
     'extras.widgetTitle': 'Cinq widgets pour l’écran d’accueil',
     'extras.medalTitle': 'Médailles sur quatre niveaux',
 
