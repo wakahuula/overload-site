@@ -247,12 +247,12 @@
           ]
         },
         "seconds": {
-          "description": "Duration for timed exercises, and for cardio that tracks distance (alone, or with meters as the time to cover them in; of a range the app takes the lower value): a whole number or [min, max], 1 to 3600.",
+          "description": "Duration for timed exercises, and for cardio that tracks distance (alone, or with meters as the time to cover them in; of a range the app takes the lower value): a whole number or [min, max], 1 to 86400.",
           "oneOf": [
             {
               "type": "integer",
               "minimum": 1,
-              "maximum": 3600
+              "maximum": 86400
             },
             {
               "type": "array",
@@ -260,12 +260,12 @@
                 {
                   "type": "integer",
                   "minimum": 1,
-                  "maximum": 3600
+                  "maximum": 86400
                 },
                 {
                   "type": "integer",
                   "minimum": 1,
-                  "maximum": 3600
+                  "maximum": 86400
                 }
               ],
               "minItems": 2,
@@ -275,12 +275,12 @@
           ]
         },
         "meters": {
-          "description": "Distance for carries and cardio: a whole number or [min, max], 1 to 10000.",
+          "description": "Distance for carries and cardio: a whole number or [min, max], 1 to 1000000.",
           "oneOf": [
             {
               "type": "integer",
               "minimum": 1,
-              "maximum": 10000
+              "maximum": 1000000
             },
             {
               "type": "array",
@@ -288,12 +288,12 @@
                 {
                   "type": "integer",
                   "minimum": 1,
-                  "maximum": 10000
+                  "maximum": 1000000
                 },
                 {
                   "type": "integer",
                   "minimum": 1,
-                  "maximum": 10000
+                  "maximum": 1000000
                 }
               ],
               "minItems": 2,
@@ -610,13 +610,17 @@
           "$ref": "#/$defs/param"
         },
         "maxSeconds": {
-          "$ref": "#/$defs/param"
+          "type": "number",
+          "minimum": 0,
+          "maximum": 86400
         },
         "stepDistance": {
           "$ref": "#/$defs/param"
         },
         "maxDistance": {
-          "$ref": "#/$defs/param"
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000
         },
         "stepPercent": {
           "description": "Percent per success (percentage), e.g. 2 = +2 %.",
