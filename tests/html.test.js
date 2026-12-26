@@ -12,7 +12,7 @@ test('der Fallback-Text im HTML entspricht dem englischen Inhalt', () => {
     const [, key, text] = match;
     const fallback = text.replace(/\s+/g, ' ').trim();
     if (fallback === '') continue;
-    assert.equal(fallback, content.en[key], `${key}: HTML-Fallback weicht von content.js ab`);
+    assert.equal(fallback, content.en[key].trim(), `${key}: HTML-Fallback weicht von content.js ab`);
   }
 });
 

@@ -292,6 +292,11 @@ h3 {
   max-width: 46ch;
 }
 
+/* Herkunft des Namens, blasser als der Satz, damit man sie überspringen kann. */
+.origin {
+  color: var(--mut);
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
