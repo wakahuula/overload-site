@@ -39,8 +39,11 @@ export const content = {
 
     'hero.title1': 'Stärker,',
     'hero.title2': 'Stück für Stück.',
+    'hero.name': 'Páme',
+    'hero.originStart': '(griechisch ',
+    'hero.originEnd': ' [ˈpame], „los geht’s“)',
     'hero.lead':
-      'Páme ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
+      'ist eine Krafttraining-App mit Trainingstagebuch. Du bestätigst deine Sätze, die App rechnet aus, was nächstes Mal auf die Stange kommt.',
     'hero.cta': 'Bei Google Play installieren',
     'hero.web': 'Im Browser öffnen',
     'hero.note': 'Kostenlos für Android und im Browser, ohne Konto und ohne Werbung.',
@@ -211,8 +214,11 @@ export const content = {
 
     'hero.title1': 'Stronger,',
     'hero.title2': 'step by step.',
+    'hero.name': 'Páme',
+    'hero.originStart': '(Greek ',
+    'hero.originEnd': ' [ˈpame], “let’s go”)',
     'hero.lead':
-      'Páme is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
+      'is a workout tracker for strength training. You confirm your sets, and the app works out what goes on the bar next time.',
     'hero.cta': 'Get it on Google Play',
     'hero.web': 'Open in browser',
     'hero.note': 'Free for Android and in the browser, with no account and no ads.',
@@ -378,8 +384,11 @@ export const content = {
 
     'hero.title1': 'Πιο δυνατά,',
     'hero.title2': 'βήμα βήμα.',
+    'hero.name': 'Το Páme',
+    'hero.originStart': '(',
+    'hero.originEnd': ')',
     'hero.lead':
-      'Το Páme είναι ημερολόγιο για προπόνηση δύναμης. Επιβεβαιώνεις τα σετ σου και η εφαρμογή υπολογίζει πόσα κιλά θα βάλεις στην μπάρα την επόμενη φορά.',
+      'είναι ημερολόγιο για προπόνηση δύναμης. Επιβεβαιώνεις τα σετ σου και η εφαρμογή υπολογίζει πόσα κιλά θα βάλεις στην μπάρα την επόμενη φορά.',
     'hero.cta': 'Λήψη από το Google Play',
     'hero.web': 'Άνοιγμα στον περιηγητή',
     'hero.note': 'Δωρεάν για Android και στον περιηγητή, χωρίς λογαριασμό και χωρίς διαφημίσεις.',
@@ -556,8 +565,11 @@ export const content = {
 
     'hero.title1': 'Más fuerte,',
     'hero.title2': 'paso a paso.',
+    'hero.name': 'Páme',
+    'hero.originStart': '(en griego ',
+    'hero.originEnd': ' [ˈpame], «vamos»)',
     'hero.lead':
-      'Páme es una app de entrenamiento de fuerza con diario incluido. Confirmas tus series y la app calcula cuánto poner en la barra la próxima vez.',
+      'es una app de entrenamiento de fuerza con diario incluido. Confirmas tus series y la app calcula cuánto poner en la barra la próxima vez.',
     'hero.cta': 'Instalar en Google Play',
     'hero.web': 'Abrir en el navegador',
     'hero.note': 'Gratis para Android y en el navegador, sin cuenta y sin anuncios.',
@@ -727,8 +739,11 @@ export const content = {
 
     'hero.title1': 'Mais forte,',
     'hero.title2': 'passo a passo.',
+    'hero.name': 'O Páme',
+    'hero.originStart': '(em grego ',
+    'hero.originEnd': ' [ˈpame], “vamos”)',
     'hero.lead':
-      'O Páme é um app de musculação com diário de treino. Você confirma as séries e o app calcula o que vai na barra da próxima vez.',
+      'é um app de musculação com diário de treino. Você confirma as séries e o app calcula o que vai na barra da próxima vez.',
     'hero.cta': 'Instalar pelo Google Play',
     'hero.web': 'Abrir no navegador',
     'hero.note': 'Grátis no Android e no navegador, sem conta e sem anúncios.',
@@ -898,8 +913,11 @@ export const content = {
 
     'hero.title1': 'Plus fort,',
     'hero.title2': 'petit à petit.',
+    'hero.name': 'Páme',
+    'hero.originStart': '(en grec ',
+    'hero.originEnd': ' [ˈpame], « on y va »)',
     'hero.lead':
-      'Páme est une appli de musculation avec carnet d’entraînement. Tu valides tes séries, l’appli calcule la charge à mettre sur la barre la prochaine fois.',
+      'est une appli de musculation avec carnet d’entraînement. Tu valides tes séries, l’appli calcule la charge à mettre sur la barre la prochaine fois.',
     'hero.cta': 'Installer sur Google Play',
     'hero.web': 'Ouvrir dans le navigateur',
     'hero.note': 'Gratuit sur Android et dans le navigateur, sans compte et sans publicité.',
