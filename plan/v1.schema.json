@@ -186,7 +186,7 @@
           "$ref": "#/$defs/text80"
         },
         "sets": {
-          "description": "A whole number (every set the same; then exactly one of reps, seconds, meters) or a list with one target per set (then none of reps, seconds, meters and no amrapLast; load may only hold weight). At most one set carries drivesProgression.",
+          "description": "A whole number (every set the same; then exactly one of reps, seconds, meters, or meters with seconds) or a list with one target per set (then none of reps, seconds, meters and no amrapLast; load may only hold weight). At most one set carries drivesProgression.",
           "oneOf": [
             {
               "type": "integer",
@@ -247,7 +247,7 @@
           ]
         },
         "seconds": {
-          "description": "Duration for timed exercises: a whole number or [min, max], 1 to 3600.",
+          "description": "Duration for timed exercises, and for cardio that tracks distance (alone, or with meters as the time to cover them in; of a range the app takes the lower value): a whole number or [min, max], 1 to 3600.",
           "oneOf": [
             {
               "type": "integer",
@@ -392,10 +392,14 @@
             "required": ["reps"]
           },
           {
-            "required": ["seconds"]
-          },
-          {
-            "required": ["meters"]
+            "anyOf": [
+              {
+                "required": ["seconds"]
+              },
+              {
+                "required": ["meters"]
+              }
+            ]
           }
         ]
       },

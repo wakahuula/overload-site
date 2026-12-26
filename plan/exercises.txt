@@ -2,7 +2,7 @@
 
 This file is for AI assistants that write training plans for the Páme app.
 
-Use the value in backticks as "exercise" in the plan. Exercises marked (time) get "seconds", exercises marked (distance) get "meters", all others "reps". Only pick exercises that match the equipment the user has. If an essential exercise is missing, write its name instead.
+Use the value in backticks as "exercise" in the plan. Exercises marked (time) get "seconds", exercises marked (distance) get "meters", all others "reps". Cardio marked (distance) can get "seconds" instead or both. Only pick exercises that match the equipment the user has. If an essential exercise is missing, write its name instead.
 
 ## Plan format
 
@@ -10,7 +10,7 @@ Top level: "format" ("pame-plan"), "version" (1), "name" (up to 80 characters), 
 
 "workouts" is an object. Keys from a–z, 0–9, _ and -. Each workout has "name" and "exercises" (1–20 exercises).
 
-An exercise has "exercise", "sets" (1–20), exactly one of "reps", "seconds" or "meters" (whole number or [min, max]) and "rest" (rest in seconds, 0–900). Optional: "load", "progression", "amrapLast" (true: last set as many reps as possible), "superset" (label up to 8 characters, same label = superset), "notes" (up to 500 characters), "tmFrom" (exercise whose training max the percentages use, e.g. sumo deadlift from the deadlift), "tier" ("T1", "T2" or "T3": rank in the plan as in GZCLP; without it no badge).
+An exercise has "exercise", "sets" (1–20), exactly one of "reps", "seconds" or "meters" (whole number or [min, max]; only "meters" and "seconds" go together) and "rest" (rest in seconds, 0–900). Optional: "load", "progression", "amrapLast" (true: last set as many reps as possible), "superset" (label up to 8 characters, same label = superset), "notes" (up to 500 characters), "tmFrom" (exercise whose training max the percentages use, e.g. sumo deadlift from the deadlift), "tier" ("T1", "T2" or "T3": rank in the plan as in GZCLP; without it no badge).
 
 If every set has its own target, "sets" is a list (1–20) instead of a number. Each set has "reps" (whole number or [min, max]) and optionally at most one of "percentTM" and "rpe", plus "amrap" (true) and "rest" (rest after the set, 0–900 s). One AMRAP set per exercise can carry "drivesProgression": true: its reps then choose the tier of the "amrap" rule. Then the exercise has no "reps", "seconds", "meters" or "amrapLast", and "load" holds at most "weight". Example: "sets": [{"reps": 5, "percentTM": 75}, {"reps": 3, "percentTM": 85}, {"reps": 1, "percentTM": 95, "amrap": true}]. Weighted exercises only.
 
