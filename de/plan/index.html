@@ -29,7 +29,7 @@
       </nav>
 <h1>Plan-Format pame-plan v1</h1>
 <p>Páme liest Trainingspläne als JSON. So kommt ein Plan in die App: als Datei, die jemand aus Páme geteilt hat (<code>Name.pame.json</code>), oder als eingefügter Text, etwa die Antwort einer KI. Páme enthält keine KI und schickt nichts weg.</p>
-<p>In der App unter <strong>Pläne › Import › Mit KI planen</strong> entsteht eine Anweisung für die eigene KI. Die Antwort kommt über <strong>Plan einfügen</strong> zurück. Páme prüft jedes Feld und zeigt vor dem Speichern, was ankommt.</p>
+<p>In der App entsteht unter <strong>Pläne</strong> mit <strong>Mit KI planen</strong> eine Anweisung für die eigene KI. Die Antwort fügst du im selben Ablauf ein. Páme prüft jedes Feld und zeigt vor dem Speichern, was ankommt.</p>
 <p>Maschinenlesbar: <a href="../../plan/v1.schema.json">JSON-Schema (Draft 2020-12)</a>.</p>
 
 <h2>Aufbau</h2>
@@ -92,7 +92,7 @@
 <li>Text bis 2 MB. Steht etwas vor oder nach dem JSON, nimmt Páme den ersten Codeblock oder den Abschnitt von der ersten <code>{</code> bis zur letzten <code>}</code>.</li>
 <li>Unbekannte Felder sind Fehler, keine stillen Auslassungen. Sonst fiele nicht auf, dass etwa <code>"weight_kg"</code> statt <code>"load"</code> steht.</li>
 <li>Querprüfungen: Jeder Schlüssel in <code>days</code> steht unter <code>workouts</code>, jedes Workout kommt in mindestens einer Woche vor, der Plan hat mindestens einen Trainingstag.</li>
-<li>Fehler kommen gesammelt mit Pfad, zum Beispiel <code>workouts.upper.exercises[2].sets: muss eine ganze Zahl von 1 bis 20 sein (gefunden: "4-5")</code>. „Fehler kopieren“ gibt sie samt kurzer Bitte an die KI zurück.</li>
+<li>Fehler kommen gesammelt mit Pfad, zum Beispiel <code>workouts.upper.exercises[2].sets: muss eine ganze Zahl von 1 bis 20 sein (gefunden: "4-5")</code>. „Korrektur an die KI schicken“ gibt sie samt kurzer Bitte zurück, im Browser „Korrektur kopieren“.</li>
 </ul>
 
 <h2>Beispiel</h2>

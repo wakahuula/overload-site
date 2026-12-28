@@ -289,6 +289,11 @@ async function shootLogger(browser, webExport, lang) {
     buttons.find((button) => button.getBoundingClientRect().width > 300).click();
   });
   await page.waitForTimeout(3000);
+  // So viele wie beim letzten Mal oder mehr, sonst sähe das Training nach einem Rückschritt aus.
+  // Je Satz stehen zwei Felder in der Zeile: Gewicht und Wiederholungen.
+  for (const [set, reps] of [6, 6, 5, 5].entries()) {
+    await page.getByRole('textbox').nth(set * 2 + 1).fill(String(reps));
+  }
   for (let set = 0; set < 2; set++) {
     // Der runde Haken unten links bestätigt den nächsten Satz.
     await page.mouse.click(55, 790);

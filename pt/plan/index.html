@@ -29,7 +29,7 @@
       </nav>
 <h1>Formato de plano pame-plan v1</h1>
 <p>O Páme lê planos de treino em JSON. Um plano chega ao app assim: como um arquivo que alguém compartilhou pelo Páme (<code>Name.pame.json</code>) ou como texto colado, por exemplo a resposta de uma IA. O Páme não contém IA e não envia nada.</p>
-<p>No app, em <strong>Planos › Importar › Planejar com IA</strong>, é gerada uma instrução para a sua própria IA. A resposta volta por <strong>Colar plano</strong>. O Páme confere cada campo e mostra o que vai entrar antes de salvar.</p>
+<p>No app, <strong>Planejar com IA</strong>, em <strong>Planos</strong>, gera instruções para a sua própria IA. Você cola a resposta no mesmo fluxo. O Páme confere cada campo e mostra o que vai entrar antes de salvar.</p>
 <p>Legível por máquina: <a href="../../plan/v1.schema.json">JSON Schema (Draft 2020-12)</a>.</p>
 
 <h2>Estrutura</h2>
@@ -92,7 +92,7 @@
 <li>Texto de até 2 MB. Se houver algo antes ou depois do JSON, o Páme usa o primeiro bloco de código ou o trecho da primeira <code>{</code> até a última <code>}</code>.</li>
 <li>Campos desconhecidos são erros e não são ignorados em silêncio. Senão, ninguém notaria, por exemplo, um <code>"weight_kg"</code> no lugar de <code>"load"</code>.</li>
 <li>Verificações cruzadas: toda chave em <code>days</code> existe em <code>workouts</code>, todo treino aparece em pelo menos uma semana e o plano tem pelo menos um dia de treino.</li>
-<li>Os erros vêm todos juntos, com o caminho, por exemplo <code>workouts.upper.exercises[2].sets: precisa ser um número inteiro de 1 a 20 (encontrado: "4-5")</code>. “Copiar erros” devolve a lista junto com um pedido curto para a IA.</li>
+<li>Os erros vêm todos juntos, com o caminho, por exemplo <code>workouts.upper.exercises[2].sets: precisa ser um número inteiro de 1 a 20 (encontrado: "4-5")</code>. “Enviar correção para a IA” devolve a lista junto com um pedido curto; no navegador, “Copiar correção”.</li>
 </ul>
 
 <h2>Exemplo</h2>

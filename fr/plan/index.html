@@ -29,7 +29,7 @@
       </nav>
 <h1>Format des programmes pame-plan v1</h1>
 <p>Páme lit les programmes d’entraînement au format JSON. Un programme arrive ainsi dans l’appli&nbsp;: sous forme de fichier que quelqu’un a partagé depuis Páme (<code>Name.pame.json</code>), ou sous forme de texte collé, par exemple la réponse d’une IA. Páme ne contient pas d’IA et n’envoie rien.</p>
-<p>Dans l’appli, sous <strong>Programmes › Importer › Créer avec une IA</strong>, tu obtiens une consigne pour ta propre IA. La réponse revient avec <strong>Coller un programme</strong>. Páme vérifie chaque champ et montre ce qui arrive avant d’enregistrer.</p>
+<p>Dans l’appli, sous <strong>Programmes</strong>, <strong>Créer avec une IA</strong> te donne une consigne pour ta propre IA. Tu colles la réponse au même endroit. Páme vérifie chaque champ et montre ce qui arrive avant d’enregistrer.</p>
 <p>Lisible par une machine&nbsp;: <a href="../../plan/v1.schema.json">JSON Schema (Draft 2020-12)</a>.</p>
 
 <h2>Structure</h2>
@@ -92,7 +92,7 @@
 <li>Texte de 2 Mo au plus. S’il y a quelque chose avant ou après le JSON, Páme prend le premier bloc de code ou la partie allant de la première <code>{</code> à la dernière <code>}</code>.</li>
 <li>Les champs inconnus sont des erreurs, pas des omissions silencieuses. Sinon, on ne remarquerait pas que, par exemple, <code>"weight_kg"</code> est écrit à la place de <code>"load"</code>.</li>
 <li>Contrôles croisés&nbsp;: chaque clé de <code>days</code> figure dans <code>workouts</code>, chaque séance apparaît dans au moins une semaine, le programme a au moins un jour d’entraînement.</li>
-<li>Les erreurs arrivent regroupées avec leur chemin, par exemple <code>workouts.upper.exercises[2].sets: doit être un nombre entier de 1 à 20 (trouvé&nbsp;: "4-5")</code>. «&nbsp;Copier les erreurs&nbsp;» les renvoie avec une courte demande à l’IA.</li>
+<li>Les erreurs arrivent regroupées avec leur chemin, par exemple <code>workouts.upper.exercises[2].sets: doit être un nombre entier de 1 à 20 (trouvé&nbsp;: "4-5")</code>. «&nbsp;Envoyer la correction à l’IA&nbsp;» les renvoie avec une courte demande. Dans le navigateur, c’est «&nbsp;Copier la correction&nbsp;».</li>
 </ul>
 
 <h2>Exemple</h2>

@@ -29,7 +29,7 @@
       </nav>
 <h1>Plan format pame-plan v1</h1>
 <p>Páme reads training plans as JSON. A plan gets into the app as a file someone shared from Páme (<code>Name.pame.json</code>) or as pasted text, such as an AI's answer. Páme contains no AI and sends nothing anywhere.</p>
-<p>In the app, <strong>Plans › Import › Plan with AI</strong> writes instructions for your own AI. Its answer comes back via <strong>Paste plan</strong>. Páme checks every field and shows what arrives before saving.</p>
+<p>In the app, <strong>Plan with AI</strong> under <strong>Plans</strong> writes instructions for your own AI. You paste its answer in the same flow. Páme checks every field and shows what arrives before saving.</p>
 <p>Machine-readable: <a href="v1.schema.json">JSON Schema (draft 2020-12)</a>.</p>
 
 <h2>Structure</h2>
@@ -92,7 +92,7 @@
 <li>Text up to 2 MB. If there is text before or after the JSON, Páme takes the first code block, or everything from the first <code>{</code> to the last <code>}</code>.</li>
 <li>Unknown fields are errors, not silently dropped. Otherwise nobody would notice <code>"weight_kg"</code> written instead of <code>"load"</code>.</li>
 <li>Cross-checks: every key in <code>days</code> exists under <code>workouts</code>, every workout appears in at least one week, and the plan has at least one training day.</li>
-<li>Errors are collected with their path, for example <code>workouts.upper.exercises[2].sets: must be a whole number from 1 to 20 (found: "4-5")</code>. "Copy errors" hands them back to the AI with a short request.</li>
+<li>Errors are collected with their path, for example <code>workouts.upper.exercises[2].sets: must be a whole number from 1 to 20 (found: "4-5")</code>. "Send correction to the AI" hands them back with a short request. In the browser it is "Copy correction".</li>
 </ul>
 
 <h2>Example</h2>
