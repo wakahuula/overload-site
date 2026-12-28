@@ -58,7 +58,7 @@ export const content = {
     'training.item2': 'Der Pausentimer meldet sich auch, wenn die App im Hintergrund ist.',
     'training.item3': 'Im Supersatz wechselt die App von selbst zwischen den Übungen.',
     'training.item4': 'Einen Rekord erkennt sie, sobald du den Satz bestätigst.',
-    'training.plates': 'Neben dem Gewicht stehen die Scheiben pro Seite.',
+    'training.plates': 'Über den Sätzen stehen die Scheiben pro Seite.',
     'training.platesHref': 'de/help/plate-calculator/',
     'training.link': 'So läuft ein Training ab',
     'training.linkHref': 'de/help/workouts/',
@@ -132,7 +132,7 @@ export const content = {
     'analysis.lead':
       'Für jede Übung siehst du dein geschätztes Maximum über die Zeit. Dazu kommen deine Rekorde, ein Kalender und der Wochenreport.',
     'analysis.muscles':
-      'Die App zählt deine Sätze pro Muskel und vergleicht, wie viel du drückst und ziehst.',
+      'Die App zählt deine Sätze pro Muskel, vergleicht, wie viel du drückst und ziehst, und schätzt, welche Muskeln erholt sind.',
     'analysis.link': 'So liest du die Statistik',
     'analysis.linkHref': 'de/help/statistics/',
     'analysis.statsAlt': 'Statistik zur Kniebeuge: geschätztes Maximum als Verlauf über drei Monate',
@@ -232,7 +232,7 @@ export const content = {
     'training.item2': 'The rest timer notifies you even when the app is in the background.',
     'training.item3': 'In a superset, the app switches between the exercises for you.',
     'training.item4': 'It spots a record as soon as you confirm the set.',
-    'training.plates': 'The plates for each side are next to the weight.',
+    'training.plates': 'The plates for each side are shown above the sets.',
     'training.platesHref': 'help/plate-calculator/',
     'training.link': 'How a workout works',
     'training.linkHref': 'help/workouts/',
@@ -303,7 +303,7 @@ export const content = {
     'analysis.lead':
       'For every exercise you see your estimated max over time. You also get your records, a calendar and a weekly report.',
     'analysis.muscles':
-      'The app counts your sets per muscle and compares how much you push and pull.',
+      'The app counts your sets per muscle, compares how much you push and pull, and estimates which muscles have recovered.',
     'analysis.link': 'How to read your statistics',
     'analysis.linkHref': 'help/statistics/',
     'analysis.statsAlt': 'Statistics for the squat: estimated max as a three-month chart',
@@ -403,7 +403,7 @@ export const content = {
     'training.item2': 'Το χρονόμετρο σε ειδοποιεί ακόμα και όταν η εφαρμογή είναι στο παρασκήνιο.',
     'training.item3': 'Στα σούπερ σετ η εφαρμογή αλλάζει μόνη της άσκηση.',
     'training.item4': 'Αναγνωρίζει ένα ρεκόρ μόλις επιβεβαιώσεις το σετ.',
-    'training.plates': 'Οι δίσκοι για κάθε πλευρά φαίνονται δίπλα στο βάρος.',
+    'training.plates': 'Οι δίσκοι για κάθε πλευρά φαίνονται πάνω από τα σετ.',
     'training.platesHref': 'el/help/plate-calculator/',
     'training.link': 'Πώς γίνεται μια προπόνηση',
     'training.linkHref': 'el/help/workouts/',
@@ -479,7 +479,7 @@ export const content = {
     'analysis.lead':
       'Για κάθε άσκηση βλέπεις πώς εξελίσσεται το εκτιμώμενο μέγιστό σου. Έχεις ακόμα τα ρεκόρ σου, ημερολόγιο και εβδομαδιαία αναφορά.',
     'analysis.muscles':
-      'Η εφαρμογή μετρά τα σετ ανά μυ και συγκρίνει πόσο βάρος σηκώνεις σε πιέσεις και σε έλξεις.',
+      'Η εφαρμογή μετρά τα σετ ανά μυ, συγκρίνει πόσο βάρος σηκώνεις σε πιέσεις και σε έλξεις και εκτιμά ποιοι μύες έχουν αποκατασταθεί.',
     'analysis.link': 'Πώς διαβάζεις τα στατιστικά',
     'analysis.linkHref': 'el/help/statistics/',
     'analysis.statsAlt':
@@ -584,7 +584,7 @@ export const content = {
     'training.item2': 'El temporizador de descanso te avisa aunque la app esté en segundo plano.',
     'training.item3': 'En una superserie, la app alterna sola entre los ejercicios.',
     'training.item4': 'Detecta un récord en cuanto confirmas la serie.',
-    'training.plates': 'Junto al peso ves los discos de cada lado.',
+    'training.plates': 'Encima de las series ves los discos de cada lado.',
     'training.platesHref': 'es/help/plate-calculator/',
     'training.link': 'Así va un entrenamiento',
     'training.linkHref': 'es/help/workouts/',
@@ -658,7 +658,7 @@ export const content = {
     'analysis.lead':
       'De cada ejercicio ves tu máximo estimado a lo largo del tiempo. Además, tus récords, un calendario y el informe semanal.',
     'analysis.muscles':
-      'La app cuenta tus series por músculo y compara cuánto empujas y cuánto tiras.',
+      'La app cuenta tus series por músculo, compara cuánto empujas y cuánto tiras y estima qué músculos se han recuperado.',
     'analysis.link': 'Cómo leer las estadísticas',
     'analysis.linkHref': 'es/help/statistics/',
     'analysis.statsAlt': 'Estadísticas de sentadilla: evolución del máximo estimado en tres meses',
@@ -758,7 +758,7 @@ export const content = {
     'training.item2': 'O timer de descanso avisa mesmo com o app em segundo plano.',
     'training.item3': 'No superset, o app alterna sozinho entre os exercícios.',
     'training.item4': 'Ele reconhece um recorde assim que você confirma a série.',
-    'training.plates': 'Ao lado do peso aparecem as anilhas de cada lado.',
+    'training.plates': 'Acima das séries aparecem as anilhas de cada lado.',
     'training.platesHref': 'pt/help/plate-calculator/',
     'training.link': 'Como funciona um treino',
     'training.linkHref': 'pt/help/workouts/',
@@ -832,7 +832,7 @@ export const content = {
     'analysis.lead':
       'Em cada exercício, você vê seu máximo estimado ao longo do tempo. Também há seus recordes, um calendário e o relatório semanal.',
     'analysis.muscles':
-      'O app conta suas séries por músculo e compara o quanto você empurra e puxa.',
+      'O app conta suas séries por músculo, compara o quanto você empurra e puxa e estima quais músculos já se recuperaram.',
     'analysis.link': 'Como ler as estatísticas',
     'analysis.linkHref': 'pt/help/statistics/',
     'analysis.statsAlt': 'Estatísticas do agachamento: evolução do máximo estimado em três meses',
@@ -932,7 +932,7 @@ export const content = {
     'training.item2': 'Le minuteur de repos te prévient aussi quand l’appli est en arrière-plan.',
     'training.item3': 'En superset, l’appli passe d’elle-même d’un exercice à l’autre.',
     'training.item4': 'Elle détecte un record dès que tu valides la série.',
-    'training.plates': 'À côté de la charge s’affichent les disques par côté.',
+    'training.plates': 'Au-dessus des séries s’affichent les disques par côté.',
     'training.platesHref': 'fr/help/plate-calculator/',
     'training.link': 'Comment se déroule une séance',
     'training.linkHref': 'fr/help/workouts/',
@@ -1006,7 +1006,7 @@ export const content = {
     'analysis.lead':
       'Pour chaque exercice, tu vois ton 1RM estimé au fil du temps. S’y ajoutent tes records, un calendrier et le bilan de la semaine.',
     'analysis.muscles':
-      'L’appli compte tes séries par muscle et compare la poussée et le tirage.',
+      'L’appli compte tes séries par muscle, compare la poussée et le tirage et estime quels muscles ont récupéré.',
     'analysis.link': 'Comment lire les statistiques',
     'analysis.linkHref': 'fr/help/statistics/',
     'analysis.statsAlt': 'Statistiques du squat\u00A0: courbe du 1RM estimé sur trois mois',
