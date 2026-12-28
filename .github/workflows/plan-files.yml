@@ -1,0 +1,60 @@
+name: Plan-Dateien
+
+# Vergleicht Übungsliste und Plan-Schema mit der veröffentlichten Webversion der App und öffnet bei
+# Abweichung einen PR. Braucht kein Secret, aber in den Einstellungen des Repos unter Actions > General
+# den Haken bei „Allow GitHub Actions to create and approve pull requests“.
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ${{ github.workflow }}
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: sync/plan-files
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - id: sync
+        run: |
+          # Ein offener PR wird fortgesetzt: Was dort von Hand dazukam, bleibt. Gleichnamige Branches aus Forks zählen nicht.
+          open=$(gh pr list --head "$BRANCH" --state open --json isCrossRepository --jq 'map(select(.isCrossRepository | not)) | length')
+          if [ "$open" != 0 ]; then
+            git fetch --depth 1 origin "$BRANCH"
+            git switch -c "$BRANCH" FETCH_HEAD
+          else
+            git switch -c "$BRANCH"
+          fi
+          node tools/sync-plan.mjs
+          if git diff --quiet; then
+            # Solange der PR offen ist, bleibt der Lauf rot, bis seine Tests bestehen.
+            if [ "$open" != 0 ]; then echo 'test=true' >> "$GITHUB_OUTPUT"; fi
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update plan files from the app' plan/exercises.txt plan/v1.schema.json
+          # Ohne offenen PR ist ein vorhandener Branch ein Rest von früher.
+          if [ "$open" != 0 ]; then git push origin "$BRANCH"; else git push --force origin "$BRANCH"; fi
+          if [ "$open" = 0 ]; then
+            gh pr create --base main --head "$BRANCH" --title 'chore: update plan files from the app' \
+              --body 'Übungsliste oder Plan-Schema stimmen nicht mehr mit der veröffentlichten App überein. Die Dateien kommen unverändert aus web.pamegym.app. Hat sich das Schema geändert, brauchen auch die Formatseiten unter `plan/` die neue Regel. Die Tests laufen im Workflow „Plan-Dateien“, im PR selbst erst nach „Approve workflows to run“.'
+          fi
+          echo 'test=true' >> "$GITHUB_OUTPUT"
+      # Im PR eines Workflows warten die Tests auf eine Freigabe, deshalb laufen sie auch hier.
+      - if: steps.sync.outputs.test == 'true'
+        run: npm test
