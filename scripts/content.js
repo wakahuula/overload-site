@@ -153,8 +153,8 @@ export const content = {
     'data.importText':
       'Deinen Verlauf aus Strong, Hevy, JEFIT, FitNotes oder Boostcamp importierst du als Datei.',
     'data.exportTitle': 'Mitnehmen',
-    'data.exportText': 'Du exportierst deine Trainings als CSV oder alles zusammen als JSON-Backup.',
-    'data.backupTitle': 'Sichern',
+    'data.exportText': 'Ein Backup legt alle Daten in eine Datei, auf dem Handy oder in Drive.',
+    'data.backupTitle': 'Android-Sicherung',
     'data.backupText':
       'Ist die Android-Sicherung eingeschaltet, liegt eine Kopie in deinem Google-Konto. Wir sehen sie nicht.',
     'data.moveLink': 'Trainings aus einer anderen App übernehmen',
@@ -164,13 +164,13 @@ export const content = {
     'faq.title': 'Häufige Fragen',
     'faq.q1': 'Ist Páme kostenlos?',
     'faq.a1':
-      'Ja. Training, Pläne und Export sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.',
+      'Ja. Training, Pläne und Backup sind kostenlos. Geld kosten könnten später höchstens Zusatzfunktionen wie Sync oder eine erweiterte Analyse.',
     'faq.q2': 'Gibt es Páme für das iPhone?',
     'faq.a2':
       'Zurzeit nicht. Du kannst Páme aber im Browser öffnen. Trainings, die du dort einträgst, sind nur in diesem Browser gespeichert.',
     'faq.q3': 'Brauche ich im Studio Internet?',
     'faq.a3':
-      'Nein. In der Android-App laufen Training, Statistik und Export offline. Die Webapp braucht zum Öffnen Internet.',
+      'Nein. In der Android-App laufen Training, Statistik und Backup offline. Die Webapp braucht zum Öffnen Internet.',
     'faq.q4': 'Kann ich in Pfund trainieren?',
     'faq.a4':
       'Ja. Du stellst auf Pfund um, dann rechnet die App auch mit Pfundscheiben. Distanzen zeigt sie in Metern oder Fuß.',
@@ -324,8 +324,8 @@ export const content = {
     'data.importText':
       'You import your history from Strong, Hevy, JEFIT, FitNotes or Boostcamp as a file.',
     'data.exportTitle': 'Take it with you',
-    'data.exportText': 'You export your workouts as CSV or everything together as a JSON backup.',
-    'data.backupTitle': 'Back it up',
+    'data.exportText': 'A backup puts all your data into one file, on your phone or in Drive.',
+    'data.backupTitle': 'Android backup',
     'data.backupText':
       'If Android backup is on, a copy is kept in your Google account. We cannot see it.',
     'data.moveLink': 'Bring your workouts from another app',
@@ -335,13 +335,13 @@ export const content = {
     'faq.title': 'Common questions',
     'faq.q1': 'Is Páme free?',
     'faq.a1':
-      'Yes. Training, plans and export are free. Only extras such as sync or advanced analysis might cost money later.',
+      'Yes. Training, plans and backups are free. Only extras such as sync or advanced analysis might cost money later.',
     'faq.q2': 'Is there an iPhone version?',
     'faq.a2':
       'Not at the moment, but you can open Páme in your browser. Workouts you log there are saved only in that browser.',
     'faq.q3': 'Do I need internet at the gym?',
     'faq.a3':
-      'No. In the Android app, training, statistics and export run offline. The web app needs internet to open.',
+      'No. In the Android app, training, statistics and backups work offline. The web app needs internet to open.',
     'faq.q4': 'Can I train in pounds?',
     'faq.a4':
       'Yes. Switch to pounds and the app also works with pound plates. It shows distances in metres or feet.',
@@ -501,10 +501,10 @@ export const content = {
     'data.importTitle': 'Μεταφορά',
     'data.importText':
       'Εισάγεις ως αρχείο το ιστορικό σου από Strong, Hevy, JEFIT, FitNotes ή Boostcamp.',
-    'data.exportTitle': 'Εξαγωγή',
+    'data.exportTitle': 'Πάρ’ τα μαζί σου',
     'data.exportText':
-      'Εξάγεις τις προπονήσεις σου σε CSV ή όλα τα δεδομένα σε αντίγραφο ασφαλείας JSON.',
-    'data.backupTitle': 'Αντίγραφο ασφαλείας',
+      'Ένα αντίγραφο ασφαλείας βάζει όλα τα δεδομένα σου σε ένα αρχείο, στο κινητό ή στο Drive.',
+    'data.backupTitle': 'Αντίγραφο του Android',
     'data.backupText':
       'Αν είναι ενεργό το αντίγραφο ασφαλείας του Android, ένα αντίγραφο μένει στον λογαριασμό σου Google. Εμείς δεν το βλέπουμε.',
     'data.moveLink': 'Μεταφορά προπονήσεων από άλλη εφαρμογή',
@@ -514,13 +514,13 @@ export const content = {
     'faq.title': 'Συχνές ερωτήσεις',
     'faq.q1': 'Είναι δωρεάν το Páme;',
     'faq.a1':
-      'Ναι. Προπόνηση, προγράμματα και εξαγωγή είναι δωρεάν. Στο μέλλον ίσως κοστίζουν μόνο πρόσθετες λειτουργίες, όπως συγχρονισμός ή πιο αναλυτικά στατιστικά.',
+      'Ναι. Προπόνηση, προγράμματα και αντίγραφα ασφαλείας είναι δωρεάν. Στο μέλλον ίσως κοστίζουν μόνο πρόσθετες λειτουργίες, όπως συγχρονισμός ή πιο αναλυτικά στατιστικά.',
     'faq.q2': 'Υπάρχει έκδοση για iPhone;',
     'faq.a2':
       'Προς το παρόν όχι, αλλά μπορείς να ανοίξεις το Páme στον περιηγητή. Οι προπονήσεις που καταγράφεις εκεί αποθηκεύονται μόνο σε αυτόν τον περιηγητή.',
     'faq.q3': 'Χρειάζομαι ίντερνετ στο γυμναστήριο;',
     'faq.a3':
-      'Όχι. Στην εφαρμογή Android, προπόνηση, στατιστικά και εξαγωγή λειτουργούν χωρίς σύνδεση. Η εφαρμογή στον περιηγητή χρειάζεται ίντερνετ για να ανοίξει.',
+      'Όχι. Στην εφαρμογή Android, προπόνηση, στατιστικά και αντίγραφα ασφαλείας λειτουργούν χωρίς σύνδεση. Η εφαρμογή στον περιηγητή χρειάζεται ίντερνετ για να ανοίξει.',
     'faq.q4': 'Μπορώ να προπονούμαι σε λίβρες;',
     'faq.a4':
       'Ναι. Αν αλλάξεις τη μονάδα σε λίβρες, η εφαρμογή υπολογίζει και με δίσκους σε λίβρες. Τις αποστάσεις τις δείχνει σε μέτρα ή πόδια.',
@@ -679,8 +679,8 @@ export const content = {
     'data.importText':
       'Importas como archivo tu historial de Strong, Hevy, JEFIT, FitNotes o Boostcamp.',
     'data.exportTitle': 'Llévatelo',
-    'data.exportText': 'Exportas tus entrenamientos en CSV o todo junto como copia de seguridad en JSON.',
-    'data.backupTitle': 'Copia de seguridad',
+    'data.exportText': 'Una copia de seguridad reúne todos tus datos en un archivo, en el móvil o en Drive.',
+    'data.backupTitle': 'Copia de Android',
     'data.backupText':
       'Si la copia de seguridad de Android está activada, hay una copia en tu cuenta de Google. Nosotros no la vemos.',
     'data.moveLink': 'Traer entrenamientos de otra app',
@@ -690,13 +690,13 @@ export const content = {
     'faq.title': 'Preguntas frecuentes',
     'faq.q1': '¿Páme es gratis?',
     'faq.a1':
-      'Sí. Entrenar, usar planes y exportar es gratis. Más adelante, como mucho, podrían costar dinero funciones extra como la sincronización o un análisis ampliado.',
+      'Sí. Entrenar, usar planes y crear copias de seguridad es gratis. Más adelante, como mucho, podrían costar dinero funciones extra como la sincronización o un análisis ampliado.',
     'faq.q2': '¿Hay Páme para iPhone?',
     'faq.a2':
       'Por ahora no. Pero puedes abrir Páme en el navegador. Los entrenamientos que anotes ahí se guardan solo en ese navegador.',
     'faq.q3': '¿Necesito internet en el gimnasio?',
     'faq.a3':
-      'No. En la app de Android, los entrenamientos, las estadísticas y la exportación funcionan sin conexión. La versión web necesita internet para abrirse.',
+      'No. En la app de Android, los entrenamientos, las estadísticas y las copias de seguridad funcionan sin conexión. La versión web necesita internet para abrirse.',
     'faq.q4': '¿Puedo entrenar en libras?',
     'faq.a4':
       'Sí. Cambias a libras y la app calcula también con discos en libras. Las distancias las muestra en metros o pies.',
@@ -853,8 +853,8 @@ export const content = {
     'data.importText':
       'Importe como arquivo seu histórico do Strong, Hevy, JEFIT, FitNotes ou Boostcamp.',
     'data.exportTitle': 'Levar com você',
-    'data.exportText': 'Exporte seus treinos em CSV ou tudo junto como backup em JSON.',
-    'data.backupTitle': 'Fazer backup',
+    'data.exportText': 'Um backup reúne todos os seus dados em um arquivo, no celular ou no Drive.',
+    'data.backupTitle': 'Backup do Android',
     'data.backupText':
       'Com o backup do Android ativado, há uma cópia na sua Conta do Google. Nós não temos acesso a ela.',
     'data.moveLink': 'Trazer treinos de outro app',
@@ -864,13 +864,13 @@ export const content = {
     'faq.title': 'Perguntas frequentes',
     'faq.q1': 'O Páme é grátis?',
     'faq.a1':
-      'Sim. Treino, planos e exportação são grátis. No futuro, no máximo recursos extras, como sincronização ou análises avançadas, poderão ser pagos.',
+      'Sim. Treino, planos e backup são grátis. No futuro, no máximo recursos extras, como sincronização ou análises avançadas, poderão ser pagos.',
     'faq.q2': 'Tem Páme para iPhone?',
     'faq.a2':
       'No momento, não. Mas você pode abrir o Páme no navegador. Os treinos registrados ali ficam salvos só nesse navegador.',
     'faq.q3': 'Preciso de internet na academia?',
     'faq.a3':
-      'Não. No app para Android, treino, estatísticas e exportação funcionam offline. O app web precisa de internet para abrir.',
+      'Não. No app para Android, treino, estatísticas e backup funcionam offline. O app web precisa de internet para abrir.',
     'faq.q4': 'Posso treinar em libras?',
     'faq.a4':
       'Sim. Mude para libras e o app também calcula com anilhas em libras. As distâncias aparecem em metros ou pés.',
@@ -1027,8 +1027,8 @@ export const content = {
     'data.importText':
       'Tu importes ton historique de Strong, Hevy, JEFIT, FitNotes ou Boostcamp sous forme de fichier.',
     'data.exportTitle': 'Emporter',
-    'data.exportText': 'Tu exportes tes séances en CSV, ou tout ensemble dans une sauvegarde JSON.',
-    'data.backupTitle': 'Sauvegarder',
+    'data.exportText': 'Une sauvegarde réunit toutes tes données dans un fichier, sur le téléphone ou dans Drive.',
+    'data.backupTitle': 'Sauvegarde Android',
     'data.backupText':
       'Si la sauvegarde Android est activée, une copie se trouve dans ton compte Google. Nous n’y avons pas accès.',
     'data.moveLink': 'Reprendre les séances d’une autre appli',
@@ -1038,13 +1038,13 @@ export const content = {
     'faq.title': 'Questions fréquentes',
     'faq.q1': 'Páme est-elle gratuite\u00A0?',
     'faq.a1':
-      'Oui. Les séances, les programmes et l’export sont gratuits. Plus tard, seules des fonctions en plus comme la synchronisation ou une analyse avancée pourraient être payantes.',
+      'Oui. Les séances, les programmes et les sauvegardes sont gratuits. Plus tard, seules des fonctions en plus comme la synchronisation ou une analyse avancée pourraient être payantes.',
     'faq.q2': 'Páme existe-t-elle sur iPhone\u00A0?',
     'faq.a2':
       'Pas pour le moment. Tu peux toutefois ouvrir Páme dans le navigateur. Les séances que tu y notes restent enregistrées uniquement dans ce navigateur.',
     'faq.q3': 'Faut-il Internet à la salle\u00A0?',
     'faq.a3':
-      'Non. Dans l’appli Android, les séances, les statistiques et l’export fonctionnent hors ligne. La version web a besoin d’Internet pour s’ouvrir.',
+      'Non. Dans l’appli Android, les séances, les statistiques et les sauvegardes fonctionnent hors ligne. La version web a besoin d’Internet pour s’ouvrir.',
     'faq.q4': 'Puis-je m’entraîner en livres\u00A0?',
     'faq.a4':
       'Oui. Tu passes en livres, et l’appli calcule aussi avec des disques en livres. Elle affiche les distances en mètres ou en pieds.',
