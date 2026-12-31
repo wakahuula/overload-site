@@ -27,8 +27,8 @@ const PHONE = { width: 390, height: 844 };
 const PLAN_ID = 'pame-aufbau';
 /** Der Freitag der 13. Trainingswoche: Tag 4 steht an, die drei davor sind geschafft. */
 const TODAY = new Date('2026-12-18T08:40:00Z');
-/** Der Montag derselben Woche: Tag 1 mit Bankdrücken läuft. */
-const BENCH_DAY = new Date('2026-12-14T16:30:00Z');
+/** Der Montag derselben Woche: Tag 1 mit Bankdrücken läuft. Vor 15:30 Uhr UTC, sonst gälte er schon als trainiert. */
+const BENCH_DAY = new Date('2026-12-14T15:20:00Z');
 const FIRST_MONDAY = Date.UTC(2026, 8, 21, 15, 30);
 const TRAINING_DAYS = [0, 1, 3, 4];
 const WEEKS = 13;
@@ -295,8 +295,7 @@ async function shootLogger(browser, webExport, lang) {
     await page.getByRole('textbox').nth(set * 2 + 1).fill(String(reps));
   }
   for (let set = 0; set < 2; set++) {
-    // Der runde Haken unten links bestätigt den nächsten Satz.
-    await page.mouse.click(55, 790);
+    await page.getByRole('checkbox').nth(set).click();
     await page.waitForTimeout(2500);
   }
   await page.mouse.move(385, 300);
