@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { TRANSLATIONS, englishPages, renderComparePages, renderPage, renderSitemap, withLangLinks } from '../tools/build-langs.mjs';
+import { TRANSLATIONS, englishPages, renderPage, renderPages, renderSitemap, withLangLinks } from '../tools/build-langs.mjs';
 import { sourceLinks } from '../tools/compare/pages.mjs';
 
 const SITE = 'https://pamegym.app/';
@@ -32,7 +32,7 @@ test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mj
 });
 
 test('Vergleiche und GZCLP-Seite sind aktuell, sonst node tools/build-langs.mjs ausfuehren', () => {
-  for (const [file, html] of renderComparePages()) assert.equal(read(file), html, file);
+  for (const [file, html] of renderPages()) assert.equal(read(file), html, file);
 });
 
 test('jede Seite hat das aktuelle Sprachmenue und hreflang fuer alle Sprachen', () => {

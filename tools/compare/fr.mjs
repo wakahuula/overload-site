@@ -212,6 +212,7 @@ export default {
       'Páme propose GZCLP sur trois et sur quatre jours. Tu saisis tes charges de départ à la première séance. Ensuite, l’appli augmente la charge, change de palier après un échec et affiche les disques de chaque côté.',
       'Deux points diffèrent de l’original. Páme additionne les répétitions de toutes les séries, donc une dernière série forte rattrape une série faible. Et après un échec à 10×1+, Cody LeFever fait tester un nouveau maximum sur cinq répétitions et repartir à 85\u00A0% de celui-ci. Páme saute le test et retire 10\u00A0%. Le programme de l’appli est une version non officielle.',
       'En novembre 2026, Liftosaur, lui-même une appli de musculation, a essayé GZCLP dans 19 applis. Trois d’entre elles changeaient de palier toutes seules après une série ratée. Páme ne faisait pas partie du test, mais le fait aussi.',
+      'Autres programmes&nbsp;: <a href="%home%nsuns/">nSuns LP</a> et <a href="%home%ppl/">PPL</a>',
       '<a href="%home%help/plans/">Tous les programmes de Páme</a>',
     ],
   },

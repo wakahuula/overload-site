@@ -211,6 +211,7 @@ export default {
       'Páme hat GZCLP für drei und für vier Tage. Die Startgewichte trägst du im ersten Training ein. Danach erhöht die App das Gewicht, wechselt nach einem Fehlversuch die Stufe und zeigt die Scheiben pro Seite.',
       'Zwei Dinge weichen vom Original ab. Páme zählt die Wiederholungen aller Sätze zusammen, ein starker letzter Satz gleicht also einen schwachen aus. Und nach einem Fehlversuch bei 10×1+ testest du bei Cody LeFever dein neues Maximum für fünf Wiederholungen und fängst mit 85 % davon wieder an. Páme lässt den Test weg und nimmt 10 % vom Gewicht. Der Plan in der App ist eine inoffizielle Umsetzung.',
       'Liftosaur, selbst eine Trainings-App, hat GZCLP im November 2026 in 19 Apps ausprobiert. Drei davon wechselten nach einem Fehlversuch von allein die Stufe. Páme war nicht im Test, macht das aber auch.',
+      'Weitere Programme: <a href="%home%nsuns/">nSuns LP</a> und <a href="%home%ppl/">PPL</a>',
       '<a href="%home%help/plans/">Alle Pläne in Páme</a>',
     ],
   },

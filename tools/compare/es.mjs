@@ -211,6 +211,7 @@ export default {
       'Páme trae GZCLP para tres y para cuatro días. Introduces los pesos iniciales en el primer entrenamiento. A partir de ahí la app sube el peso, cambia de escalón tras un fallo y muestra los discos de cada lado.',
       'Dos cosas son distintas del original. Páme suma las repeticiones de todas las series, así que una última serie fuerte compensa una floja. Y tras fallar en 10×1+, Cody LeFever te hace buscar un nuevo máximo de cinco repeticiones y volver a empezar con el 85&nbsp;%. Páme omite la prueba y quita un 10&nbsp;%. El plan de la app es una versión no oficial.',
       'En noviembre de 2026, Liftosaur, que también es una app de entrenamiento, probó GZCLP en 19 apps. Tres cambiaron de escalón por sí solas tras una serie fallada. Páme no estaba en esa prueba, pero también lo hace.',
+      'Otros programas: <a href="%home%nsuns/">nSuns LP</a> y <a href="%home%ppl/">PPL</a>',
       '<a href="%home%help/plans/">Todos los planes de Páme</a>',
     ],
   },

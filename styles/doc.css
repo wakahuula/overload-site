@@ -244,6 +244,32 @@ a {
   display: none;
 }
 
+.calculator .fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.field input {
+  box-sizing: border-box;
+  width: 140px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--mut);
+  border-radius: var(--r-badge);
+  background: var(--bg);
+  color: var(--text);
+  font: 500 18px/1 var(--font-body);
+}
+
 .calculator-head {
   display: flex;
   flex-wrap: wrap;
