@@ -125,6 +125,31 @@ a {
   width: 34%;
 }
 
+/* Vergleich: Zeilenköpfe wie die erste Spalte. Mit fünf Apps scrollt die Tabelle auf schmalen Bildschirmen. */
+.doc .compare td {
+  width: auto;
+}
+
+.doc .compare th[scope='row'] {
+  width: 24%;
+}
+
+.doc:has(.is-wide) {
+  max-width: 1000px;
+}
+
+.doc .is-wide .compare {
+  min-width: 860px;
+  font-size: 14px;
+}
+
+.doc .is-wide .compare tr > :first-child {
+  position: sticky;
+  left: 0;
+  width: 116px;
+  background: var(--bg);
+}
+
 .doc td code {
   white-space: nowrap;
 }

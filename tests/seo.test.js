@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { TRANSLATIONS, englishPages, renderPage, renderSitemap, withLangLinks } from '../tools/build-langs.mjs';
+import { TRANSLATIONS, englishPages, renderComparePages, renderPage, renderSitemap, withLangLinks } from '../tools/build-langs.mjs';
+import { sourceLinks } from '../tools/compare/pages.mjs';
 
 const SITE = 'https://pamegym.app/';
 const root = new URL('../', import.meta.url);
@@ -28,6 +29,10 @@ test('die uebersetzten Startseiten sind aktuell, sonst node tools/build-langs.mj
   for (const lang of TRANSLATIONS) {
     assert.equal(read(`${lang}/index.html`), renderPage(read('index.html'), lang), lang);
   }
+});
+
+test('Vergleiche und GZCLP-Seite sind aktuell, sonst node tools/build-langs.mjs ausfuehren', () => {
+  for (const [file, html] of renderComparePages()) assert.equal(read(file), html, file);
 });
 
 test('jede Seite hat das aktuelle Sprachmenue und hreflang fuer alle Sprachen', () => {
@@ -171,7 +176,8 @@ test('Links zu Google Play und zur Webapp treffen auf jeder Seite die App', () =
   for (const [url, html] of pages) {
     for (const [, link] of html.matchAll(/href="(https:[^"]+)"/g)) {
       const { host } = new URL(link);
-      if (!(host in app)) continue;
+      // Die Vergleiche verweisen als Quelle auf die Eintraege der anderen Apps.
+      if (!(host in app) || sourceLinks.includes(link)) continue;
       found.add(host);
       assert.equal(link, app[host], url);
     }

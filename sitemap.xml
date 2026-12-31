@@ -55,6 +55,330 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/" />
   </url>
   <url>
+    <loc>https://pamegym.app/de/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/compare/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/compare/boostcamp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/boostcamp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/boostcamp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/compare/fitnotes/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/fitnotes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/fitnotes/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/compare/hevy/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/hevy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/hevy/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/compare/strong/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/compare/strong/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/compare/strong/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/de/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/el/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/es/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/pt/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
+    <loc>https://pamegym.app/fr/gzclp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="el" href="https://pamegym.app/el/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pamegym.app/es/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/gzclp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/gzclp/" />
+  </url>
+  <url>
     <loc>https://pamegym.app/de/help/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://pamegym.app/de/help/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pamegym.app/help/" />
