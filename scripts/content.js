@@ -177,7 +177,7 @@ export const content = {
     'faq.q5': 'Welche Sprachen gibt es?',
     'faq.a5': 'Deutsch, Englisch, Griechisch, Spanisch, Portugiesisch (Brasilien) und Französisch.',
     'faq.q6': 'Kann ich meine Trainings aus Hevy oder Strong mitnehmen?',
-    'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in Páme. Das geht auch mit JEFIT, FitNotes und Boostcamp.',
+    'faq.a6': 'Ja. Du exportierst sie dort als Datei und öffnest die Datei in Páme. Das geht auch mit JEFIT und FitNotes. Bei Boostcamp forderst du deine Daten per Mail an.',
     'faq.q7': 'Was heißt Progressive Overload?',
     'faq.a7': 'Du steigerst die Belastung nach und nach, mit mehr Gewicht, mehr Wiederholungen oder mehr Sätzen. Páme rechnet diese Schritte nach der Regel deines Plans aus.',
 
@@ -351,7 +351,7 @@ export const content = {
     'faq.q5': 'Which languages are there?',
     'faq.a5': 'German, English, Greek, Spanish, Portuguese (Brazil) and French.',
     'faq.q6': 'Can I bring my workouts from Hevy or Strong?',
-    'faq.a6': 'Yes. You export them there as a file and open the file in Páme. This also works with JEFIT, FitNotes and Boostcamp.',
+    'faq.a6': 'Yes. You export them there as a file and open the file in Páme. This also works with JEFIT and FitNotes. For Boostcamp, you ask for your data by email.',
     'faq.q7': 'What does progressive overload mean?',
     'faq.a7': 'You raise the load bit by bit, with more weight, more reps or more sets. Páme works out these steps with the rule of your plan.',
 
@@ -534,7 +534,7 @@ export const content = {
     'faq.a5': 'Ελληνικά, αγγλικά, γερμανικά, ισπανικά, πορτογαλικά (Βραζιλίας) και γαλλικά.',
     'faq.q6': 'Μπορώ να φέρω τις προπονήσεις μου από το Hevy ή το Strong;',
     'faq.a6':
-      'Ναι. Τις εξάγεις από εκεί ως αρχείο και ανοίγεις το αρχείο στο Páme. Το ίδιο ισχύει για JEFIT, FitNotes και Boostcamp.',
+      'Ναι. Τις εξάγεις από εκεί ως αρχείο και ανοίγεις το αρχείο στο Páme. Το ίδιο ισχύει για JEFIT και FitNotes. Από το Boostcamp ζητάς τα δεδομένα σου με email.',
     'faq.q7': 'Τι σημαίνει προοδευτική υπερφόρτωση;',
     'faq.a7':
       'Αυξάνεις σιγά σιγά την επιβάρυνση, με περισσότερο βάρος, περισσότερες επαναλήψεις ή περισσότερα σετ. Το Páme υπολογίζει αυτά τα βήματα με τον κανόνα του προγράμματός σου.',
@@ -712,7 +712,7 @@ export const content = {
     'faq.q5': '¿En qué idiomas está?',
     'faq.a5': 'Alemán, inglés, griego, español, portugués (Brasil) y francés.',
     'faq.q6': '¿Puedo traer mis entrenamientos de Hevy o Strong?',
-    'faq.a6': 'Sí. Allí los exportas como archivo y abres el archivo en Páme. También funciona con JEFIT, FitNotes y Boostcamp.',
+    'faq.a6': 'Sí. Allí los exportas como archivo y abres el archivo en Páme. También funciona con JEFIT y FitNotes. A Boostcamp le pides tus datos por correo.',
     'faq.q7': '¿Qué es la sobrecarga progresiva?',
     'faq.a7': 'Subes la carga poco a poco, con más peso, más repeticiones o más series. Páme calcula esos pasos según la regla de tu plan.',
 
@@ -889,7 +889,7 @@ export const content = {
     'faq.q5': 'Quais idiomas estão disponíveis?',
     'faq.a5': 'Alemão, inglês, grego, espanhol, português (Brasil) e francês.',
     'faq.q6': 'Posso trazer meus treinos do Hevy ou do Strong?',
-    'faq.a6': 'Sim. Exporte os treinos como arquivo nesses apps e abra o arquivo no Páme. Também funciona com JEFIT, FitNotes e Boostcamp.',
+    'faq.a6': 'Sim. Exporte os treinos como arquivo nesses apps e abra o arquivo no Páme. Também funciona com JEFIT e FitNotes. No caso do Boostcamp, você pede seus dados por e-mail.',
     'faq.q7': 'O que é sobrecarga progressiva?',
     'faq.a7': 'É aumentar o esforço aos poucos, com mais peso, mais repetições ou mais séries. O Páme calcula esses passos de acordo com a regra do seu plano.',
 
@@ -1066,7 +1066,7 @@ export const content = {
     'faq.q5': 'Quelles langues sont disponibles\u00A0?',
     'faq.a5': 'Allemand, anglais, grec, espagnol, portugais (Brésil) et français.',
     'faq.q6': 'Puis-je récupérer mes séances de Hevy ou Strong\u00A0?',
-    'faq.a6': 'Oui. Tu les exportes dans un fichier, puis tu ouvres ce fichier dans Páme. Ça marche aussi avec JEFIT, FitNotes et Boostcamp.',
+    'faq.a6': 'Oui. Tu les exportes dans un fichier, puis tu ouvres ce fichier dans Páme. Ça marche aussi avec JEFIT et FitNotes. Pour Boostcamp, tu demandes tes données par e-mail.',
     'faq.q7': 'C’est quoi la surcharge progressive\u00A0?',
     'faq.a7': 'Tu augmentes la charge de travail petit à petit, avec plus de poids, plus de répétitions ou plus de séries. Páme calcule ces étapes selon la règle de ton programme.',
 
