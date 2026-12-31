@@ -78,7 +78,7 @@ export default {
       next: 'Seulement avec Pro (Auto Progression)',
       plates: '{plates} utilisations gratuites, illimité avec Pro',
       account: 'Obligatoire',
-      export: 'CSV',
+      export: 'Pas de fonction d’export, CSV par e-mail sur demande',
     },
   },
   hub: {
@@ -168,7 +168,7 @@ export default {
         'Tu commences sans créer de compte.',
         'L’appli existe en six langues, dont le français. Pour Boostcamp, l’App Store n’indique que l’anglais.',
       ],
-      move: 'L’extension de navigateur «\u00A0Boostcamp Exporter\u00A0» te donne un fichier JSON avec tes séances, ton programme en cours et tes séries d’échauffement. Le CSV de Boostcamp marche aussi, mais ne contient que les séances.',
+      move: 'Boostcamp n’a pas de fonction d’export. Tu peux demander tes données par e-mail, c’est ainsi que nous avons eu les nôtres. Tu reçois un fichier CSV qui ne contient que les séances. L’extension de navigateur non officielle «\u00A0Boostcamp Exporter\u00A0» te donne un fichier JSON avec aussi ton programme en cours et tes séries d’échauffement.',
     },
   },
   gzclp: {

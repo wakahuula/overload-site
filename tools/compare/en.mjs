@@ -77,7 +77,7 @@ export default {
       next: 'Pro only (Auto Progression)',
       plates: '{plates} uses free, unlimited with Pro',
       account: 'Required',
-      export: 'CSV',
+      export: 'No export function, CSV by email on request',
     },
   },
   hub: {
@@ -167,7 +167,7 @@ export default {
         'You can start without an account.',
         'The app comes in six languages. The App Store lists only English for Boostcamp.',
       ],
-      move: 'The browser extension “Boostcamp Exporter” gives you a JSON file with your workouts, your current plan and your warm-up sets. The CSV file from Boostcamp works too, but contains only the workouts.',
+      move: 'Boostcamp has no export function. You can ask for your data by email, which is how we got ours. You receive a CSV file that contains only the workouts. The unofficial browser extension “Boostcamp Exporter” gives you a JSON file that also has your current plan and your warm-up sets.',
     },
   },
   gzclp: {
