@@ -211,6 +211,7 @@ export default {
       'Páme has GZCLP for three and for four days. You enter your starting weights in the first workout. After that the app raises the weight, changes the stage after a miss and shows the plates for each side.',
       'Two things differ from the original. Páme counts the reps of all sets together, so a strong last set makes up for a weak one. And after a miss at 10×1+, Cody LeFever has you test a new five-rep max and restart with 85% of it. Páme skips the test and takes 10% off. The plan in the app is an unofficial version.',
       'In November 2026 Liftosaur, itself a workout app, tried GZCLP in 19 apps. Three of them changed the stage by themselves after a missed set. Páme was not part of that test, but does this too.',
+      'More programs: <a href="%home%nsuns/">nSuns LP</a> and <a href="%home%ppl/">PPL</a>',
       '<a href="%home%help/plans/">All plans in Páme</a>',
     ],
   },

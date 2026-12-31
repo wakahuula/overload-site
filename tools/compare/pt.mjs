@@ -211,6 +211,7 @@ export default {
       'O Páme traz o GZCLP para três e para quatro dias. Você informa as cargas iniciais no primeiro treino. Depois disso, o app aumenta a carga, muda de etapa após uma falha e mostra as anilhas de cada lado.',
       'Duas coisas são diferentes do original. O Páme soma as repetições de todas as séries, então uma última série forte compensa uma fraca. E depois de falhar em 10×1+, Cody LeFever pede um teste do novo máximo para cinco repetições e um recomeço com 85% dele. O Páme pula o teste e tira 10%. O plano do app é uma versão não oficial.',
       'Em novembro de 2026, o Liftosaur, que também é um app de treino, testou o GZCLP em 19 apps. Três deles mudaram de etapa sozinhos depois de uma série falhada. O Páme não estava nesse teste, mas também faz isso.',
+      'Outros programas: <a href="%home%nsuns/">nSuns LP</a> e <a href="%home%ppl/">PPL</a>',
       '<a href="%home%help/plans/">Todos os planos do Páme</a>',
     ],
   },

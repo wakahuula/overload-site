@@ -1,7 +1,7 @@
 /**
  * Schreibt die übersetzten Startseiten (`de/index.html` und so weiter) aus `index.html` und den
- * Texten in `scripts/content.js`, dazu die Vergleiche aus `tools/compare/`, setzt Sprachmenü und hreflang-Links in jede Seite und schreibt
- * `sitemap.xml`. Nach jeder Änderung an einer der beiden Quellen und nach jeder neuen Seite laufen
+ * Texten in `scripts/content.js`, dazu die Seiten aus `tools/compare/` und `tools/guides/`, setzt
+ * Sprachmenü und hreflang-Links in jede Seite und schreibt `sitemap.xml`. Nach jeder Änderung an einer der beiden Quellen und nach jeder neuen Seite laufen
  * lassen, ein Test vergleicht das Ergebnis.
  *
  *   node tools/build-langs.mjs
@@ -11,17 +11,10 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 import { LANGS, LANG_NAMES, content } from '../scripts/content.js';
-import { comparePages } from './compare/pages.mjs';
+import { comparePages, LOCALES } from './compare/pages.mjs';
+import { guidePages } from './guides/pages.mjs';
 
 const SITE = 'https://pamegym.app/';
-const LOCALES = {
-  en: 'en_US',
-  de: 'de_DE',
-  el: 'el_GR',
-  es: 'es_ES',
-  pt: 'pt_BR',
-  fr: 'fr_FR',
-};
 
 /** Bis zu dieser Fensterbreite klappt die Navigation ein, sonst gilt der Wert aus index.html. */
 const NAV_BREAKPOINTS = { el: 1279, es: 1159, pt: 1199, fr: 1159 };
@@ -133,12 +126,12 @@ export const englishPages = () =>
     .map((file) => file.replace(/index\.html$/, ''))
     .sort();
 
-/** Vergleiche und GZCLP-Seite in allen Sprachen, fertig mit Sprachmenü, als [Pfad, HTML]. */
-export const renderComparePages = () =>
-  comparePages({ site: SITE, locales: LOCALES }).map(([file, html]) => [file, withLangLinks(html, file)]);
+/** Alle erzeugten Seiten außer den Startseiten, fertig mit Sprachmenü, als [Pfad, HTML]. */
+export const renderPages = () =>
+  [...comparePages(SITE), ...guidePages(SITE)].map(([file, html]) => [file, withLangLinks(html, file)]);
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  for (const [file, html] of renderComparePages()) {
+  for (const [file, html] of renderPages()) {
     mkdirSync(new URL('./', new URL(file, root)), { recursive: true });
     writeFileSync(new URL(file, root), html);
   }

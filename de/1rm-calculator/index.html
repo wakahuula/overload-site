@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1RM-Rechner: Maximalkraft schätzen mit Epley und Brzycki</title>
+    <meta name="description" content="Gewicht und Wiederholungen eingeben und das geschätzte 1RM nach Epley und Brzycki ablesen, dazu die Gewichte für 1 bis 12 Wiederholungen." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/de/1rm-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/1rm-calculator/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/1rm-calculator/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/1rm-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/1rm-calculator/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/1rm-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/1rm-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/1rm-calculator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="1RM-Rechner: Maximalkraft schätzen mit Epley und Brzycki" />
+    <meta property="og:description" content="Gewicht und Wiederholungen eingeben und das geschätzte 1RM nach Epley und Brzycki ablesen, dazu die Gewichte für 1 bis 12 Wiederholungen." />
+    <meta property="og:url" content="https://pamegym.app/de/1rm-calculator/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-de.jpg" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../styles/controls.css" />
+    <link rel="stylesheet" href="../../styles/doc.css" />
+    <link rel="stylesheet" href="../../styles/lang-menu.css" />
+    <script type="module" src="../../scripts/lang-menu.js"></script>
+    <script type="module" src="../../scripts/one-rep-max-demo.js"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/de/"},{"@type":"ListItem","position":2,"name":"1RM-Rechner","item":"https://pamegym.app/de/1rm-calculator/"}]}</script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../" aria-label="Páme, zur Startseite"><span>Páme</span></a>
+        <div class="doc-links"><a href="../help/">Hilfe</a><details class="lang-menu"><summary aria-label="Sprache: Deutsch">Deutsch</summary><div class="lang-menu-list"><a href="./" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="../../1rm-calculator/" hreflang="en" lang="en">English</a><a href="../../el/1rm-calculator/" hreflang="el" lang="el">Ελληνικά</a><a href="../../es/1rm-calculator/" hreflang="es" lang="es">Español</a><a href="../../pt/1rm-calculator/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../../fr/1rm-calculator/" hreflang="fr" lang="fr">Français</a></div></details></div>
+      </nav>
+<h1>1RM-Rechner</h1>
+<p>Das 1RM ist das Gewicht, das du genau einmal schaffst. Gib einen Satz ein, bei dem keine Wiederholung mehr gegangen wäre.</p>
+<div class="calculator" data-rm hidden>
+<div class="fields">
+<label class="field"><span>Gewicht</span><input type="number" inputmode="decimal" min="1" max="1500" step="any" value="100" data-rm-weight /></label>
+<label class="field"><span>Wiederholungen (1-12)</span><input type="number" inputmode="decimal" min="1" max="12" step="1" value="5" data-rm-reps /></label>
+<div class="group" role="group" aria-label="Einheit">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div role="status">
+<p>Geschätztes 1RM (Epley)</p>
+<span class="big-num" data-rm-epley>116,7 kg</span>
+<p>Nach Brzycki: <span data-rm-brzycki>112,5 kg</span></p>
+</div>
+</div>
+<h2>Gewichte für 1 bis 12 Wiederholungen</h2>
+<div class="table-scroll"><table>
+<tr><th>Wiederholungen</th><th>Anteil am 1RM</th><th>Gewicht</th></tr>
+<tr><td>1</td><td>100&nbsp;%</td><td data-rm-for="1">116,7 kg</td></tr>
+<tr><td>2</td><td>94&nbsp;%</td><td data-rm-for="2">109,4 kg</td></tr>
+<tr><td>3</td><td>91&nbsp;%</td><td data-rm-for="3">106,1 kg</td></tr>
+<tr><td>4</td><td>88&nbsp;%</td><td data-rm-for="4">102,9 kg</td></tr>
+<tr><td>5</td><td>86&nbsp;%</td><td data-rm-for="5">100 kg</td></tr>
+<tr><td>6</td><td>83&nbsp;%</td><td data-rm-for="6">97,2 kg</td></tr>
+<tr><td>7</td><td>81&nbsp;%</td><td data-rm-for="7">94,6 kg</td></tr>
+<tr><td>8</td><td>79&nbsp;%</td><td data-rm-for="8">92,1 kg</td></tr>
+<tr><td>9</td><td>77&nbsp;%</td><td data-rm-for="9">89,7 kg</td></tr>
+<tr><td>10</td><td>75&nbsp;%</td><td data-rm-for="10">87,5 kg</td></tr>
+<tr><td>11</td><td>73&nbsp;%</td><td data-rm-for="11">85,4 kg</td></tr>
+<tr><td>12</td><td>71&nbsp;%</td><td data-rm-for="12">83,3 kg</td></tr>
+</table></div>
+<h2>Die Formeln</h2>
+<div class="table-scroll"><table>
+<tr><th>Name</th><th>Formel</th><th>100 kg mit 5 Wiederholungen</th></tr>
+<tr><td>Epley</td><td>Gewicht × (1 + Wiederholungen / 30)</td><td>116,7 kg</td></tr>
+<tr><td>Brzycki</td><td>Gewicht × 36 / (37 − Wiederholungen)</td><td>112,5 kg</td></tr>
+</table></div>
+<p>Bei 10 Wiederholungen kommt bei beiden dasselbe heraus. Darunter liegt Epley etwas höher.</p>
+<h2>Wie genau die Schätzung ist</h2>
+<p>Sätze mit wenigen Wiederholungen geben die bessere Schätzung. In einer Studie mit 70 Personen sagte ein Satz mit 5 Wiederholungen das Maximum genauer voraus als einer mit 10 oder 20. Die Autoren raten, für solche Formeln höchstens 10 Wiederholungen zu nehmen. Auch in einer zweiten Studie mit 103 Frauen beim Bankdrücken waren die Formeln unter 10 Wiederholungen genauer.</p>
+<p>Bei dir kann das Ergebnis trotzdem um einige Kilogramm danebenliegen. Probierst du ein neues Maximum, nutz Sicherheitsablagen oder lass dir helfen.</p>
+<h2>1RM und Trainingspläne</h2>
+<p>Pläne mit Prozentangaben rechnen oft von einem Training Max, zum Beispiel 90 % deines 1RM. So arbeitet auch <a href="../nsuns/">nSuns LP</a>.</p>
+<p>Páme schätzt dein 1RM für jede Übung mit der Epley-Formel. Die App nimmt deinen besten Satz der letzten 8 Wochen und lässt Sätze mit mehr als 12 Wiederholungen weg. <a href="../help/statistics/">Statistik in Páme</a></p>
+<h2>Quellen</h2>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/16937972/">Reynolds et al. 2006, J Strength Cond Res</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/18714230/">Mayhew et al. 2008, J Strength Cond Res</a></li>
+<li><a href="https://en.wikipedia.org/wiki/One-repetition_maximum">Wikipedia: One-repetition maximum</a></li>
+</ul>
+<p><a class="doc-btn" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Bei Google Play installieren</a></p>
+    </main>
+  </body>
+</html>

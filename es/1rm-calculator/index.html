@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculadora de 1RM: estima tu repetición máxima</title>
+    <meta name="description" content="Introduce peso y repeticiones y obtén tu 1RM estimado según Epley y Brzycki, con los pesos para 1 a 12 repeticiones." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://pamegym.app/es/1rm-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://pamegym.app/de/1rm-calculator/" />
+    <link rel="alternate" hreflang="en" href="https://pamegym.app/1rm-calculator/" />
+    <link rel="alternate" hreflang="el" href="https://pamegym.app/el/1rm-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://pamegym.app/es/1rm-calculator/" />
+    <link rel="alternate" hreflang="pt" href="https://pamegym.app/pt/1rm-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://pamegym.app/fr/1rm-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pamegym.app/1rm-calculator/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Calculadora de 1RM: estima tu repetición máxima" />
+    <meta property="og:description" content="Introduce peso y repeticiones y obtén tu 1RM estimado según Epley y Brzycki, con los pesos para 1 a 12 repeticiones." />
+    <meta property="og:url" content="https://pamegym.app/es/1rm-calculator/" />
+    <meta property="og:image" content="https://pamegym.app/images/og-es.jpg" />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="stylesheet" href="../../styles/tokens.css" />
+    <link rel="stylesheet" href="../../styles/controls.css" />
+    <link rel="stylesheet" href="../../styles/doc.css" />
+    <link rel="stylesheet" href="../../styles/lang-menu.css" />
+    <script type="module" src="../../scripts/lang-menu.js"></script>
+    <script type="module" src="../../scripts/one-rep-max-demo.js"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Páme","item":"https://pamegym.app/es/"},{"@type":"ListItem","position":2,"name":"Calculadora de 1RM","item":"https://pamegym.app/es/1rm-calculator/"}]}</script>
+  </head>
+  <body>
+    <main class="doc">
+      <nav class="doc-top">
+        <a class="logo" href="../" aria-label="Páme, ir al inicio"><span>Páme</span></a>
+        <div class="doc-links"><a href="../help/">Ayuda</a><details class="lang-menu"><summary aria-label="Idioma: Español">Español</summary><div class="lang-menu-list"><a href="../../de/1rm-calculator/" hreflang="de" lang="de">Deutsch</a><a href="../../1rm-calculator/" hreflang="en" lang="en">English</a><a href="../../el/1rm-calculator/" hreflang="el" lang="el">Ελληνικά</a><a href="./" hreflang="es" lang="es" aria-current="true">Español</a><a href="../../pt/1rm-calculator/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../../fr/1rm-calculator/" hreflang="fr" lang="fr">Français</a></div></details></div>
+      </nav>
+<h1>Calculadora de 1RM</h1>
+<p>El 1RM es el peso que puedes levantar una sola vez. Introduce una serie en la que no habrías podido hacer ni una repetición más.</p>
+<div class="calculator" data-rm hidden>
+<div class="fields">
+<label class="field"><span>Peso</span><input type="number" inputmode="decimal" min="1" max="1500" step="any" value="100" data-rm-weight /></label>
+<label class="field"><span>Repeticiones (1-12)</span><input type="number" inputmode="decimal" min="1" max="12" step="1" value="5" data-rm-reps /></label>
+<div class="group" role="group" aria-label="Unidad">
+<button type="button" data-unit="kg" aria-pressed="true">kg</button>
+<button type="button" data-unit="lb" aria-pressed="false">lbs</button>
+</div>
+</div>
+<div role="status">
+<p>1RM estimado (Epley)</p>
+<span class="big-num" data-rm-epley>116,7 kg</span>
+<p>Según Brzycki: <span data-rm-brzycki>112,5 kg</span></p>
+</div>
+</div>
+<h2>Pesos para 1 a 12 repeticiones</h2>
+<div class="table-scroll"><table>
+<tr><th>Repeticiones</th><th>Parte del 1RM</th><th>Peso</th></tr>
+<tr><td>1</td><td>100&nbsp;%</td><td data-rm-for="1">116,7 kg</td></tr>
+<tr><td>2</td><td>94&nbsp;%</td><td data-rm-for="2">109,4 kg</td></tr>
+<tr><td>3</td><td>91&nbsp;%</td><td data-rm-for="3">106,1 kg</td></tr>
+<tr><td>4</td><td>88&nbsp;%</td><td data-rm-for="4">102,9 kg</td></tr>
+<tr><td>5</td><td>86&nbsp;%</td><td data-rm-for="5">100 kg</td></tr>
+<tr><td>6</td><td>83&nbsp;%</td><td data-rm-for="6">97,2 kg</td></tr>
+<tr><td>7</td><td>81&nbsp;%</td><td data-rm-for="7">94,6 kg</td></tr>
+<tr><td>8</td><td>79&nbsp;%</td><td data-rm-for="8">92,1 kg</td></tr>
+<tr><td>9</td><td>77&nbsp;%</td><td data-rm-for="9">89,7 kg</td></tr>
+<tr><td>10</td><td>75&nbsp;%</td><td data-rm-for="10">87,5 kg</td></tr>
+<tr><td>11</td><td>73&nbsp;%</td><td data-rm-for="11">85,4 kg</td></tr>
+<tr><td>12</td><td>71&nbsp;%</td><td data-rm-for="12">83,3 kg</td></tr>
+</table></div>
+<h2>Las fórmulas</h2>
+<div class="table-scroll"><table>
+<tr><th>Nombre</th><th>Fórmula</th><th>100 kg con 5 repeticiones</th></tr>
+<tr><td>Epley</td><td>peso × (1 + repeticiones / 30)</td><td>116,7 kg</td></tr>
+<tr><td>Brzycki</td><td>peso × 36 / (37 − repeticiones)</td><td>112,5 kg</td></tr>
+</table></div>
+<p>Con 10 repeticiones, las dos dan el mismo resultado. Por debajo, Epley da un valor algo más alto.</p>
+<h2>Qué precisión tiene la estimación</h2>
+<p>Las series con pocas repeticiones dan una estimación mejor. En un estudio con 70 personas, una serie de 5 predijo el máximo mejor que una de 10 o 20. Los autores aconsejan no usar más de 10 repeticiones en este tipo de fórmulas. En un segundo estudio con 103 mujeres en press de banca, las fórmulas también acertaron más por debajo de 10 repeticiones.</p>
+<p>Aun así, en tu caso el resultado puede desviarse varios kilos. Si pruebas un nuevo máximo, usa barras de seguridad o pide ayuda.</p>
+<h2>1RM y planes de entrenamiento</h2>
+<p>Los planes con porcentajes suelen partir de un training max, por ejemplo el 90&nbsp;% de tu 1RM. Así funciona <a href="../nsuns/">nSuns LP</a>.</p>
+<p>Páme estima tu 1RM de cada ejercicio con la fórmula de Epley. Usa tu mejor serie de las últimas 8 semanas y descarta las series de más de 12 repeticiones. <a href="../help/statistics/">Estadísticas en Páme</a></p>
+<h2>Fuentes</h2>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/16937972/">Reynolds et al. 2006, J Strength Cond Res</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/18714230/">Mayhew et al. 2008, J Strength Cond Res</a></li>
+<li><a href="https://en.wikipedia.org/wiki/One-repetition_maximum">Wikipedia: One-repetition maximum</a></li>
+</ul>
+<p><a class="doc-btn" href="https://play.google.com/store/apps/details?id=de.stoupas.overload">Instalar en Google Play</a></p>
+    </main>
+  </body>
+</html>

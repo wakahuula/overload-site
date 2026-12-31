@@ -27,6 +27,10 @@
 - [Plate calculator](https://pamegym.app/help/plate-calculator/)
 - [Statistics and records](https://pamegym.app/help/statistics/)
 - [Import and backup](https://pamegym.app/help/import-export/)
+- [Move from Strong to Páme](https://pamegym.app/help/import-export/strong/)
+- [Move from Hevy to Páme](https://pamegym.app/help/import-export/hevy/)
+- [Move from FitNotes to Páme](https://pamegym.app/help/import-export/fitnotes/)
+- [1RM calculator](https://pamegym.app/1rm-calculator/)
 
 ## Comparisons
 
@@ -39,6 +43,8 @@
 ## Training programs
 
 - [GZCLP: sets, reps, stages and misses](https://pamegym.app/gzclp/)
+- [nSuns LP: 4 days with all sets and percentages](https://pamegym.app/nsuns/)
+- [PPL: the plans by Metallicadpa and Coolcicada](https://pamegym.app/ppl/)
 
 ## Writing a plan for Páme
 

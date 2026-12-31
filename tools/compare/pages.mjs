@@ -11,8 +11,19 @@ import es from './es.mjs';
 import fr from './fr.mjs';
 import pt from './pt.mjs';
 
-const TEXTS = { de, en, el, es, pt, fr };
+export const TEXTS = { de, en, el, es, pt, fr };
+/** `og:locale` je Sprache. */
+export const LOCALES = {
+  en: 'en_US',
+  de: 'de_DE',
+  el: 'el_GR',
+  es: 'es_ES',
+  pt: 'pt_BR',
+  fr: 'fr_FR',
+};
 const ROWS = ['price', 'limits', 'devices', 'plans', 'next', 'plates', 'account', 'export'];
+/** Apps mit eigener Umzugsanleitung aus `tools/guides/`. */
+const GUIDES = ['strong', 'hevy', 'fitnotes'];
 const PLAY = 'https://play.google.com/store/apps/details?id=de.stoupas.overload';
 
 /** Quellen, die auf den Seiten verlinkt sein dürfen. */
@@ -38,8 +49,8 @@ function fill(text, values, lang) {
   });
 }
 
-const list = (items) => `<ul>\n${items.map((item) => `<li>${item}</li>`).join('\n')}\n</ul>`;
-const sourceList = (sources) => list(sources.map(([name, url]) => `<a href="${url}">${attr(name)}</a>`));
+export const list = (items) => `<ul>\n${items.map((item) => `<li>${item}</li>`).join('\n')}\n</ul>`;
+export const sourceList = (sources) => list(sources.map(([name, url]) => `<a href="${url}">${attr(name)}</a>`));
 
 function table(columns, t, lang) {
   const head = columns.map((id) => `<th scope="col">${id === 'pame' ? 'Páme' : apps[id].name}</th>`).join('');
@@ -81,7 +92,7 @@ function versus(id, t, lang) {
     `<h2>${t.better('Páme')}</h2>`,
     list(page.pame.map(text)),
     `<h2>${t.move(name)}</h2>`,
-    `<p>${text(page.move)} ${t.moveMore}</p>`,
+    `<p>${text(page.move)} ${GUIDES.includes(id) ? t.moveMore.replace('help/import-export/', `help/import-export/${id}/`) : t.moveMore}</p>`,
     `<h2>${t.sources}</h2>`,
     `<p>${t.checked(name, t.date(checked))}${values.month ? ` ${t.prices}` : ''}</p>`,
     sourceList(sources),
@@ -104,39 +115,28 @@ const gzclp = (t) =>
   ].join('\n');
 
 /**
- * Alle Seiten als [Pfad im Repo, HTML]. Sprachmenü und hreflang-Links sind nur Platzhalter, die
- * `withLangLinks` füllt.
+ * Eine fertige Seite als [Pfad im Repo, HTML]. `parents` sind die Ebenen zwischen Startseite und
+ * Seite als [Name, Pfad]. Sprachmenü und hreflang-Links sind nur Platzhalter, die `withLangLinks` füllt.
  */
-export function comparePages({ site, locales }) {
-  return Object.entries(TEXTS).flatMap(([lang, t]) => {
-    const folder = lang === 'en' ? '' : `${lang}/`;
-    const pages = [
-      ['compare/', t.hub, hub(t, lang), []],
-      ...Object.keys(apps).map((id) => [
-        `compare/${id}/`,
-        { ...t.pages[id], short: apps[id].name },
-        versus(id, t, lang),
-        [[t.compare, 'compare/']],
-      ]),
-      ['gzclp/', { ...t.gzclp, short: 'GZCLP' }, gzclp(t), []],
-    ];
-    return pages.map(([page, { title, description, short = t.compare }, body, parents]) => {
-      const home = '../'.repeat(page.split('/').length - 1);
-      const assets = lang === 'en' ? home : `../${home}`;
-      const url = site + folder + page;
-      const crumbs = [['Páme', ''], ...parents, [short, page]].map(([name, path], index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name,
-        item: site + folder + path,
-      }));
-      const breadcrumb = JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: crumbs,
-      });
-      const up = parents.length ? `<a href="../">${t.compare}</a>` : `<a href="${home}help/">${t.help}</a>`;
-      const html = `<!doctype html>
+export function shell(site, lang, { path, title, description, short, body, parents = [], calculator = false }) {
+  const t = TEXTS[lang];
+  const folder = lang === 'en' ? '' : `${lang}/`;
+  const home = '../'.repeat(path.split('/').length - 1);
+  const assets = lang === 'en' ? home : `../${home}`;
+  const url = site + folder + path;
+  const crumbs = [['Páme', ''], ...parents, [short, path]].map(([name, page], index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name,
+    item: site + folder + page,
+  }));
+  const breadcrumb = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs,
+  });
+  const [upName, upPath] = parents.at(-1) ?? [t.help, 'help/'];
+  const html = `<!doctype html>
 <!-- Erzeugt von tools/build-langs.mjs, nicht von Hand ändern. -->
 <html lang="${lang}">
   <head>
@@ -152,20 +152,20 @@ export function comparePages({ site, locales }) {
     <meta property="og:description" content="${attr(description)}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:image" content="${site}images/${lang === 'en' ? 'og' : `og-${lang}`}.jpg" />
-    <meta property="og:locale" content="${locales[lang]}" />
+    <meta property="og:locale" content="${LOCALES[lang]}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="${assets}favicon.png" />
     <link rel="stylesheet" href="${assets}styles/tokens.css" />
-    <link rel="stylesheet" href="${assets}styles/doc.css" />
+${calculator ? `    <link rel="stylesheet" href="${assets}styles/controls.css" />\n` : ''}    <link rel="stylesheet" href="${assets}styles/doc.css" />
     <link rel="stylesheet" href="${assets}styles/lang-menu.css" />
     <script type="module" src="${assets}scripts/lang-menu.js"></script>
-    <script type="application/ld+json">${breadcrumb}</script>
+${calculator ? `    <script type="module" src="${assets}scripts/one-rep-max-demo.js"></script>\n` : ''}    <script type="application/ld+json">${breadcrumb}</script>
   </head>
   <body>
     <main class="doc">
       <nav class="doc-top">
         <a class="logo" href="${home}" aria-label="${attr(t.home)}"><span>Páme</span></a>
-        <div class="doc-links">${up}<details class="lang-menu"></details></div>
+        <div class="doc-links"><a href="${home}${upPath}">${upName}</a><details class="lang-menu"></details></div>
       </nav>
 ${body.replaceAll('%home%', home)}
 <p><a class="doc-btn" href="${PLAY}">${t.install}</a></p>
@@ -173,7 +173,22 @@ ${body.replaceAll('%home%', home)}
   </body>
 </html>
 `;
-      return [`${folder}${page}index.html`, html];
-    });
-  });
+  return [`${folder}${path}index.html`, html];
+}
+
+/** Vergleiche und GZCLP-Seite in allen Sprachen. */
+export function comparePages(site) {
+  return Object.entries(TEXTS).flatMap(([lang, t]) => [
+    shell(site, lang, { ...t.hub, path: 'compare/', short: t.compare, body: hub(t, lang) }),
+    ...Object.keys(apps).map((id) =>
+      shell(site, lang, {
+        ...t.pages[id],
+        path: `compare/${id}/`,
+        short: apps[id].name,
+        parents: [[t.compare, 'compare/']],
+        body: versus(id, t, lang),
+      }),
+    ),
+    shell(site, lang, { ...t.gzclp, path: 'gzclp/', short: 'GZCLP', body: gzclp(t) }),
+  ]);
 }
