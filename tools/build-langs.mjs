@@ -1,16 +1,17 @@
 /**
  * Schreibt die übersetzten Startseiten (`de/index.html` und so weiter) aus `index.html` und den
- * Texten in `scripts/content.js`, setzt Sprachmenü und hreflang-Links in jede Seite und schreibt
+ * Texten in `scripts/content.js`, dazu die Vergleiche aus `tools/compare/`, setzt Sprachmenü und hreflang-Links in jede Seite und schreibt
  * `sitemap.xml`. Nach jeder Änderung an einer der beiden Quellen und nach jeder neuen Seite laufen
  * lassen, ein Test vergleicht das Ergebnis.
  *
  *   node tools/build-langs.mjs
  */
 
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 import { LANGS, LANG_NAMES, content } from '../scripts/content.js';
+import { comparePages } from './compare/pages.mjs';
 
 const SITE = 'https://pamegym.app/';
 const LOCALES = {
@@ -132,7 +133,15 @@ export const englishPages = () =>
     .map((file) => file.replace(/index\.html$/, ''))
     .sort();
 
+/** Vergleiche und GZCLP-Seite in allen Sprachen, fertig mit Sprachmenü, als [Pfad, HTML]. */
+export const renderComparePages = () =>
+  comparePages({ site: SITE, locales: LOCALES }).map(([file, html]) => [file, withLangLinks(html, file)]);
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  for (const [file, html] of renderComparePages()) {
+    mkdirSync(new URL('./', new URL(file, root)), { recursive: true });
+    writeFileSync(new URL(file, root), html);
+  }
   for (const file of pageFiles()) {
     const before = readFileSync(new URL(file, root), 'utf8');
     const after = withLangLinks(before, file);

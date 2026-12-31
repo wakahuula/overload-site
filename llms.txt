@@ -28,6 +28,18 @@
 - [Statistics and records](https://pamegym.app/help/statistics/)
 - [Import and backup](https://pamegym.app/help/import-export/)
 
+## Comparisons
+
+- [Páme, Strong, Hevy, FitNotes and Boostcamp in one table](https://pamegym.app/compare/)
+- [Páme or Strong](https://pamegym.app/compare/strong/)
+- [Páme or Hevy](https://pamegym.app/compare/hevy/)
+- [Páme or FitNotes](https://pamegym.app/compare/fitnotes/)
+- [Páme or Boostcamp](https://pamegym.app/compare/boostcamp/)
+
+## Training programs
+
+- [GZCLP: sets, reps, stages and misses](https://pamegym.app/gzclp/)
+
 ## Writing a plan for Páme
 
 - [Plan format pame-plan v1](https://pamegym.app/plan/)
